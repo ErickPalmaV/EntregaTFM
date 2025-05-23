@@ -30,7 +30,8 @@ namespace _scripts.Systems
 
         private void Move(Vector3 direction)
         {
-           _movementDirection = direction;
+            Quaternion rotation = Quaternion.Euler(0, 45f, 0);
+           _movementDirection = rotation*direction;
         }
 
         private void  SpeedChanged(float speed)
