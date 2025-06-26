@@ -15,7 +15,8 @@ namespace _scripts.Player
         private float _previousSpeed;
         public event Action<float> OnSpeedChanged;
         public event Action<Vector3> OnMove;
-        public event Action<Vector2, bool> OnRotate;
+        public event Action<Vector2> OnRotate;
+        public event Action<Device> OnDeviceChanged;
         public Transform BodyTransform => body;
         public float CurrentSpeed
         {
@@ -37,11 +38,17 @@ namespace _scripts.Player
         {
             inputManager.OnMove += Move;
             inputManager.OnRotate += Rotate;
+            inputManager.OnDeviceChange +=DeviceChange;
         }
 
-        private void Rotate(Vector2 direction, bool mouseIsUsed)
+        private void DeviceChange(Device device)
         {
-            OnRotate?.Invoke(direction, mouseIsUsed);
+            OnDeviceChanged?.Invoke(device);
+        }
+
+        private void Rotate(Vector2 direction)
+        {
+            OnRotate?.Invoke(direction);
         }
 
         private void OnDisable()

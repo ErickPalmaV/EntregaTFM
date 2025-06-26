@@ -1,4 +1,5 @@
-﻿using _scritps.Systems;
+﻿using _scripts.Core;
+using _scritps.Systems;
 using UnityEngine;
 
 
@@ -12,6 +13,7 @@ namespace _scripts.Systems
         Camera _mainCamera;
         private Vector2 _objetiveDirection;
         private Transform _bodyToRotate;
+        private Device _device;
         protected override void Awake()
         {
             base.Awake();
@@ -22,18 +24,23 @@ namespace _scripts.Systems
         {
             _bodyToRotate = SystemMediator.BodyTransform;
             SystemMediator.OnRotate += Rotate;
+            SystemMediator.OnDeviceChanged += Devicechange;
         }
 
-        private void Rotate(Vector2 direction, bool mouseIsUsed)
+        private void Devicechange(Device device)
+        {
+            _device = device;
+        }
+
+        private void Rotate(Vector2 direction)
         {
             _objetiveDirection = direction;
-            _mouseIsUsed = mouseIsUsed;
         }
 
         private void Update()
         {
             Vector3 directionToLook = Vector3.zero;
-            if (_mouseIsUsed)
+            if (_device == Device.KeyboardAndMouse)
             {
                 Plane groundPlane = new Plane(Vector3.up, _bodyToRotate.position);
                 Ray cameraRay = _mainCamera.ScreenPointToRay(_objetiveDirection);

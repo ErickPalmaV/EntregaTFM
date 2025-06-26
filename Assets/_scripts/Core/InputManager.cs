@@ -9,9 +9,12 @@ namespace _scripts.Core
     {
         private InputSystem_Actions _controls;
         public event Action<Vector2> OnMove;
-        public event Action OnJump;
         public event Action OnDash;
-        public event Action<Vector2, bool> OnRotate;
+        public event Action<Vector2> OnRotate;
+        public event Action<Device> OnDeviceChange;
+        
+        private InputDevice _currentDevice;
+        private Device _device;
 
         private void OnEnable()
         {
@@ -37,27 +40,48 @@ namespace _scripts.Core
         }
         private void Rotate(InputAction.CallbackContext context)
         {
-            OnRotate?.Invoke(context.ReadValue<Vector2>(),
-                context.control.device.name?.Contains("Mouse") ?? false);
+            OnRotate?.Invoke(context.ReadValue<Vector2>());
+            CheckDevice(context);
         }
         private void Move(InputAction.CallbackContext context)
         { 
             OnMove?.Invoke(context.ReadValue<Vector2>());
+            CheckDevice(context);
         }
-        private void Jump(InputAction.CallbackContext context)
-        {
-            OnJump?.Invoke();
-        }
-
+        
         private void Dash(InputAction.CallbackContext context)
         {
             OnDash?.Invoke();
+            CheckDevice(context);
         }
         
-        private void UpdateLastUsedDevice(InputAction.CallbackContext context)
+        private void CheckDevice(InputAction.CallbackContext context)
         {
             InputDevice device = context.control.device;
+            if (device != _currentDevice)
+            {
+                _currentDevice= device;
+                if (_currentDevice.name.Contains("Keyboard") || _currentDevice.name.Contains("Mouse"))
+                {
+                    _device = Device.KeyboardAndMouse;
+                }
+                else if (_currentDevice.name.Contains("Controller"))
+                {
+                    _device = Device.Controller;
+                }
+                else
+                {
+                    _device = Device.Other;
+                }
+                OnDeviceChange?.Invoke(_device);
+            }
         }
     }
 
+    public enum Device
+    {
+        KeyboardAndMouse,
+        Controller,
+        Other
+    }
 }
