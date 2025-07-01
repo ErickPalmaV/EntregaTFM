@@ -1,5 +1,7 @@
 ﻿using System;
+using System.Collections;
 using _scritps.Systems;
+using UnityEditor.ShaderGraph.Internal;
 using UnityEngine;
 
 namespace _scripts.Systems
@@ -7,8 +9,8 @@ namespace _scripts.Systems
     public class MovementSystem: Base<IMovementController>
     {
         private CharacterController _controller;
-        private float _speed;
         private Vector3 _movementDirection;
+        private bool _isDashing;
 
         protected override void Awake()
         {
@@ -18,14 +20,35 @@ namespace _scripts.Systems
 
         private void OnEnable()
         {
-            _speed = SystemMediator.CurrentSpeed;
-            SystemMediator.OnSpeedChanged += SpeedChanged;
             SystemMediator.OnMove += Move;
+            SystemMediator.OnDash += DashHandler;
         }
 
+        private void DashHandler()
+        {
+            StartCoroutine(Dash());
+        }
+        
+        private IEnumerator Dash()
+        {
+            _isDashing = true;
+            float startTime = Time.time;
+            Vector3 dashDirection = _movementDirection;
+            if (dashDirection == Vector3.zero)
+            {
+                dashDirection = transform.forward;
+            }
+            while (Time.time < startTime + SystemMediator.DashDuration)
+            {
+                _controller.Move(dashDirection * (SystemMediator.DashSpeed * Time.deltaTime));
+                yield return null; 
+            }
+            _isDashing = false;
+        }
+        
         private void Update()
         {
-            _controller.Move(_movementDirection * (_speed * Time.deltaTime));
+            _controller.Move(_movementDirection * ( SystemMediator.CurrentSpeed * Time.deltaTime));
         }
 
         private void Move(Vector3 direction)
@@ -33,16 +56,10 @@ namespace _scripts.Systems
             Quaternion rotation = Quaternion.Euler(0, 45f, 0);
            _movementDirection = rotation*direction;
         }
-
-        private void  SpeedChanged(float speed)
-        {
-            _speed = speed;
-        }
-        
         private void OnDisable()
         {
-            SystemMediator.OnSpeedChanged -= SpeedChanged;
             SystemMediator.OnMove -= Move;
         }
+        
     }
 }

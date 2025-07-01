@@ -436,6 +436,9 @@ MonoBehaviour:
   inputManager: {fileID: 11400000, guid: 8a1c50d4de29759439f584cd4c19d1f8, type: 2}
   characterController: {fileID: 453473326}
   movementSpeed: 10
+  dashSpeed: 10
+  dashDuration: 0.2
+  isDashing: 0
   body: {fileID: 483640673}
 --- !u!114 &453473330
 MonoBehaviour:
