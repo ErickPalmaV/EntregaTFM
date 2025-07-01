@@ -12,6 +12,8 @@ namespace _scripts.Core
         public event Action OnDash;
         public event Action<Vector2> OnRotate;
         public event Action<Device> OnDeviceChange;
+
+        public event Action OnShowUI;
         
         private InputDevice _currentDevice;
         private Device _device;
@@ -26,7 +28,16 @@ namespace _scripts.Core
             _controls.Player.LookAtCursor.canceled += Rotate;
             _controls.Player.LookStickDirection.performed += Rotate;
             _controls.Player.LookStickDirection.canceled += Rotate;
+            _controls.Player.ShowMenu.started += ShowMenuUI;
+
         }
+
+        private void ShowMenuUI(InputAction.CallbackContext obj)
+        {
+            OnShowUI?.Invoke();
+            
+        }
+
         private void OnDisable()
         {
             _controls.Player.Move.performed -= Move;
@@ -35,6 +46,7 @@ namespace _scripts.Core
             _controls.Player.LookAtCursor.canceled -= Rotate;
             _controls.Player.LookStickDirection.performed -= Rotate;
             _controls.Player.LookStickDirection.canceled -= Rotate;
+            _controls.Player.ShowMenu.started -= ShowMenuUI;
             _controls.Player.Disable();
             
         }
