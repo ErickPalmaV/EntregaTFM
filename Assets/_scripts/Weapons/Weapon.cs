@@ -1,7 +1,7 @@
-using System;
 using _scripts.Systems;
 using _scripts.Core;
 using UnityEngine;
+using System.Collections;
 
 namespace _scripts.Weapons
 {
@@ -17,7 +17,7 @@ namespace _scripts.Weapons
         {
             inputManager.OnAttack += Shoot;
         }
-        
+
         void Update()
         {
             if (Time.time >= nextFireTime)
@@ -36,17 +36,59 @@ namespace _scripts.Weapons
                 {
                     case FiringMode.SemiAutomatic:
                         canShoot = false;
-                        GameObject projectile = Instantiate(weaponData.defaultProjectileData.projectilePrefab, firePoint.position, firePoint.rotation);
+                        switch (weaponData.weaponType)
+                        {
+                            case WeaponType.ShortGun:
+                                SimpleFire();
+                                break;
+                            case WeaponType.Rifle:
+                                if (weaponData.isBurstFire)
+                                {
+                                    StartCoroutine(BurstFire());
+                                }
+                                else
+                                {
+                                    SimpleFire();
+                                }
+                                break;
+                            case WeaponType.Shotgun:
+                                //TODO: ADD LOGIC FOR SHOTGUNS
+                                break;
+                            default:
+                                break;
+                        }
                         break;
                     case FiringMode.Automatic:
-                        // code block
+                        //TODO: ADD LOGIC FOR AUTOMATIC FIRE
                         break;
                     default:
-                        // code block
                         break;
                 }
             }
-            
+
+        }
+
+        private void SimpleFire()
+        {
+            float spreadPercent = Random.Range(weaponData.spreadPercentageMin/100, weaponData.spreadPercentageMax/100);
+            float deviation = weaponData.maxSpreadAngle * spreadPercent;
+
+            float y = Random.Range(-deviation, deviation);
+            float x = Random.Range(-deviation, deviation);
+            Quaternion spreadRotation = Quaternion.Euler(x, y, 0);
+
+            Vector3 shootDirection = spreadRotation * firePoint.forward;
+
+            Instantiate(weaponData.defaultProjectileData.projectilePrefab, firePoint.position, Quaternion.LookRotation(shootDirection));
+        }
+        
+        IEnumerator BurstFire()
+        {
+            for (int i = 0; i < weaponData.fireRate; i++)
+            {
+                SimpleFire();
+                yield return new WaitForSeconds(.05f);
+            }
         }
     }
 }

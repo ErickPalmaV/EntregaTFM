@@ -12,12 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e4d6728a28f0764a9170a2780952add, type: 3}
   m_Name: RifleProjectile
   m_EditorClassIdentifier: 
-  projectileName: ShortProjectile
+  projectileName: RifleProjectile
   damage: 4
   speed: 60
   lifetime: 3
   range: 180
-  projectilePrefab: {fileID: 8831479786265876225, guid: 7577437abc874984a9beff0653b45ccc, type: 3}
+  projectilePrefab: {fileID: 8831479786265876225, guid: d4b3942b60b9ac54d8dd96950f75b983, type: 3}
   impactEffectPrefab: {fileID: 0}
   hitDamageableSound: {fileID: 0}
   hitEnvironmentSound: {fileID: 0}
