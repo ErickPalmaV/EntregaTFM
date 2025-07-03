@@ -7,16 +7,10 @@ namespace _scripts.Weapons
 {
     public class Weapon : MonoBehaviour
     {
-        [SerializeField] InputManager inputManager;
         [SerializeField] WeaponData weaponData;
         [SerializeField] private Transform firePoint;
         private float nextFireTime = 0f;
         private bool canShoot = false;
-
-        private void OnEnable()
-        {
-            inputManager.OnAttack += Shoot;
-        }
 
         void Update()
         {
@@ -27,7 +21,7 @@ namespace _scripts.Weapons
             }
         }
 
-        private void Shoot()
+        public void Shoot()
         {
             if (canShoot)
             {
@@ -84,7 +78,7 @@ namespace _scripts.Weapons
         
         IEnumerator BurstFire()
         {
-            for (int i = 0; i < weaponData.fireRate; i++)
+            for (int i = 0; i < weaponData.burstProjectileCount; i++)
             {
                 SimpleFire();
                 yield return new WaitForSeconds(.05f);

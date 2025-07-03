@@ -2,6 +2,7 @@ using System;
 using _scripts.Systems;
 using _scripts.Core;
 using UnityEngine;
+using _scripts.Weapons;
 
 
 namespace _scripts.Player
@@ -10,6 +11,7 @@ namespace _scripts.Player
     {
         [SerializeField] InputManager inputManager;
         [SerializeField] CharacterController characterController;
+        [SerializeField] Weapon weapon;
         [SerializeField] private float movementSpeed = 10f;
         [SerializeField] Transform body;
         private float _previousSpeed;
@@ -38,7 +40,13 @@ namespace _scripts.Player
         {
             inputManager.OnMove += Move;
             inputManager.OnRotate += Rotate;
-            inputManager.OnDeviceChange +=DeviceChange;
+            inputManager.OnDeviceChange += DeviceChange;
+            inputManager.OnAttack += Attack;
+        }
+
+        private void Attack()
+        {
+            weapon.Shoot();
         }
 
         private void DeviceChange(Device device)
