@@ -446,7 +446,7 @@ GameObject:
   - component: {fileID: 3705388368764802418}
   - component: {fileID: 7204682198182011978}
   m_Layer: 0
-  m_Name: Pasillo
+  m_Name: x
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
