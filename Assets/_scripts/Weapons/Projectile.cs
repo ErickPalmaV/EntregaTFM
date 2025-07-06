@@ -33,7 +33,7 @@ namespace _scripts.Weapons
 
         void OnCollisionEnter(Collision collision)
         {
-            Debug.Log("Collided");
+            //Debug.Log("Collided");
             if (projectileData.destroyOnHit)
             {
                 gameObject.SetActive(false);

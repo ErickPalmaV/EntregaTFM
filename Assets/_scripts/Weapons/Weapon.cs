@@ -12,6 +12,12 @@ namespace _scripts.Weapons
         [SerializeField] private ProjectilePool projectilePool;
         private float nextFireTime = 0f;
         private bool canShoot = false;
+        private int currentBullets;
+
+        void Start()
+        {
+            currentBullets = weaponData.ammoCapacity;
+        }
 
         void Update()
         {
@@ -24,43 +30,60 @@ namespace _scripts.Weapons
 
         public void Shoot()
         {
-            if (canShoot)
+            if (currentBullets > 0 || currentBullets == -1)
             {
-                Debug.Log(string.Format("Shoot with {0}", weaponData.weaponName));
-                switch (weaponData.firingMode)
+                if (canShoot)
                 {
-                    case FiringMode.SemiAutomatic:
-                        canShoot = false;
-                        switch (weaponData.weaponType)
-                        {
-                            case WeaponType.ShortGun:
-                                SimpleFire();
-                                break;
-                            case WeaponType.Rifle:
-                                if (weaponData.isBurstFire)
-                                {
-                                    StartCoroutine(BurstFire());
-                                }
-                                else
-                                {
+                    Debug.Log(string.Format("Shoot with {0}", weaponData.weaponName));
+                    switch (weaponData.firingMode)
+                    {
+                        case FiringMode.SemiAutomatic:
+                            canShoot = false;
+                            switch (weaponData.weaponType)
+                            {
+                                case WeaponType.ShortGun:
                                     SimpleFire();
-                                }
-                                break;
-                            case WeaponType.Shotgun:
-                                //TODO: ADD LOGIC FOR SHOTGUNS
-                                break;
-                            default:
-                                break;
-                        }
-                        break;
-                    case FiringMode.Automatic:
-                        //TODO: ADD LOGIC FOR AUTOMATIC FIRE
-                        break;
-                    default:
-                        break;
+                                    break;
+                                case WeaponType.Rifle:
+                                    if (weaponData.isBurstFire)
+                                    {
+                                        StartCoroutine(BurstFire());
+                                    }
+                                    else
+                                    {
+                                        SimpleFire();
+                                    }
+                                    break;
+                                case WeaponType.Shotgun:
+                                    //TODO: ADD LOGIC FOR SHOTGUNS
+                                    break;
+                                default:
+                                    break;
+                            }
+                            break;
+                        case FiringMode.Automatic:
+                            //TODO: ADD LOGIC FOR AUTOMATIC FIRE
+                            break;
+                        default:
+                            break;
+                    }
+                    if (currentBullets != -1)
+                    {
+                        currentBullets -= weaponData.ammoConsumedPerShot;
+                    }
                 }
             }
+            else
+            {
+                StartCoroutine(Recargar());
+            }
+        }
 
+        IEnumerator Recargar()
+        {
+            Debug.Log("Reloading...");
+            yield return new WaitForSeconds(weaponData.reloadTime);
+            currentBullets = weaponData.ammoCapacity;
         }
 
         private void SimpleFire()
