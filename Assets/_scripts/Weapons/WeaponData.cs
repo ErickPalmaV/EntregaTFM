@@ -34,23 +34,23 @@ namespace _scripts.Weapons
         [Tooltip("Firing mode: SemiAutomatic or Automatic.")]
         public FiringMode firingMode = FiringMode.SemiAutomatic;
         [Tooltip("Rate of fire in 'shots per second'. For Spraygun, this would be 'damage ticks per second'.")]
-        public float fireRate = 1f;
+        private float fireRate = 1f;
         [Tooltip("Number of projectiles fired per shot.")]
-        public int projectilesPerShot = 1;
+        private int projectilesPerShot = 1;
         [Tooltip("Minimum spread percentage for projectiles. E.g., 2 for 2%.")]
-        public float spreadPercentageMin = 0f;
+        private float spreadPercentageMin = 0f;
         [Tooltip("Maximum spread percentage for projectiles. E.g., 3 for 3%.")]
-        public float spreadPercentageMax = 0f;
+        private float spreadPercentageMax = 0f;
         [Tooltip("Maximum deviation angle for projectiles in degrees. E.g., 5 for 5 degrees. Should be 0 for Spraygun ('No spread').")]
-        public float maxSpreadAngle = 0f;
+        private float maxSpreadAngle = 0f;
         [Tooltip("True if the weapon fires in bursts (e.g., Ink Rifle).")]
-        public bool isBurstFire = false;
+        private bool isBurstFire = false;
         [Tooltip("Number of projectiles in a burst if isBurstFire is true.")]
-        public int burstProjectileCount = 3;
+        private int burstProjectileCount = 3;
 
         [Header("Ammunition & Capacity")]
         [Tooltip("Weapon's magazine capacity. A value like -1 can be interpreted as infinite ammo.")]
-        public int ammoCapacity = 30;
+        private int ammoCapacity = 30;
         [Tooltip("Reload time in seconds. A value of 0 might mean the weapon doesn't reload.")]
         public float reloadTime = 1f;
         [Tooltip("Amount of ammunition consumed per shot or damage tick.")]
@@ -103,5 +103,14 @@ namespace _scripts.Weapons
         [Header("Upgrade System Link")]
         [Tooltip("Reference to the ScriptableObject defining the upgrade tree for this weapon type. Replace 'ScriptableObject' with your specific data type if available (e.g., UpgradeTreeData).")]
         public ScriptableObject upgradeTreeDefinition;
+
+        public float FireRate { get => fireRate; set => fireRate = value; }
+        public int ProjectilesPerShot { get => projectilesPerShot; set => projectilesPerShot = value; }
+        public float SpreadPercentageMin { get => spreadPercentageMin; set => spreadPercentageMin = value; }
+        public float SpreadPercentageMax { get => spreadPercentageMax; set => spreadPercentageMax = value; }
+        public float MaxSpreadAngle { get => maxSpreadAngle; set => maxSpreadAngle = value; }
+        public bool IsBurstFire { get => isBurstFire; set => isBurstFire = value; }
+        public int BurstProjectileCount { get => burstProjectileCount; set => burstProjectileCount = value; }
+        public int AmmoCapacity { get => ammoCapacity; set => ammoCapacity = value; }
     }
 }

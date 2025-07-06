@@ -77,7 +77,13 @@ public class CanvasManager : MonoBehaviour
     private void OnEnable()
     {
         inputManager.OnShowUI += ShowUI;
+        inputManager.OnShowInventory += ShowInventory;
         OnPlayerHit += PlayerHit;
+    }
+
+    private void ShowInventory()
+    {
+        ShowScreenByName("Inventory");
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -287,6 +293,7 @@ public class CanvasManager : MonoBehaviour
     private void OnDisable()
     {
         inputManager.OnShowUI -= ShowUI;
+        inputManager.OnShowInventory -= ShowInventory;
         OnPlayerHit -= PlayerHit;
     }
 

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   weaponName: Revolver
   weaponDescription: "Descripci\xF3n predeterminada del arma."
-  weaponIcon: {fileID: 0}
+  weaponIcon: {fileID: 21300000, guid: a22f8d2f0fe177644bec2827427c2819, type: 3}
   weaponType: 0
   firingMode: 0
   fireRate: 1
@@ -27,20 +27,12 @@ MonoBehaviour:
   ammoCapacity: 30
   reloadTime: 1
   ammoConsumedPerShot: 1
-  projectilePrefab: {fileID: 0}
-  projectileDamage: 1
-  projectileSpeed: 50
-  projectileLifetime: 3
-  projectileRange: 100
-  projectileExplodesOnImpact: 0
-  projectileExplosionRadius: 0
-  projectileExplosionDamage: 0
+  defaultProjectileData: {fileID: 0}
   muzzleFlashPrefab: {fileID: 0}
-  projectileImpactEffectPrefab: {fileID: 0}
+  genericImpactEffectPrefab: {fileID: 0}
   fireSound: {fileID: 0}
   reloadSound: {fileID: 0}
   emptyClipSound: {fileID: 0}
-  hitSound: {fileID: 0}
   isChaingun: 0
   chaingunMinTimeBetweenShotsRamp: 2
   chaingunMaxTimeBetweenShotsRamp: 0.12

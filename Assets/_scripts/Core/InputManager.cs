@@ -14,6 +14,7 @@ namespace _scripts.Core
         public event Action<Device> OnDeviceChange;
 
         public event Action OnShowUI;
+        public event Action OnShowInventory;
         
         private InputDevice _currentDevice;
         private Device _device;
@@ -28,8 +29,16 @@ namespace _scripts.Core
             _controls.Player.LookAtCursor.canceled += Rotate;
             _controls.Player.LookStickDirection.performed += Rotate;
             _controls.Player.LookStickDirection.canceled += Rotate;
-            _controls.Player.ShowMenu.started += ShowMenuUI;
+            
+            _controls.UI.Enable();
+            _controls.UI.Menu.started += ShowMenuUI;
+            _controls.UI.Inventory.started += ShowInventory;
 
+        }
+
+        private void ShowInventory(InputAction.CallbackContext obj)
+        {
+            OnShowInventory?.Invoke();
         }
 
         private void ShowMenuUI(InputAction.CallbackContext obj)
@@ -46,8 +55,10 @@ namespace _scripts.Core
             _controls.Player.LookAtCursor.canceled -= Rotate;
             _controls.Player.LookStickDirection.performed -= Rotate;
             _controls.Player.LookStickDirection.canceled -= Rotate;
-            _controls.Player.ShowMenu.started -= ShowMenuUI;
+            _controls.UI.Menu.started -= ShowMenuUI;
+            _controls.UI.Inventory.started -= ShowInventory;
             _controls.Player.Disable();
+            _controls.UI.Disable();
             
         }
         private void Rotate(InputAction.CallbackContext context)

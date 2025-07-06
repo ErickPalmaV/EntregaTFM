@@ -357,6 +357,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5963712524426113934}
+  - component: {fileID: 249701207732621215}
   - component: {fileID: 8139983417164876362}
   - component: {fileID: 1243610712043047935}
   - component: {fileID: 4806400890214857378}
@@ -388,6 +389,22 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &249701207732621215
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5427787987644435389}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac6c745a365e4c34ca7d75d35982e4c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  itemName: {fileID: 1414642334527875363}
+  itemImg: {fileID: 1243610712043047935}
+  itemQty: {fileID: 2738708579060228335}
+  weaponData: {fileID: 0}
 --- !u!222 &8139983417164876362
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -416,7 +433,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: a22f8d2f0fe177644bec2827427c2819, type: 3}
+  m_Sprite: {fileID: 0}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -469,7 +486,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1243610712043047935}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 249701207732621215}
+        m_TargetAssemblyTypeName: UIItem, Assembly-CSharp
+        m_MethodName: OnClick
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &7865693659211849052
 GameObject:
   m_ObjectHideFlags: 0
