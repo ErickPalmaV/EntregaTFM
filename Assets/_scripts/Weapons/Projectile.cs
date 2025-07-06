@@ -22,8 +22,13 @@ namespace _scripts.Weapons
             float distanceTraveled = Vector3.Distance(startPosition, transform.position);
             if (distanceTraveled >= projectileData.range)
             {
-                Destroy(gameObject);
+                gameObject.SetActive(false);
             }
+        }
+
+        void OnEnable()
+        {
+            rb.linearVelocity = transform.forward * projectileData.speed;
         }
 
         void OnCollisionEnter(Collision collision)
@@ -31,7 +36,7 @@ namespace _scripts.Weapons
             Debug.Log("Collided");
             if (projectileData.destroyOnHit)
             {
-                Destroy(gameObject);
+                gameObject.SetActive(false);
             }
         }
     }

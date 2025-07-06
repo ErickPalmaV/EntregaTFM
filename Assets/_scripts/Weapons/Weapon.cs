@@ -9,6 +9,7 @@ namespace _scripts.Weapons
     {
         [SerializeField] WeaponData weaponData;
         [SerializeField] private Transform firePoint;
+        [SerializeField] private ProjectilePool projectilePool;
         private float nextFireTime = 0f;
         private bool canShoot = false;
 
@@ -73,7 +74,14 @@ namespace _scripts.Weapons
 
             Vector3 shootDirection = spreadRotation * firePoint.forward;
 
-            Instantiate(weaponData.defaultProjectileData.projectilePrefab, firePoint.position, Quaternion.LookRotation(shootDirection));
+            GameObject projectile = projectilePool.GetPooledObject();
+
+            if (projectile != null)
+            {
+                projectile.transform.position = firePoint.position;
+                projectile.transform.rotation = Quaternion.LookRotation(shootDirection);
+                projectile.SetActive(true);
+            }
         }
         
         IEnumerator BurstFire()
