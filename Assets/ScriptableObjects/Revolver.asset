@@ -13,34 +13,27 @@ MonoBehaviour:
   m_Name: Revolver
   m_EditorClassIdentifier: 
   weaponName: Revolver
-  weaponDescription: "Descripci\xF3n predeterminada del arma."
+  weaponDescription: Blinky's starter weapon. It shoots small ink pellets that do
+    damage on impact.
   weaponIcon: {fileID: 0}
   weaponType: 0
   firingMode: 0
-  fireRate: 1
+  fireRate: 2
   projectilesPerShot: 1
-  spreadPercentageMin: 0
-  spreadPercentageMax: 0
-  maxSpreadAngle: 0
+  spreadPercentageMin: 2
+  spreadPercentageMax: 3
+  maxSpreadAngle: 5
   isBurstFire: 0
   burstProjectileCount: 3
-  ammoCapacity: 30
-  reloadTime: 1
+  ammoCapacity: -1
+  reloadTime: 0
   ammoConsumedPerShot: 1
-  projectilePrefab: {fileID: 0}
-  projectileDamage: 1
-  projectileSpeed: 50
-  projectileLifetime: 3
-  projectileRange: 100
-  projectileExplodesOnImpact: 0
-  projectileExplosionRadius: 0
-  projectileExplosionDamage: 0
+  defaultProjectileData: {fileID: 11400000, guid: 5dfea2a3b4c75194a91c9d89a500bd24, type: 2}
   muzzleFlashPrefab: {fileID: 0}
-  projectileImpactEffectPrefab: {fileID: 0}
+  genericImpactEffectPrefab: {fileID: 0}
   fireSound: {fileID: 0}
   reloadSound: {fileID: 0}
   emptyClipSound: {fileID: 0}
-  hitSound: {fileID: 0}
   isChaingun: 0
   chaingunMinTimeBetweenShotsRamp: 2
   chaingunMaxTimeBetweenShotsRamp: 0.12

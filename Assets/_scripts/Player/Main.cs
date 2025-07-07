@@ -12,6 +12,7 @@ namespace _scripts.Player
     {
         [SerializeField] InputManager inputManager;
         [SerializeField] CharacterController characterController;
+        [SerializeField] Weapon weapon;
         [SerializeField] SO_PlayerData playerData;
         [SerializeField] Transform body;
         public event Action<Vector3> OnMove;
@@ -51,7 +52,13 @@ namespace _scripts.Player
             inputManager.OnMove += Move;
             inputManager.OnRotate += Rotate;
             inputManager.OnDeviceChange += DeviceChange;
+            inputManager.OnAttack += Attack;
             inputManager.OnDash += HandleDash;
+        }
+
+        private void Attack()
+        {
+            weapon.Shoot();
         }
         
         public void Dead()
