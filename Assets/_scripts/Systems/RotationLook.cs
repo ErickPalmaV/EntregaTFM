@@ -1,4 +1,5 @@
 ﻿using _scripts.Core;
+using _scripts.Player;
 using _scritps.Systems;
 using UnityEngine;
 
@@ -8,11 +9,10 @@ namespace _scripts.Systems
     public class RotationLook: Base<IRotationController>
 
     {
-        [SerializeField]private float rotationSpeed = 10.0f;
         private bool _mouseIsUsed;
         Camera _mainCamera;
         private Vector2 _objetiveDirection;
-        private Transform _bodyToRotate;
+        
         private Device _device;
         protected override void Awake()
         {
@@ -22,7 +22,6 @@ namespace _scripts.Systems
 
         private void OnEnable()
         {
-            _bodyToRotate = SystemMediator.BodyTransform;
             SystemMediator.OnRotate += Rotate;
             SystemMediator.OnDeviceChanged += Devicechange;
         }
@@ -42,12 +41,12 @@ namespace _scripts.Systems
             Vector3 directionToLook = Vector3.zero;
             if (_device == Device.KeyboardAndMouse)
             {
-                Plane groundPlane = new Plane(Vector3.up, _bodyToRotate.position);
+                Plane groundPlane = new Plane(Vector3.up, SystemMediator.BodyTransform.position);
                 Ray cameraRay = _mainCamera.ScreenPointToRay(_objetiveDirection);
                 if (groundPlane.Raycast(cameraRay, out float rayDistance))
                 {
                     Vector3 worldPoint = cameraRay.GetPoint(rayDistance);
-                    directionToLook = worldPoint - _bodyToRotate.position;
+                    directionToLook = worldPoint - SystemMediator.BodyTransform.position;
                     directionToLook.y = 0f;
                 }
             }
@@ -58,8 +57,9 @@ namespace _scripts.Systems
             if (directionToLook != Vector3.zero)
             {
                 Quaternion targetRotation = Quaternion.LookRotation(directionToLook);
-                _bodyToRotate.rotation = Quaternion.Slerp(_bodyToRotate.rotation, targetRotation,
-                                                        Time.deltaTime * rotationSpeed);
+                SystemMediator.BodyTransform.rotation = Quaternion.Slerp(SystemMediator.BodyTransform.rotation, targetRotation,
+                                                        Time.deltaTime * SystemMediator.rotationSpeed);
+                SystemMediator.CurrentLookDirection = directionToLook.normalized;
             }
         }
     }

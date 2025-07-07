@@ -26,7 +26,12 @@ namespace _scripts.Core
             _controls.Player.LookAtCursor.canceled += Rotate;
             _controls.Player.LookStickDirection.performed += Rotate;
             _controls.Player.LookStickDirection.canceled += Rotate;
+<<<<<<< Updated upstream
             _controls.Player.Dash.performed += Dash;
+=======
+            _controls.Player.Attack.started += Attack;
+            _controls.Player.Dash.started += Dash;
+>>>>>>> Stashed changes
         }
         private void OnDisable()
         {
@@ -36,7 +41,12 @@ namespace _scripts.Core
             _controls.Player.LookAtCursor.canceled -= Rotate;
             _controls.Player.LookStickDirection.performed -= Rotate;
             _controls.Player.LookStickDirection.canceled -= Rotate;
+<<<<<<< Updated upstream
             _controls.Player.Dash.performed -= Dash;
+=======
+            _controls.Player.Attack.started -= Attack;
+            _controls.Player.Dash.started -= Dash;
+>>>>>>> Stashed changes
             _controls.Player.Disable();
             
         }
