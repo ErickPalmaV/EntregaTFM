@@ -34,19 +34,19 @@ namespace _scripts.Weapons
         [Tooltip("Firing mode: SemiAutomatic or Automatic.")]
         public FiringMode firingMode = FiringMode.SemiAutomatic;
         [Tooltip("Rate of fire in 'shots per second'. For Spraygun, this would be 'damage ticks per second'.")]
-        private float fireRate = 1f;
+        public float fireRate = 1f;
         [Tooltip("Number of projectiles fired per shot.")]
-        private int projectilesPerShot = 1;
+        public int projectilesPerShot = 1;
         [Tooltip("Minimum spread percentage for projectiles. E.g., 2 for 2%.")]
-        private float spreadPercentageMin = 0f;
+        public float spreadPercentageMin = 0f;
         [Tooltip("Maximum spread percentage for projectiles. E.g., 3 for 3%.")]
-        private float spreadPercentageMax = 0f;
+        public float spreadPercentageMax = 0f;
         [Tooltip("Maximum deviation angle for projectiles in degrees. E.g., 5 for 5 degrees. Should be 0 for Spraygun ('No spread').")]
-        private float maxSpreadAngle = 0f;
+        public float maxSpreadAngle = 0f;
         [Tooltip("True if the weapon fires in bursts (e.g., Ink Rifle).")]
-        private bool isBurstFire = false;
+        public bool isBurstFire = false;
         [Tooltip("Number of projectiles in a burst if isBurstFire is true.")]
-        private int burstProjectileCount = 3;
+        public int burstProjectileCount = 3;
 
         [Header("Ammunition & Capacity")]
         [Tooltip("Weapon's magazine capacity. A value like -1 can be interpreted as infinite ammo.")]
