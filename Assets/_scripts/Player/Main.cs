@@ -1,44 +1,74 @@
 using System;
+using System.Collections;
 using _scripts.Systems;
 using _scripts.Core;
 using UnityEngine;
+using _scripts.Weapons;
 
 
 namespace _scripts.Player
 {
-    public class Main : MonoBehaviour , IMovementController, IRotationController
+    public class Main : MonoBehaviour , IMovementController, IRotationController, IDamageable
     {
         [SerializeField] InputManager inputManager;
         [SerializeField] CharacterController characterController;
-        [SerializeField] private float movementSpeed = 10f;
+        [SerializeField] Weapon weapon;
+        [SerializeField] SO_PlayerData playerData;
         [SerializeField] Transform body;
-        private float _previousSpeed;
-        public event Action<float> OnSpeedChanged;
         public event Action<Vector3> OnMove;
+        public Transform BodyTransform { get => body; }
         public event Action<Vector2> OnRotate;
         public event Action<Device> OnDeviceChanged;
-        public Transform BodyTransform => body;
-        public float CurrentSpeed
-        {
-            get => movementSpeed;
-            private set
-            {
-                movementSpeed = value;
-                _previousSpeed = movementSpeed;
-                OnSpeedChanged?.Invoke(movementSpeed);
-            }
-        }
+        public event Action HandleDashInput;
+        public event Action<int> OnDamaged;
+        public event Action<int> OnHealed;
+        public event Action OnRevived;
+
+        public float InvincibilityDuration => playerData.invincibilityDuration;
+        public bool IsInvincible { get; set; }
         
-        private void Awake()
+        private float _dashCooldownTimer;
+        public float CurrentSpeed => playerData.movementSpeed;
+        public float rotationSpeed => playerData.rotationSpeed;
+        public bool IsDashing { get ; set ; }
+        public float DashSpeed => playerData.dashSpeed;
+        public float DashDuration => playerData.dashDuration;
+        public int MaxHealth => playerData.maxHealth;
+        public int CurrentHealth
         {
-            _previousSpeed = movementSpeed;
+            get => playerData.currentHealth;
+            set => playerData.currentHealth = value;
         }
 
+        
+        public Vector3 CurrentLookDirection
+        {
+            get => playerData.currentLookDirection;
+            set => playerData.currentLookDirection = value;
+        }
+        
         private void OnEnable()
         {
             inputManager.OnMove += Move;
             inputManager.OnRotate += Rotate;
-            inputManager.OnDeviceChange +=DeviceChange;
+            inputManager.OnDeviceChange += DeviceChange;
+            inputManager.OnAttack += Attack;
+            inputManager.OnDash += HandleDash;
+        }
+
+        private void Attack()
+        {
+            weapon.Shoot();
+        }
+        
+        public void Dead()
+        {
+            Destroy(gameObject);
+        }
+        
+        public void TakeDamage(int damage)
+        {
+            OnDamaged?.Invoke(damage);
         }
 
         private void DeviceChange(Device device)
@@ -54,6 +84,7 @@ namespace _scripts.Player
         private void OnDisable()
         {
             inputManager.OnMove -= Move;
+            inputManager.OnDash -= HandleDashInput;
         }
 
         private void Move(Vector2 direction)
@@ -62,25 +93,29 @@ namespace _scripts.Player
             OnMove?.Invoke(movement);
         }
 
+        private void HandleDash()
+        {
+            if (_dashCooldownTimer <= 0)
+            {
+                HandleDashInput?.Invoke();
+                _dashCooldownTimer = playerData.dashCooldown;
+            }
+            else
+            {
+                Debug.Log($"Dash on cooldown. Remaining: {_dashCooldownTimer:F2}s");
+            }
+        }
+        private void Update()
+        {
+            if (_dashCooldownTimer > 0)
+            {
+                _dashCooldownTimer -= Time.deltaTime;
+            }
+        }
         public CharacterController GetCharacterController()
         {
             return characterController;
         }
         
-        
-        private void OnValidate() // Funcion que es llamada unicamente dentro del editor, es lanzado cuando el script es cargado o cuando hay algun cambio de valores en el inspector
-        {
-            if (Application.isPlaying && Mathf.Abs(movementSpeed - _previousSpeed)> float.Epsilon)
-            {
-                CurrentSpeed = movementSpeed;
-            }
-            else
-            {
-                _previousSpeed = movementSpeed;
-            }
-        }
-
-        
     }
 }
-

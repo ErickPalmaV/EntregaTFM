@@ -12,9 +12,9 @@ namespace _scripts.Core
         public event Action OnDash;
         public event Action<Vector2> OnRotate;
         public event Action<Device> OnDeviceChange;
-
         public event Action OnShowUI;
         public event Action OnShowInventory;
+        public event Action OnAttack;
         
         private InputDevice _currentDevice;
         private Device _device;
@@ -29,7 +29,9 @@ namespace _scripts.Core
             _controls.Player.LookAtCursor.canceled += Rotate;
             _controls.Player.LookStickDirection.performed += Rotate;
             _controls.Player.LookStickDirection.canceled += Rotate;
-            
+            _controls.Player.Attack.started += Attack;
+            _controls.Player.Dash.performed += Dash;
+            _controls.Player.Dash.started += Dash;
             _controls.UI.Enable();
             _controls.UI.Menu.started += ShowMenuUI;
             _controls.UI.Inventory.started += ShowInventory;
@@ -55,9 +57,12 @@ namespace _scripts.Core
             _controls.Player.LookAtCursor.canceled -= Rotate;
             _controls.Player.LookStickDirection.performed -= Rotate;
             _controls.Player.LookStickDirection.canceled -= Rotate;
+            _controls.Player.Attack.started -= Attack;
+            _controls.Player.Dash.performed -= Dash;
+            _controls.Player.Dash.started -= Dash;
+            _controls.Player.Disable();
             _controls.UI.Menu.started -= ShowMenuUI;
             _controls.UI.Inventory.started -= ShowInventory;
-            _controls.Player.Disable();
             _controls.UI.Disable();
             
         }
@@ -75,6 +80,13 @@ namespace _scripts.Core
         private void Dash(InputAction.CallbackContext context)
         {
             OnDash?.Invoke();
+            CheckDevice(context);
+        }
+
+        private void Attack(InputAction.CallbackContext context)
+        {
+            Debug.Log(context.ReadValue<float>());
+            OnAttack?.Invoke();
             CheckDevice(context);
         }
         

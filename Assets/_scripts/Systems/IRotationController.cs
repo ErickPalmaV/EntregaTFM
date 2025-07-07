@@ -8,7 +8,9 @@ namespace _scripts.Systems
     {
          Transform BodyTransform { get;}
          event Action<Vector2> OnRotate;   
-         event Action<Device> OnDeviceChanged;   
+         event Action<Device> OnDeviceChanged;  
+         Vector3 CurrentLookDirection { set;}
+         float rotationSpeed { get; }
 
     }
 }
