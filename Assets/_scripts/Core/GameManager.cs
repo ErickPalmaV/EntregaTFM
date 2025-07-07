@@ -2,7 +2,7 @@ using System;
 using Unity.Cinemachine;
 using UnityEngine;
 
-namespace _scripts
+namespace _scripts.Core
 {
     public class GameManager : MonoBehaviour
     {

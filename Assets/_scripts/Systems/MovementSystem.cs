@@ -1,4 +1,4 @@
-﻿using System;
+﻿using System.Collections;
 using _scritps.Systems;
 using UnityEngine;
 
@@ -7,9 +7,10 @@ namespace _scripts.Systems
     public class MovementSystem: Base<IMovementController>
     {
         private CharacterController _controller;
-        private float _speed;
         private Vector3 _movementDirection;
-
+        private Vector3 _dashDirection;
+        private bool isDashing;
+        
         protected override void Awake()
         {
             base.Awake();
@@ -18,14 +19,17 @@ namespace _scripts.Systems
 
         private void OnEnable()
         {
-            _speed = SystemMediator.CurrentSpeed;
-            SystemMediator.OnSpeedChanged += SpeedChanged;
             SystemMediator.OnMove += Move;
+            SystemMediator.HandleDashInput += HandleDash;
         }
-
+        
         private void Update()
         {
-            _controller.Move(_movementDirection * (_speed * Time.deltaTime));
+            _controller.Move(_movementDirection * ( SystemMediator.CurrentSpeed * Time.deltaTime));
+            if (!SystemMediator.IsDashing)
+            {
+                _controller.Move(_movementDirection * ( SystemMediator.CurrentSpeed * Time.deltaTime));
+            }
         }
 
         private void Move(Vector3 direction)
@@ -33,16 +37,44 @@ namespace _scripts.Systems
             Quaternion rotation = Quaternion.Euler(0, 45f, 0);
            _movementDirection = rotation*direction;
         }
-
-        private void  SpeedChanged(float speed)
-        {
-            _speed = speed;
-        }
         
+        private void HandleDash()
+        {
+            StartCoroutine(DashCoroutine());
+        }
+
+        private IEnumerator DashCoroutine()
+        {
+            SystemMediator.IsDashing = true;
+            SystemMediator.IsInvincible = true;
+            float startTime = Time.time;
+            bool Dashfoward = false;
+            // Si el personaje está quieto, que el dash sea hacia adelante
+            if (_movementDirection == Vector3.zero)
+            {
+                _movementDirection = SystemMediator.CurrentLookDirection;
+                Dashfoward = true;
+            }
+            while (Time.time < startTime + SystemMediator.DashDuration)
+            {
+                // Aplicar el movimiento del dash
+                _controller.Move(_movementDirection * (SystemMediator.DashSpeed * Time.deltaTime));
+                yield return null; // Esperar al siguiente frame
+            }
+            if (Dashfoward)
+            {
+                Move(Vector3.zero);
+            }
+            SystemMediator.IsDashing = false;
+            yield return new WaitForSeconds(SystemMediator.DashDuration - SystemMediator.InvincibilityDuration);
+            SystemMediator.IsInvincible = false;
+        }
+
         private void OnDisable()
         {
-            SystemMediator.OnSpeedChanged -= SpeedChanged;
             SystemMediator.OnMove -= Move;
+            SystemMediator.HandleDashInput -= HandleDash;
         }
+        
     }
 }
