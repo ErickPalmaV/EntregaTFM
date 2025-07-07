@@ -8,7 +8,7 @@ namespace _scripts.Systems
         public CharacterController GetCharacterController();
         float CurrentSpeed { get;}
         event Action<Vector3> OnMove;
-        event Action OnDash;
+   
         bool IsDashing { get; set; }
         float DashSpeed { get; }
         float DashDuration { get; }

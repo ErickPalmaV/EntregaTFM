@@ -136,7 +136,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1 &215980478 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3753340929311078570, guid: abc8d3d620d7f22479758e30e447ba89, type: 3}
@@ -154,7 +153,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -436,9 +434,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   inputManager: {fileID: 11400000, guid: 8a1c50d4de29759439f584cd4c19d1f8, type: 2}
   characterController: {fileID: 453473326}
-  playerData: {fileID: 0}
+  playerData: {fileID: 11400000, guid: c812afbaab401d64e81f49845d543cb7, type: 2}
   body: {fileID: 483640673}
-  rotationLook: {fileID: 0}
 --- !u!114 &453473330
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1047,7 +1044,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1 &1682273875 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3787420133300692020, guid: 4f9dab78c4eac3c4db5e2fba630dd33e, type: 3}
@@ -1065,7 +1061,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1001 &1907742691
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1204,7 +1199,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1001 &4462757807683369562
 PrefabInstance:
   m_ObjectHideFlags: 0

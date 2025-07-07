@@ -13,12 +13,10 @@ namespace _scripts.Systems
             SystemMediator.OnDamaged += SetHealth;
             SystemMediator.OnRevived += ResetHealth;
         }
-
         private void OnDisable()
         {
             SystemMediator.OnDamaged -= SetDamage;
         }
-
         private void SetDamage(int damage)
         {
             if(SystemMediator.IsInvincible)
@@ -29,7 +27,6 @@ namespace _scripts.Systems
                 SystemMediator.Dead();
             }
         }
-        
         private void SetHealth(int health)
         {
             SystemMediator.CurrentHealth += health;
@@ -38,11 +35,9 @@ namespace _scripts.Systems
                 SystemMediator.CurrentHealth = SystemMediator.MaxHealth;
             }
         }
-
         private void ResetHealth()
         {
             SystemMediator.CurrentHealth = SystemMediator.MaxHealth;
         }
-        
     }
 }

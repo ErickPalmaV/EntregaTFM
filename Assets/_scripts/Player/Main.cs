@@ -3,25 +3,21 @@ using System.Collections;
 using _scripts.Systems;
 using _scripts.Core;
 using UnityEngine;
+using _scripts.Weapons;
 
 
 namespace _scripts.Player
 {
     public class Main : MonoBehaviour , IMovementController, IRotationController, IDamageable
     {
-       
         [SerializeField] InputManager inputManager;
         [SerializeField] CharacterController characterController;
         [SerializeField] SO_PlayerData playerData;
         [SerializeField] Transform body;
-        [SerializeField] RotationLook rotationLook;
         public event Action<Vector3> OnMove;
         public Transform BodyTransform { get => body; }
         public event Action<Vector2> OnRotate;
         public event Action<Device> OnDeviceChanged;
-        public event Action OnDash;
-
-        
         public event Action HandleDashInput;
         public event Action<int> OnDamaged;
         public event Action<int> OnHealed;
@@ -49,35 +45,25 @@ namespace _scripts.Player
             get => playerData.currentLookDirection;
             set => playerData.currentLookDirection = value;
         }
-
+        
         private void OnEnable()
         {
             inputManager.OnMove += Move;
             inputManager.OnRotate += Rotate;
-            inputManager.OnDeviceChange +=DeviceChange;
-            inputManager.OnDash += Dash;
             inputManager.OnDeviceChange += DeviceChange;
             inputManager.OnDash += HandleDash;
         }
-
-       
-
+        
         public void Dead()
         {
             Destroy(gameObject);
-
         }
-
-        private void Dash()
-        {
-            OnDash?.Invoke();
-        }
-
+        
         public void TakeDamage(int damage)
         {
             OnDamaged?.Invoke(damage);
         }
-        
+
         private void DeviceChange(Device device)
         {
             OnDeviceChanged?.Invoke(device);
@@ -123,7 +109,6 @@ namespace _scripts.Player
         {
             return characterController;
         }
-
+        
     }
 }
-
