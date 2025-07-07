@@ -16,7 +16,7 @@ namespace _scripts.Weapons
 
         void Start()
         {
-            currentBullets = weaponData.ammoCapacity;
+            currentBullets = weaponData.AmmoCapacity;
         }
 
         void Update()
@@ -24,7 +24,7 @@ namespace _scripts.Weapons
             if (Time.time >= nextFireTime)
             {
                 canShoot = true;
-                nextFireTime = Time.time + 1f / weaponData.fireRate;
+                nextFireTime = Time.time + 1f / weaponData.FireRate;
             }
         }
 
@@ -45,7 +45,7 @@ namespace _scripts.Weapons
                                     SimpleFire();
                                     break;
                                 case WeaponType.Rifle:
-                                    if (weaponData.isBurstFire)
+                                    if (weaponData.IsBurstFire)
                                     {
                                         StartCoroutine(BurstFire());
                                     }
@@ -83,13 +83,13 @@ namespace _scripts.Weapons
         {
             Debug.Log("Reloading...");
             yield return new WaitForSeconds(weaponData.reloadTime);
-            currentBullets = weaponData.ammoCapacity;
+            currentBullets = weaponData.AmmoCapacity;
         }
 
         private void SimpleFire()
         {
-            float spreadPercent = Random.Range(weaponData.spreadPercentageMin/100, weaponData.spreadPercentageMax/100);
-            float deviation = weaponData.maxSpreadAngle * spreadPercent;
+            float spreadPercent = Random.Range(weaponData.SpreadPercentageMin/100, weaponData.SpreadPercentageMax/100);
+            float deviation = weaponData.MaxSpreadAngle * spreadPercent;
 
             float y = Random.Range(-deviation, deviation);
             float x = Random.Range(-deviation, deviation);
@@ -109,7 +109,7 @@ namespace _scripts.Weapons
         
         IEnumerator BurstFire()
         {
-            for (int i = 0; i < weaponData.burstProjectileCount; i++)
+            for (int i = 0; i < weaponData.BurstProjectileCount; i++)
             {
                 SimpleFire();
                 yield return new WaitForSeconds(.05f);

@@ -12,6 +12,8 @@ namespace _scripts.Core
         public event Action OnDash;
         public event Action<Vector2> OnRotate;
         public event Action<Device> OnDeviceChange;
+        public event Action OnShowUI;
+        public event Action OnShowInventory;
         public event Action OnAttack;
         
         private InputDevice _currentDevice;
@@ -30,7 +32,23 @@ namespace _scripts.Core
             _controls.Player.Attack.started += Attack;
             _controls.Player.Dash.performed += Dash;
             _controls.Player.Dash.started += Dash;
+            _controls.UI.Enable();
+            _controls.UI.Menu.started += ShowMenuUI;
+            _controls.UI.Inventory.started += ShowInventory;
+
         }
+
+        private void ShowInventory(InputAction.CallbackContext obj)
+        {
+            OnShowInventory?.Invoke();
+        }
+
+        private void ShowMenuUI(InputAction.CallbackContext obj)
+        {
+            OnShowUI?.Invoke();
+            
+        }
+
         private void OnDisable()
         {
             _controls.Player.Move.performed -= Move;
@@ -43,6 +61,9 @@ namespace _scripts.Core
             _controls.Player.Dash.performed -= Dash;
             _controls.Player.Dash.started -= Dash;
             _controls.Player.Disable();
+            _controls.UI.Menu.started -= ShowMenuUI;
+            _controls.UI.Inventory.started -= ShowInventory;
+            _controls.UI.Disable();
             
         }
         private void Rotate(InputAction.CallbackContext context)

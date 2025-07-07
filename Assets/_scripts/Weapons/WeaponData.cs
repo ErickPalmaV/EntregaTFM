@@ -50,7 +50,7 @@ namespace _scripts.Weapons
 
         [Header("Ammunition & Capacity")]
         [Tooltip("Weapon's magazine capacity. A value like -1 can be interpreted as infinite ammo.")]
-        public int ammoCapacity = 30;
+        private int ammoCapacity = 30;
         [Tooltip("Reload time in seconds. A value of 0 might mean the weapon doesn't reload.")]
         public float reloadTime = 1f;
         [Tooltip("Amount of ammunition consumed per shot or damage tick.")]
@@ -103,5 +103,14 @@ namespace _scripts.Weapons
         [Header("Upgrade System Link")]
         [Tooltip("Reference to the ScriptableObject defining the upgrade tree for this weapon type. Replace 'ScriptableObject' with your specific data type if available (e.g., UpgradeTreeData).")]
         public ScriptableObject upgradeTreeDefinition;
+
+        public float FireRate { get => fireRate; set => fireRate = value; }
+        public int ProjectilesPerShot { get => projectilesPerShot; set => projectilesPerShot = value; }
+        public float SpreadPercentageMin { get => spreadPercentageMin; set => spreadPercentageMin = value; }
+        public float SpreadPercentageMax { get => spreadPercentageMax; set => spreadPercentageMax = value; }
+        public float MaxSpreadAngle { get => maxSpreadAngle; set => maxSpreadAngle = value; }
+        public bool IsBurstFire { get => isBurstFire; set => isBurstFire = value; }
+        public int BurstProjectileCount { get => burstProjectileCount; set => burstProjectileCount = value; }
+        public int AmmoCapacity { get => ammoCapacity; set => ammoCapacity = value; }
     }
 }
