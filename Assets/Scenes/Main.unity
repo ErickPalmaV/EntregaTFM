@@ -136,7 +136,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1 &215980478 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3753340929311078570, guid: abc8d3d620d7f22479758e30e447ba89, type: 3}
@@ -154,7 +153,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -333,7 +331,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 23a631fa277d17e45a58088e1685699b, type: 3}
   m_Name: 
@@ -435,11 +433,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   inputManager: {fileID: 11400000, guid: 8a1c50d4de29759439f584cd4c19d1f8, type: 2}
   characterController: {fileID: 453473326}
+<<<<<<< Updated upstream
   movementSpeed: 10
   dashSpeed: 10
   dashDuration: 0.2
   isDashing: 0
+=======
+  weapon: {fileID: 0}
+  playerData: {fileID: 11400000, guid: c812afbaab401d64e81f49845d543cb7, type: 2}
+>>>>>>> Stashed changes
   body: {fileID: 483640673}
+  rotationLook: {fileID: 0}
 --- !u!114 &453473330
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -452,7 +456,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ebff49b8674040a0b494db7adecdcbe0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  rotationSpeed: 10
 --- !u!114 &453473331
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1011,6 +1014,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 23153187149890736, guid: 367c6fe1a26480944a9793eb305d824f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 76ca9014fd139fb4eb8f9149e56c5219, type: 2}
     - target: {fileID: 64124186067310608, guid: 367c6fe1a26480944a9793eb305d824f, type: 3}
       propertyPath: m_Convex
       value: 1
@@ -1037,7 +1044,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1 &1682273875 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3787420133300692020, guid: 4f9dab78c4eac3c4db5e2fba630dd33e, type: 3}
@@ -1055,7 +1061,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1001 &1907742691
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1194,7 +1199,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1001 &4462757807683369562
 PrefabInstance:
   m_ObjectHideFlags: 0
