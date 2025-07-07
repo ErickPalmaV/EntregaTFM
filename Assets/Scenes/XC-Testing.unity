@@ -136,7 +136,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1 &215980478 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3753340929311078570, guid: abc8d3d620d7f22479758e30e447ba89, type: 3}
@@ -154,7 +153,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -435,8 +433,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   inputManager: {fileID: 11400000, guid: 8a1c50d4de29759439f584cd4c19d1f8, type: 2}
   characterController: {fileID: 453473326}
-  weapon: {fileID: 2117223227}
-  movementSpeed: 10
+  weapon: {fileID: 2073059384}
+  playerData: {fileID: 11400000, guid: c812afbaab401d64e81f49845d543cb7, type: 2}
   body: {fileID: 483640673}
 --- !u!114 &453473330
 MonoBehaviour:
@@ -450,7 +448,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ebff49b8674040a0b494db7adecdcbe0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  rotationSpeed: 10
 --- !u!114 &453473331
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1009,7 +1006,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1 &1682273875 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3787420133300692020, guid: 4f9dab78c4eac3c4db5e2fba630dd33e, type: 3}
@@ -1027,7 +1023,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1001 &1907742691
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1139,15 +1134,10 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2587487473842100365, guid: a73243bc37ed97442b5f093077bf7f03, type: 3}
   m_PrefabInstance: {fileID: 3838228422067951442}
   m_PrefabAsset: {fileID: 0}
---- !u!4 &2117223226 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 3245682540295441080, guid: 8db9b6763af4db34caf74dd39b7963f5, type: 3}
-  m_PrefabInstance: {fileID: 115020918146154388}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &2117223227 stripped
+--- !u!114 &2073059384 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2064138720882776967, guid: 8db9b6763af4db34caf74dd39b7963f5, type: 3}
-  m_PrefabInstance: {fileID: 115020918146154388}
+  m_CorrespondingSourceObject: {fileID: 1029861377474646669, guid: a73243bc37ed97442b5f093077bf7f03, type: 3}
+  m_PrefabInstance: {fileID: 3838228422067951442}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
@@ -1155,6 +1145,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cb827c5f87e41454482411119e4014ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!4 &2117223226 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3245682540295441080, guid: 8db9b6763af4db34caf74dd39b7963f5, type: 3}
+  m_PrefabInstance: {fileID: 115020918146154388}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &115020918146154388
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1225,7 +1220,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8332665189455465266, guid: 8db9b6763af4db34caf74dd39b7963f5, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1309,7 +1304,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1001 &3838228422067951442
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1328,7 +1322,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1278041850711358408, guid: a73243bc37ed97442b5f093077bf7f03, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2587487473842100365, guid: a73243bc37ed97442b5f093077bf7f03, type: 3}
       propertyPath: m_LocalPosition.x

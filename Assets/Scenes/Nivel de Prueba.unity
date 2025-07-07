@@ -136,7 +136,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1001 &179853622
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -215,7 +214,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -496,10 +494,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   inputManager: {fileID: 11400000, guid: 8a1c50d4de29759439f584cd4c19d1f8, type: 2}
   characterController: {fileID: 453473326}
-  movementSpeed: 10
-  dashSpeed: 10
-  dashDuration: 0.2
-  isDashing: 0
+  weapon: {fileID: 0}
+  playerData: {fileID: 11400000, guid: c812afbaab401d64e81f49845d543cb7, type: 2}
   body: {fileID: 483640673}
 --- !u!114 &453473330
 MonoBehaviour:
@@ -513,7 +509,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ebff49b8674040a0b494db7adecdcbe0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  rotationSpeed: 10
 --- !u!114 &453473331
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1582,7 +1577,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1001 &1443534403
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1783,7 +1777,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1001 &1763815687
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2044,7 +2037,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a02411266f4ea4aa37d65c739f8eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cinemachineConfiner3D: {fileID: 938168400}
 --- !u!1001 &4462757807683369562
 PrefabInstance:
   m_ObjectHideFlags: 0
