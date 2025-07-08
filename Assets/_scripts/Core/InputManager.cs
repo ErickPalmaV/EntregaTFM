@@ -85,7 +85,6 @@ namespace _scripts.Core
 
         private void Attack(InputAction.CallbackContext context)
         {
-            Debug.Log(context.ReadValue<float>());
             OnAttack?.Invoke();
             CheckDevice(context);
         }

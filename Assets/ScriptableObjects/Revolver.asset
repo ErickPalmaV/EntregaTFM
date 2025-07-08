@@ -18,13 +18,14 @@ MonoBehaviour:
   weaponIcon: {fileID: 21300000, guid: a22f8d2f0fe177644bec2827427c2819, type: 3}
   weaponType: 0
   firingMode: 0
-  fireRate: 2
+  fireRate: 4
   projectilesPerShot: 1
   spreadPercentageMin: 2
   spreadPercentageMax: 3
   maxSpreadAngle: 5
   isBurstFire: 0
   burstProjectileCount: 3
+  ammoCapacity: -1
   reloadTime: 0
   ammoConsumedPerShot: 1
   defaultProjectileData: {fileID: 11400000, guid: 5dfea2a3b4c75194a91c9d89a500bd24, type: 2}

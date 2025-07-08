@@ -54,6 +54,7 @@ namespace _scripts.Player
             inputManager.OnDeviceChange += DeviceChange;
             inputManager.OnAttack += Attack;
             inputManager.OnDash += HandleDash;
+            weapon.Configure(gameObject.tag);
         }
 
         private void Attack()

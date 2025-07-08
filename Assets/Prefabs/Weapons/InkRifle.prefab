@@ -48,6 +48,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   weaponData: {fileID: 11400000, guid: 9ee261324f4f39f468f743c56303dee7, type: 2}
   firePoint: {fileID: 3755338950109650189}
+  projectileData: {fileID: 11400000, guid: a5139c4083f324b4c93dc8806cbc13a1, type: 2}
   projectilePool: {fileID: 0}
 --- !u!1 &5547040273368536390
 GameObject:

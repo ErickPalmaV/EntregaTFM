@@ -11,7 +11,7 @@ namespace _scripts.Weapons
 
         [Header("Core Stats")]
         [Tooltip("Base damage inflicted by the projectile upon hitting a damageable target.")] // Based on GDD "Daño base" [cite: 90]
-        public float damage = 1f;
+        public int damage = 20;
         [Tooltip("Travel speed of the projectile in meters per second (m/s). Not directly applicable to area attacks like Spraygun.")] // Based on GDD "Velocidad" [cite: 90]
         public float speed = 50f;
         [Tooltip("Lifetime of the projectile in seconds before it disappears if it doesn't hit anything. Not directly applicable to area attacks.")] // Based on GDD "Tiempo de Vida" [cite: 90]
