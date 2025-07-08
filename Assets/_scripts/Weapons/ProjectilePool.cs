@@ -5,34 +5,59 @@ namespace _scripts.Weapons
 {
     public class ProjectilePool : MonoBehaviour
     {
-
         private List<GameObject> pooledProjectiles = new List<GameObject>();
-        private int amountToPool = 20;
-
-        [SerializeField] private GameObject projectilePrefab;
-
+        [SerializeField] private int initialsize = 20;
+        [SerializeField] private ProjectileData[] projectiles;
+        private Dictionary<ProjectileData, Queue<Projectile>> _poolDictionary;
         void Start()
         {
-            for (int i = 0; i < amountToPool; i++)
+            _poolDictionary = new Dictionary<ProjectileData, Queue<Projectile>>();
+            
+            foreach ( ProjectileData projectile in projectiles)
             {
-                GameObject obj = Instantiate(projectilePrefab);
-                obj.SetActive(false);
-                pooledProjectiles.Add(obj);
+                Queue<Projectile> projectileQueue = new Queue<Projectile>();
+                for (int i = 0; i < initialsize; i++)
+                {
+                    Projectile newProjectile = CreateNewProjectile(projectile);
+                    projectileQueue.Enqueue(newProjectile);
+                }
+                _poolDictionary.Add(projectile, projectileQueue);
             }
         }
-
-        public GameObject GetPooledObject()
+        
+        public Projectile GetProjectile(ProjectileData data , string tagOwner)
         {
-            
-            for (int i = 0; i < pooledProjectiles.Count; i++)
+            if (_poolDictionary[data].Count > 0)
             {
-                if (!pooledProjectiles[i].activeInHierarchy)
-                {
-                    return pooledProjectiles[i];
-                }
+                var projectileToSpawn = _poolDictionary[data].Dequeue();
+                projectileToSpawn.gameObject.SetActive(true);
+                projectileToSpawn.TagOrigin = tagOwner;
+                return projectileToSpawn;
             }
-
             return null;
         }
+        public void ReturnProjectile(Projectile projectile)
+        {
+            projectile.gameObject.SetActive(false);
+            if (_poolDictionary.ContainsKey(projectile.ProjectileData))
+            {
+                _poolDictionary[projectile.ProjectileData].Enqueue(projectile);
+            }
+            else
+            {
+                Debug.LogWarning($"Trying to return a projectile ({projectile.name}) to a non-existent pool. It will be destroyed instead.");
+                Destroy(projectile.gameObject);
+            }
+        }
+
+        private Projectile CreateNewProjectile(ProjectileData projectile)
+        {
+            GameObject newProjectile = Instantiate(projectile.projectilePrefab);
+            Projectile newProjectileScript = newProjectile.GetComponent<Projectile>();
+            newProjectileScript.Pool = this;
+            newProjectile.SetActive(false);
+            return newProjectileScript;
+        }
     }
+    
 }

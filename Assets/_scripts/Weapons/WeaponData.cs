@@ -50,7 +50,7 @@ namespace _scripts.Weapons
 
         [Header("Ammunition & Capacity")]
         [Tooltip("Weapon's magazine capacity. A value like -1 can be interpreted as infinite ammo.")]
-        private int ammoCapacity = 30;
+        public int ammoCapacity = 30;
         [Tooltip("Reload time in seconds. A value of 0 might mean the weapon doesn't reload.")]
         public float reloadTime = 1f;
         [Tooltip("Amount of ammunition consumed per shot or damage tick.")]

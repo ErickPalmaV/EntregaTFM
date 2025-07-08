@@ -9,10 +9,17 @@ namespace _scripts.Weapons
     {
         [SerializeField] WeaponData weaponData;
         [SerializeField] private Transform firePoint;
+        [SerializeField] private ProjectileData projectileData;
         [SerializeField] private ProjectilePool projectilePool;
         private float nextFireTime = 0f;
         private bool canShoot = false;
         private int currentBullets;
+        private string ownerTag;
+
+        public void Configure( string entityTagOrigin)
+        {
+            ownerTag = entityTagOrigin;
+        }
 
         void Start()
         {
@@ -90,20 +97,17 @@ namespace _scripts.Weapons
         {
             float spreadPercent = Random.Range(weaponData.SpreadPercentageMin/100, weaponData.SpreadPercentageMax/100);
             float deviation = weaponData.MaxSpreadAngle * spreadPercent;
-
-            float y = Random.Range(-deviation, deviation);
             float x = Random.Range(-deviation, deviation);
-            Quaternion spreadRotation = Quaternion.Euler(x, y, 0);
-
+            Quaternion spreadRotation = Quaternion.Euler(x, 0, 0);
             Vector3 shootDirection = spreadRotation * firePoint.forward;
-
-            GameObject projectile = projectilePool.GetPooledObject();
-
-            if (projectile != null)
+            Projectile projectile = projectilePool.GetProjectile(projectileData , ownerTag);
+            if (projectile)
             {
-                projectile.transform.position = firePoint.position;
-                projectile.transform.rotation = Quaternion.LookRotation(shootDirection);
-                projectile.SetActive(true);
+                var obj = projectile.gameObject;
+                obj.transform.position = firePoint.position;
+                obj.transform.rotation = Quaternion.LookRotation(shootDirection);
+                obj.SetActive(true);
+                projectile.Launch();
             }
         }
         
