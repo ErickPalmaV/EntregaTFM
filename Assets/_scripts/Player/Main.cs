@@ -54,7 +54,19 @@ namespace _scripts.Player
             inputManager.OnDeviceChange += DeviceChange;
             inputManager.OnAttack += Attack;
             inputManager.OnDash += HandleDash;
+            inputManager.OnNextWeapon += NextWeapon;
+            inputManager.OnPreviousWeapon += PreviousWeapon;
             weapon.Configure(gameObject.tag);
+        }
+
+        private void PreviousWeapon()
+        {
+            weapon = WeaponManager.instance.GetPreviousWeapon();
+        }
+
+        private void NextWeapon()
+        {
+            weapon = WeaponManager.instance.GetNextWeapon();
         }
 
         private void Attack()
