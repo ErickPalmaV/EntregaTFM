@@ -6,65 +6,27 @@ namespace FSM_ToonTerror
 {
     public class AttackState : State<ToonTerror>
     {
-        bool canShoot = false;
-        float shootTimer = 0f;
-        float throwBombsTimer = 0f;
-
         public AttackState(ToonTerror enemy, StateMachine<ToonTerror> stateMachine) : base(enemy, stateMachine) { }
 
         public override void Enter()
         {
-            shootTimer = 0f;
-            throwBombsTimer = 0f;
-            canShoot = false;
+            
         }
 
         public override void Update()
         {
-            shootTimer += Time.deltaTime;
-            throwBombsTimer += Time.deltaTime;
+            enemy.ThrowBombsTimer += Time.deltaTime;
+            enemy.RotateToPlayer();
+            enemy.AttackWithWeapon();
 
-            if (throwBombsTimer >= enemy.TimeToThrowBombs)
+            if (enemy.ThrowBombsTimer >= enemy.TimeToThrowBombs)
             {
                 stateMachine.ChangeState(enemy.ThrowBombsState);
             }
 
-            if (canShoot)
-            {
-                ShootToPlayer();
-            }
-            else
-            {
-                MoveToPlayer();
-            }
-        }
-
-        public override void Exit()
-        {
-
-        }
-
-        private void MoveToPlayer()
-        {
-            enemy.transform.position = Vector3.MoveTowards(enemy.transform.position, enemy.Player.transform.position, Time.deltaTime * enemy.MovementSpeed);
-
-            if (enemy.CanAttackPlayer())
-            {
-                canShoot = true;
-            }
-        }
-
-        private void ShootToPlayer()
-        {
-            if (shootTimer >= enemy.TimeBetweenAttacks)
-            {
-                Shoot();
-                shootTimer = 0f;
-            }
-
             if (!enemy.CanSeePlayer())
             {
-                canShoot = false;
+                stateMachine.ChangeState(enemy.ChaseState);
             }
 
             if (enemy.CanRunAway())
@@ -80,12 +42,9 @@ namespace FSM_ToonTerror
             }
         }
 
-        private void Shoot()
+        public override void Exit()
         {
-            for (int i = 0; i < enemy.NumberOfAttacks; i++)
-            {
-                Debug.Log("Disparos al Jugador");
-            }
+
         }
     }
 }
