@@ -1,5 +1,6 @@
 using Enemy;
 using FiniteStateMachine;
+using TMPro;
 using UnityEngine;
 
 namespace FSM_ToonTerror
@@ -9,11 +10,14 @@ namespace FSM_ToonTerror
         private int bombsThrown;
         private float throwTimer = 0f;
         private bool reachedPoint = false;
+        private Vector3 lastPosition;
 
         public ThrowBombsState(ToonTerror enemy, StateMachine<ToonTerror> stateMachine) : base(enemy, stateMachine) { }
 
         public override void Enter()
         {
+            lastPosition = enemy.transform.position;
+            enemy.ThrowBombsTimer = 0f;
             bombsThrown = 0;
             throwTimer = 0f;
             reachedPoint = false;
@@ -23,11 +27,16 @@ namespace FSM_ToonTerror
         {
             if (!reachedPoint)
             {
-                MoveToTargetPoint();
+                MoveTo(enemy.TargetPositionToThrowBombs.position);
+                if (Vector3.Distance(enemy.transform.position, enemy.TargetPositionToThrowBombs.position) < 0.1f)
+                {
+                    reachedPoint = true;
+                }
             }
             else
             {
                 throwTimer += Time.deltaTime;
+                enemy.RotateToPlayer();
 
                 if (bombsThrown < enemy.BombsToThrow && throwTimer >= enemy.TimeBetweenThrowBombs)
                 {
@@ -44,7 +53,14 @@ namespace FSM_ToonTerror
                     }
                     else
                     {
-                        stateMachine.ChangeState(enemy.AttackState);
+                        if (Vector3.Distance(enemy.transform.position, lastPosition) < 0.1f)
+                        {
+                            stateMachine.ChangeState(enemy.ChaseState);
+                        }
+                        else
+                        {
+                            MoveTo(lastPosition);
+                        }
                     }
                 }
             }
@@ -55,18 +71,13 @@ namespace FSM_ToonTerror
 
         }
 
-        private void MoveToTargetPoint()
+        private void MoveTo(Vector3 targetPosition)
         {
             enemy.transform.position = Vector3.MoveTowards(
                 enemy.transform.position,
-                enemy.TargetPositionToThrowBombs.position,
-                (enemy.MovementSpeed * 2f) * Time.deltaTime
+                targetPosition,
+                (enemy.FastestSpeed) * Time.deltaTime
             );
-
-            if (Vector3.Distance(enemy.transform.position, enemy.TargetPositionToThrowBombs.position) < 0.1f)
-            {
-                reachedPoint = true;
-            }
         }
 
         private void ThrowBomb()
@@ -77,9 +88,11 @@ namespace FSM_ToonTerror
                 Quaternion rotation = Quaternion.LookRotation(direction);
 
                 GameObject bomb = GameObject.Instantiate(enemy.BombPrefab, enemy.transform.position, rotation);
+                bomb.transform.localScale = Vector3.one * 5f;
+                bomb.AddComponent<Rigidbody>();
                 if (bomb.TryGetComponent<Rigidbody>(out var rb))
                 {
-                    rb.linearVelocity = direction * 8f;
+                    rb.linearVelocity = direction * 20f;
                 }
             }
         }

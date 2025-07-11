@@ -27,11 +27,12 @@ namespace FSM_ToonTerror
         {
             Vector3 awayDirection = (enemy.transform.position - enemy.Player.position).normalized;
             awayDirection.y = 0;
+            enemy.RotateTowardsMovement(awayDirection);
             enemy.transform.position += enemy.RunAwaySpeed * Time.deltaTime * awayDirection;
 
             if (!enemy.CanAttackPlayer())
             {
-                stateMachine.ChangeState(enemy.AttackState);
+                stateMachine.ChangeState(enemy.ChaseState);
             }
         }
     }

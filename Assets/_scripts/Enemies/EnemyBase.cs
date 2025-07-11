@@ -1,4 +1,6 @@
+using _scripts.Weapons;
 using UnityEngine;
+using UnityEngine.AI;
 
 namespace Enemy
 {
@@ -6,13 +8,13 @@ namespace Enemy
     {
         [Header("Configuración general del enemigo")]
         [SerializeField] protected Transform player;
-        [SerializeField] protected float movementSpeed;
-        [SerializeField] protected float maxDistanceToPlayer;
-        [SerializeField] protected int currentPhase = 1;
+        [SerializeField] protected Weapon weapon;
+
+        protected NavMeshAgent navMeshAgent;
+        protected int currentPhase = 1;
 
         // Propiedades accesibles desde fuera de la clase
         public Transform Player { get => player; }
-        public float MovementSpeed { get => movementSpeed; }
         public int CurrentPhase { get => currentPhase; }
     }
 }

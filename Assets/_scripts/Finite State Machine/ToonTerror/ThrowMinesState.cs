@@ -10,8 +10,9 @@ namespace FSM_ToonTerror
 
         public override void Enter()
         {
+            enemy.RotateToPlayer();
             Explosion();
-            stateMachine.ChangeState(enemy.AttackState);
+            stateMachine.ChangeState(enemy.ChaseState);
         }
 
         public override void Update()

@@ -15,31 +15,10 @@ namespace FSM_PieNamite
 
         public override void Enter()
         {
-            LongJump();
+            enemy.JumpToPlayer();
         }
 
         public override void Update()
-        {
-            Timer();
-        }
-
-        public override void Exit()
-        {
-
-        }
-
-        private void LongJump()
-        {
-            Vector3 direction = (enemy.Player.transform.position - enemy.transform.position).normalized;
-
-            if (enemy.TryGetComponent<Rigidbody>(out var rb))
-            {
-                rb.linearVelocity = Vector3.zero;
-                rb.AddForce((direction + Vector3.up) * enemy.LongJumpForce, ForceMode.VelocityChange);
-            }
-        }
-
-        private void Timer()
         {
             timer += Time.deltaTime;
 
@@ -47,6 +26,11 @@ namespace FSM_PieNamite
             {
                 stateMachine.ChangeState(enemy.ExplosiveAttackState);
             }
+        }
+
+        public override void Exit()
+        {
+
         }
     }
 }
