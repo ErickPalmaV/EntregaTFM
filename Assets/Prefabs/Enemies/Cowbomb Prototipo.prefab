@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 1944225099490147783}
   - component: {fileID: 8146026481733780668}
   - component: {fileID: 6595287878169238759}
+  - component: {fileID: 6499152277785967933}
   m_Layer: 0
   m_Name: Cowbomb Prototipo
   m_TagString: Untagged
@@ -147,13 +148,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   player: {fileID: 0}
   weapon: {fileID: 7550260713234932588}
-  movementSpeed: 5
-  rotationSpeed: 5
-  maxDistanceToPlayer: 10
+  EnemyData: {fileID: 11400000, guid: 62c3421fa1619ee48b85d8ae14c5d8f3, type: 2}
   playerDetectionDistance: 12
+  rotationSpeed: 5
   rammingSpeed: 12
   timeToCrazyCharge: 2
   distanceToCrazyCharge: 5
+--- !u!114 &6499152277785967933
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4536473674641060959}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc330dd77690f644e8322c2d77b834a8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &9183018389597355254
 PrefabInstance:
   m_ObjectHideFlags: 0

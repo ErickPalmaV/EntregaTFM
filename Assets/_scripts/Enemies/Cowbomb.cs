@@ -28,10 +28,10 @@ namespace Enemy
         public CrazyChargeState CrazyChargeState { get; private set; }
         public DefeatedState DefeatedState { get; private set; }
 
-        private void Awake()
-        {
+        protected override void Awake()
+        {  
+            base.Awake();
             navMeshAgent = GetComponent<NavMeshAgent>();
-
             StateMachine = new StateMachine<Cowbomb>();
             ChaseState = new ChaseState(this, StateMachine);
             AttackState = new AttackState(this, StateMachine);
