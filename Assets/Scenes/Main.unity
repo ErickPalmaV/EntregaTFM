@@ -119,6 +119,11 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &293951673 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5558761630561373813, guid: d4f16252aad65bf44957c6ad5e72e2d4, type: 3}
+  m_PrefabInstance: {fileID: 881870920}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -208,7 +213,7 @@ Transform:
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
   m_LocalRotation: {x: 0.46193978, y: 0.33141357, z: -0.19134171, w: 0.8001032}
-  m_LocalPosition: {x: 53.42604, y: 19.2, z: -142.43398}
+  m_LocalPosition: {x: 57.46604, y: 19.2, z: -142.67397}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1073,6 +1078,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2959779246781128227, guid: d4f16252aad65bf44957c6ad5e72e2d4, type: 3}
+      propertyPath: gameManager
+      value: 
+      objectReference: {fileID: 11400000, guid: 31cf4871a3e707e46b1635468b4b4d30, type: 2}
     - target: {fileID: 5558761630561373813, guid: d4f16252aad65bf44957c6ad5e72e2d4, type: 3}
       propertyPath: m_Name
       value: Player
@@ -1087,7 +1096,7 @@ PrefabInstance:
       objectReference: {fileID: 1977190965}
     - target: {fileID: 8815808179777333563, guid: d4f16252aad65bf44957c6ad5e72e2d4, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 59.79
+      value: 63.83
       objectReference: {fileID: 0}
     - target: {fileID: 8815808179777333563, guid: d4f16252aad65bf44957c6ad5e72e2d4, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1095,7 +1104,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8815808179777333563, guid: d4f16252aad65bf44957c6ad5e72e2d4, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -136.07
+      value: -136.31
       objectReference: {fileID: 0}
     - target: {fileID: 8815808179777333563, guid: d4f16252aad65bf44957c6ad5e72e2d4, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1128,13 +1137,32 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5558761630561373813, guid: d4f16252aad65bf44957c6ad5e72e2d4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 881870929}
   m_SourcePrefab: {fileID: 100100000, guid: d4f16252aad65bf44957c6ad5e72e2d4, type: 3}
 --- !u!4 &881870921 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8815808179777333563, guid: d4f16252aad65bf44957c6ad5e72e2d4, type: 3}
   m_PrefabInstance: {fileID: 881870920}
   m_PrefabAsset: {fileID: 0}
+--- !u!208 &881870929
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 293951673}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 0
+  m_Extents: {x: 0.5, y: 1, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &938168396
 GameObject:
   m_ObjectHideFlags: 0
@@ -1224,7 +1252,7 @@ Transform:
   m_GameObject: {fileID: 938168396}
   serializedVersion: 2
   m_LocalRotation: {x: 0.46193978, y: 0.33141357, z: -0.19134171, w: 0.8001032}
-  m_LocalPosition: {x: 53.42604, y: 19.2, z: -142.43398}
+  m_LocalPosition: {x: 57.46604, y: 19.2, z: -142.67397}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

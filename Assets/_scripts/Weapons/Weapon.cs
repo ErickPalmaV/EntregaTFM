@@ -118,5 +118,13 @@ namespace _scripts.Weapons
                 yield return new WaitForSeconds(.05f);
             }
         }
+
+        public void SetPool(ProjectilePool pool)
+        {
+            if (pool != null)
+            {
+                projectilePool = pool;
+            }
+        }
     }
 }

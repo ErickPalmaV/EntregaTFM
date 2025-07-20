@@ -24,6 +24,7 @@ MonoBehaviour:
   maxSpreadAngle: 5
   isBurstFire: 0
   burstProjectileCount: 3
+  ammoCapacity: -1
   reloadTime: 0
   ammoConsumedPerShot: 0
   defaultProjectileData: {fileID: 11400000, guid: 5dfea2a3b4c75194a91c9d89a500bd24, type: 2}
