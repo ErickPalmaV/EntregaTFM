@@ -15,6 +15,7 @@ namespace Enemy
         protected NavMeshAgent navMeshAgent;
         protected int currentPhase = 1;
         [SerializeField] private int _currentHealth;
+        [SerializeField] protected SO_GameManager gameManager;
 
         // Propiedades accesibles desde fuera de la clase
         public Transform Player => player;
@@ -31,7 +32,13 @@ namespace Enemy
         public event Action<int> OnHealed;
         public event Action OnRevived;
 
-        protected virtual  void Awake()
+        protected void OnEnable()
+        {
+            weapon.SetPool(GameObject.FindAnyObjectByType<ProjectilePool>());
+            player = gameManager.GetPlayerPosition();
+        }
+
+        protected virtual void Awake()
         {
             _currentHealth = EnemyData.maxHealth;
         }
