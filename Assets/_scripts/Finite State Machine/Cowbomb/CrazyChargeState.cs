@@ -30,7 +30,8 @@ namespace FSM_Cowbomb
 
         private void MoveToPlayer()
         {
-            enemy.transform.position += chargeDirection * enemy.RammingSpeed * Time.deltaTime;
+            enemy.transform.position += enemy.RammingSpeed * Time.deltaTime * chargeDirection;
+            enemy.RotateTowardsMovement(chargeDirection);
 
             if (!enemy.CanAttackPlayer())
             {

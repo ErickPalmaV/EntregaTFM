@@ -15,28 +15,18 @@ namespace FSM_Cowbomb
         public override void Enter()
         {
             timer = 0f;
+            enemy.EnableNavMeshAgent(true);
         }
 
         public override void Exit()
         {
-            
+            enemy.EnableNavMeshAgent(false);
         }
 
         public override void Update()
         {
-            MoveToPlayer();
-        }
-
-        private void MoveToPlayer()
-        {
             timer += Time.deltaTime;
-
-            enemy.transform.position = Vector3.MoveTowards(enemy.transform.position, enemy.Player.transform.position, Time.deltaTime * enemy.MovementSpeed);
-
-            /*if (enemy.HealthPoints <= 0f)
-            {
-                stateMachine.ChangeState(enemy.ExplosiveAttackState);
-            }*/
+            enemy.MoveToPlayer();
 
             if (timer >= enemy.TimeToCrazyCharge && enemy.CanCrazyChargePlayer())
             {
@@ -45,7 +35,7 @@ namespace FSM_Cowbomb
             else if (enemy.CanAttackPlayer())
             {
                 stateMachine.ChangeState(enemy.AttackState);
-            }
+            } 
         }
     }
 }

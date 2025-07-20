@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace _scripts.Core
 {
-    public class GameManager : MonoBehaviour
+    public class CamaraSwitcher : MonoBehaviour
     {
         [SerializeField] private CinemachineConfiner3D cinemachineConfiner3D;
 
@@ -14,7 +14,9 @@ namespace _scripts.Core
             {
                 Debug.Log("Hola");
                 cinemachineConfiner3D.BoundingVolume = GetComponent<BoxCollider>();
+                Debug.Log("si llego");
             }
+
         }
     }
 }
