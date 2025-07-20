@@ -26,17 +26,14 @@ namespace _scripts.Weapons
             float distanceTraveled = Vector3.Distance(startPosition, transform.position);
             if (distanceTraveled >= projectileData.range)
             {
-                gameObject.SetActive(false);
+                pool.ReturnProjectile(this);
             }
         }
 
-        void OnEnable()
-        {
-          
-        }
 
         public void Launch()
         {
+            startPosition = transform.position;
             rb.linearVelocity = Vector3.zero;
             rb.angularVelocity = Vector3.zero;
             // Aplica la velocidad en la dirección a la que ya está apuntando
@@ -45,18 +42,17 @@ namespace _scripts.Weapons
 
         void OnCollisionEnter(Collision other)
         {
+            Debug.Log(other.gameObject.name);
             IDamageable damageable = other.gameObject.GetComponent<IDamageable>();
             if (damageable != null)
             {
                 if (!other.gameObject.CompareTag(tagOrigin))
                 {
                     damageable.TakeDamage(projectileData.damage); 
+                    
                 }
             }
-            else
-            {
-                pool.ReturnProjectile(this);
-            }
+            pool.ReturnProjectile(this);
         }
     }
 }

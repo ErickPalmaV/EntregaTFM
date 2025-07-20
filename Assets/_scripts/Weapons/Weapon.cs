@@ -41,7 +41,6 @@ namespace _scripts.Weapons
             {
                 if (canShoot)
                 {
-                    Debug.Log(string.Format("Shoot with {0}", weaponData.weaponName));
                     switch (weaponData.firingMode)
                     {
                         case FiringMode.SemiAutomatic:
