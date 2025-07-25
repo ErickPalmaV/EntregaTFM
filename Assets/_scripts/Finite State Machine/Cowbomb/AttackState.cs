@@ -6,15 +6,13 @@ namespace FSM_Cowbomb
 {
     public class AttackState : State<Cowbomb>
     {
-        float timer = 0f;
-
         public AttackState(Cowbomb enemy, StateMachine<Cowbomb> stateMachine) : base(enemy, stateMachine)
         {
         }
 
         public override void Enter()
         {
-            timer = 0f;
+            
         }
 
         public override void Exit()
@@ -24,7 +22,7 @@ namespace FSM_Cowbomb
 
         public override void Update()
         {
-            timer += Time.deltaTime;
+            enemy.RotateToPlayer();
             DropBombsToPlayer();
 
             /*if (enemy.HealthPoints <= 0f)
@@ -35,11 +33,7 @@ namespace FSM_Cowbomb
 
         private void DropBombsToPlayer()
         {
-            if (timer >= enemy.TimeBetweenAttacks)
-            {
-                Debug.Log("Disparos al Jugador");
-                timer = 0f;
-            }
+            enemy.AttackWithWeapon();
 
             if (enemy.CanCrazyChargePlayer())
             {

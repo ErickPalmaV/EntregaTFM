@@ -1,6 +1,7 @@
 using FiniteStateMachine;
 using FSM_PieNamite;
 using UnityEngine;
+using UnityEngine.AI;
 
 namespace Enemy
 {
@@ -27,6 +28,8 @@ namespace Enemy
 
         private void Awake()
         {
+            navMeshAgent = GetComponent<NavMeshAgent>();
+
             StateMachine = new StateMachine<PieNamite>();
             ChaseState = new ChaseState(this, StateMachine);
             LongJumpState = new LongJumpState(this, StateMachine);
@@ -44,23 +47,31 @@ namespace Enemy
             StateMachine.Update();
         }
 
-        private void OnDrawGizmos()
-        {
-            if (Player != null)
-            {
-                Gizmos.color = Color.yellow;
-                Vector3 direction = (Player.transform.position - transform.position).normalized;
-                Vector3 endPoint = transform.position + direction * maxDistanceToPlayer;
-                Gizmos.DrawLine(transform.position, endPoint);
-            }
-
-            Gizmos.color = Color.red;
-            Gizmos.DrawWireSphere(transform.position, explosionRadius);
-        }
-
         public bool CanAttackPlayer()
         {
-            return Vector3.Distance(transform.position, Player.position) < maxDistanceToPlayer;
+            return Vector3.Distance(transform.position, Player.position) < navMeshAgent.stoppingDistance;
+        }
+
+        public void MoveToPlayer()
+        {
+            MoveToPoint(player.transform.position);
+        }
+
+        public void MoveToPoint(Vector3 point)
+        {
+            navMeshAgent.destination = point;
+        }
+
+        public void JumpToPlayer()
+        {
+            navMeshAgent.enabled = false;
+            Vector3 direction = (player.transform.position - transform.position).normalized;
+
+            if (TryGetComponent<Rigidbody>(out var rb))
+            {
+                rb.linearVelocity = Vector3.zero;
+                rb.AddForce((direction + Vector3.up) * longJumpForce, ForceMode.VelocityChange);
+            }
         }
     }
 }

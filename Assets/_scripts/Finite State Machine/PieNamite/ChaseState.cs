@@ -22,17 +22,7 @@ namespace FSM_PieNamite
 
         public override void Update()
         {
-            MoveToPlayer();
-        }
-
-        private void MoveToPlayer()
-        {
-            enemy.transform.position = Vector3.MoveTowards(enemy.transform.position, enemy.Player.transform.position, Time.deltaTime * enemy.MovementSpeed);
-
-            /*if (enemy.HealthPoints <= 0f)
-            {
-                stateMachine.ChangeState(enemy.ExplosiveAttackState);
-            }*/
+            enemy.MoveToPlayer();
 
             if (enemy.CanAttackPlayer())
             {

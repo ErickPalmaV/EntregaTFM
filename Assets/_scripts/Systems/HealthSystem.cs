@@ -10,7 +10,7 @@ namespace _scripts.Systems
         private void OnEnable()
         {
             SystemMediator.OnDamaged += SetDamage;
-            SystemMediator.OnDamaged += SetHealth;
+            SystemMediator.OnHealed += SetHealth;
             SystemMediator.OnRevived += ResetHealth;
         }
         private void OnDisable()
@@ -19,6 +19,7 @@ namespace _scripts.Systems
         }
         private void SetDamage(int damage)
         {
+            Debug.Log(" Recibiendo daño: "+ damage);
             if(SystemMediator.IsInvincible)
                 return;
             SystemMediator.CurrentHealth -= damage;
@@ -26,6 +27,7 @@ namespace _scripts.Systems
             {
                 SystemMediator.Dead();
             }
+            Debug.Log(" Vida "+ SystemMediator.CurrentHealth );
         }
         private void SetHealth(int health)
         {

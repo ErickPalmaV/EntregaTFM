@@ -12,6 +12,7 @@ namespace _scripts.Core
         {
             if (other.gameObject.CompareTag("Player"))
             {
+                Debug.Log("Hola");
                 cinemachineConfiner3D.BoundingVolume = GetComponent<BoxCollider>();
                 Debug.Log("si llego");
             }

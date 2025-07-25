@@ -41,7 +41,6 @@ namespace _scripts.Weapons
             {
                 if (canShoot)
                 {
-                    Debug.Log(string.Format("Shoot with {0}", weaponData.weaponName));
                     switch (weaponData.firingMode)
                     {
                         case FiringMode.SemiAutomatic:
@@ -117,6 +116,14 @@ namespace _scripts.Weapons
             {
                 SimpleFire();
                 yield return new WaitForSeconds(.05f);
+            }
+        }
+
+        public void SetPool(ProjectilePool pool)
+        {
+            if (pool != null)
+            {
+                projectilePool = pool;
             }
         }
     }

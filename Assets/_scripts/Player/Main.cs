@@ -15,6 +15,7 @@ namespace _scripts.Player
         [SerializeField] Weapon weapon;
         [SerializeField] SO_PlayerData playerData;
         [SerializeField] Transform body;
+        [SerializeField] SO_GameManager gameManager;
         public event Action<Vector3> OnMove;
         public Transform BodyTransform { get => body; }
         public event Action<Vector2> OnRotate;
@@ -46,7 +47,12 @@ namespace _scripts.Player
             get => playerData.currentLookDirection;
             set => playerData.currentLookDirection = value;
         }
-        
+
+        private void Awake()
+        {
+            gameManager.player = this;
+        }
+
         private void OnEnable()
         {
             inputManager.OnMove += Move;

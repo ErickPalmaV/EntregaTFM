@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8c0e25b6d90ad24c947bfdbfbd7e806, type: 3}
+  m_Name: PistolaTinta
+  m_EditorClassIdentifier: 
+  weaponName: Pistola de Tinta
+  weaponDescription: Arma exclusiva de ToonTerror
+  weaponIcon: {fileID: 21300000, guid: a22f8d2f0fe177644bec2827427c2819, type: 3}
+  weaponType: 0
+  firingMode: 0
+  fireRate: 2
+  projectilesPerShot: 1
+  spreadPercentageMin: 0
+  spreadPercentageMax: 0
+  maxSpreadAngle: 0
+  isBurstFire: 0
+  burstProjectileCount: 3
+  ammoCapacity: -1
+  reloadTime: 0
+  ammoConsumedPerShot: 0
+  defaultProjectileData: {fileID: 11400000, guid: 5dfea2a3b4c75194a91c9d89a500bd24, type: 2}
+  muzzleFlashPrefab: {fileID: 0}
+  genericImpactEffectPrefab: {fileID: 0}
+  fireSound: {fileID: 0}
+  reloadSound: {fileID: 0}
+  emptyClipSound: {fileID: 0}
+  isChaingun: 0
+  chaingunMinTimeBetweenShotsRamp: 2
+  chaingunMaxTimeBetweenShotsRamp: 0.12
+  chaingunRampUpTime: 1
+  chaingunMovementSpeedModifier: 1
+  chaingunPreventsDash: 0
+  isSpraygun: 0
+  sprayConeAngle: 90
+  sprayMovementSpeedModifier: 1
+  sprayPreventsDash: 0
+  upgradeTreeDefinition: {fileID: 0}

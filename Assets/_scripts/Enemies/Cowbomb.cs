@@ -1,6 +1,7 @@
 using FiniteStateMachine;
 using FSM_Cowbomb;
 using UnityEngine;
+using UnityEngine.AI;
 
 namespace Enemy
 {
@@ -8,7 +9,7 @@ namespace Enemy
     {
         [Header("Configurar estado: Atacar")]
         [SerializeField] private float playerDetectionDistance;
-        [SerializeField] private float timeBetweenAttacks;
+        [SerializeField] private float rotationSpeed;
 
         [Header("Configurar estado: Embestida Enloquecida")]
         [SerializeField] private float rammingSpeed;
@@ -17,7 +18,6 @@ namespace Enemy
         [SerializeField] private float timeToCrazyCharge;
         [SerializeField] private float distanceToCrazyCharge;
 
-        public float TimeBetweenAttacks { get => timeBetweenAttacks; }
         public float RammingSpeed { get => rammingSpeed; }
         public float TimeToCrazyCharge { get => timeToCrazyCharge; }
 
@@ -28,8 +28,10 @@ namespace Enemy
         public CrazyChargeState CrazyChargeState { get; private set; }
         public DefeatedState DefeatedState { get; private set; }
 
-        private void Awake()
-        {
+        protected override void Awake()
+        {  
+            base.Awake();
+            navMeshAgent = GetComponent<NavMeshAgent>();
             StateMachine = new StateMachine<Cowbomb>();
             ChaseState = new ChaseState(this, StateMachine);
             AttackState = new AttackState(this, StateMachine);
@@ -47,24 +49,36 @@ namespace Enemy
             StateMachine.Update();
         }
 
-        private void OnDrawGizmos()
+        public void EnableNavMeshAgent(bool value)
         {
-            if (Player != null)
+            navMeshAgent.enabled = value;
+        }
+
+        public void MoveToPlayer()
+        {
+            navMeshAgent.destination = player.transform.position;
+        }
+
+        public void RotateToPlayer()
+        {
+            RotateTowardsMovement((player.transform.position - transform.position).normalized);
+        }
+
+        public void RotateTowardsMovement(Vector3 direction)
+        {
+            if (direction != Vector3.zero)
             {
-                Vector3 direction = (Player.transform.position - transform.position).normalized;
-                Vector3 endPoint = transform.position + direction * maxDistanceToPlayer;
-                Gizmos.color = Color.yellow;
-                Gizmos.DrawLine(transform.position, endPoint);
+                Quaternion targetRotation = Quaternion.LookRotation(direction);
+                transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, Time.deltaTime * rotationSpeed);
             }
+        }
 
-            Gizmos.color = Color.yellow;
-            Gizmos.DrawWireSphere(transform.position, playerDetectionDistance);
-
-            Gizmos.color = Color.magenta;
-            Gizmos.DrawWireSphere(transform.position, distanceToCrazyCharge);
-
-            Gizmos.color = Color.red;
-            Gizmos.DrawWireSphere(transform.position, maxDistanceToPlayer);
+        public void AttackWithWeapon()
+        {
+            if (weapon != null)
+            {
+                weapon.Shoot();
+            }
         }
 
         public bool CanSeePlayer()
@@ -74,7 +88,7 @@ namespace Enemy
 
         public bool CanAttackPlayer()
         {
-            return Vector3.Distance(transform.position, Player.position) < maxDistanceToPlayer;
+            return Vector3.Distance(transform.position, Player.position) < navMeshAgent.stoppingDistance;
         }
 
         public bool CanCrazyChargePlayer()

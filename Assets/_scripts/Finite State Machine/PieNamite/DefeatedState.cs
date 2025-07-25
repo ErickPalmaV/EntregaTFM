@@ -12,7 +12,7 @@ namespace FSM_PieNamite
 
         public override void Enter()
         {
-            Death();
+            GameObject.Destroy(enemy.gameObject);
         }
 
         public override void Update()
@@ -23,11 +23,6 @@ namespace FSM_PieNamite
         public override void Exit()
         {
 
-        }
-
-        private void Death()
-        {
-            GameObject.Destroy(enemy.gameObject);
         }
     }
 }

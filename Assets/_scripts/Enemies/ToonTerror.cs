@@ -1,6 +1,7 @@
 using FiniteStateMachine;
 using FSM_ToonTerror;
 using UnityEngine;
+using UnityEngine.AI;
 
 namespace Enemy
 {
@@ -8,10 +9,9 @@ namespace Enemy
     {
         [Header("Configurar estado: Atacar")]
         [SerializeField] private float playerDetectionDistance;
-        [SerializeField] private float timeBetweenAttacks;
-        [SerializeField] private int numberOfAttacks;
         [SerializeField] private float distanceToRunAway;
         [SerializeField] private float timeToThrowBombs;
+        [SerializeField] private float rotationSpeed;
 
         [Header("Configurar estado: Huir")]
         [SerializeField] private float runAwaySpeed;
@@ -20,6 +20,7 @@ namespace Enemy
         [SerializeField] private Transform targetPositionToThrowBombs;
         [SerializeField] private GameObject bombPrefab;
         [SerializeField] private float timeBetweenThrowBombs;
+        [SerializeField] private float fastestSpeed;
         [SerializeField] private int bombsToThrow;
 
         [Header("Configurar estado: Lanzar Bombas")]
@@ -30,6 +31,7 @@ namespace Enemy
 
         // Maquina de estados
         public StateMachine<ToonTerror> StateMachine { get; private set; }
+        public ChaseState ChaseState { get; private set; }
         public AttackState AttackState { get; private set; }
         public RunAwayState RunAwayState { get; private set; }
         public ThrowBombsState ThrowBombsState { get; private set; }
@@ -38,8 +40,6 @@ namespace Enemy
         public DefeatedState DefeatedState { get; private set; }
 
         // Variables
-        public float TimeBetweenAttacks { get => timeBetweenAttacks; }
-        public int NumberOfAttacks { get => numberOfAttacks; }
         public float RunAwaySpeed { get => runAwaySpeed; }
         public float TimeToThrowBombs { get => timeToThrowBombs; }
         public Transform TargetPositionToThrowBombs { get => targetPositionToThrowBombs; }
@@ -48,10 +48,16 @@ namespace Enemy
         public int BombsToThrow { get => bombsToThrow; }
         public GameObject MinePrefab { get => minePrefab; }
         public int MinesToThrow { get => minesToThrow; }
+        public float FastestSpeed { get => fastestSpeed; }
+        public float ThrowBombsTimer { get; set; }
 
         private void Awake()
         {
+            navMeshAgent = GetComponent<NavMeshAgent>();
+            ThrowBombsTimer = 0f;
+
             StateMachine = new StateMachine<ToonTerror>();
+            ChaseState = new ChaseState(this, StateMachine);
             AttackState = new AttackState(this, StateMachine);
             RunAwayState = new RunAwayState(this, StateMachine);
             ThrowBombsState = new ThrowBombsState(this, StateMachine);
@@ -62,7 +68,7 @@ namespace Enemy
 
         private void Start()
         {
-            StateMachine.Initialize(AttackState);
+            StateMachine.Initialize(ChaseState);
         }
 
         private void Update()
@@ -70,16 +76,36 @@ namespace Enemy
             StateMachine.Update();
         }
 
-        private void OnDrawGizmos()
+        public void EnableNavMeshAgent(bool value)
         {
-            Gizmos.color = Color.green;
-            Gizmos.DrawWireSphere(transform.position, distanceToRunAway);
+            navMeshAgent.enabled = value;
+        }
 
-            Gizmos.color = Color.yellow;
-            Gizmos.DrawWireSphere(transform.position, playerDetectionDistance);
+        public void MoveToPlayer()
+        {
+            navMeshAgent.destination = player.transform.position;
+        }
 
-            Gizmos.color = Color.red;
-            Gizmos.DrawWireSphere(transform.position, maxDistanceToPlayer);
+        public void RotateToPlayer()
+        {
+            RotateTowardsMovement((player.transform.position - transform.position).normalized);
+        }
+
+        public void RotateTowardsMovement(Vector3 direction)
+        {
+            if (direction != Vector3.zero)
+            {
+                Quaternion targetRotation = Quaternion.LookRotation(direction);
+                transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, Time.deltaTime * rotationSpeed);
+            }
+        }
+
+        public void AttackWithWeapon()
+        {
+            if (weapon != null)
+            {
+                weapon.Shoot();
+            }
         }
 
         public bool CanSeePlayer()
@@ -89,7 +115,7 @@ namespace Enemy
 
         public bool CanAttackPlayer()
         {
-            return Vector3.Distance(transform.position, Player.position) < maxDistanceToPlayer;
+            return Vector3.Distance(transform.position, Player.position) < navMeshAgent.stoppingDistance;
         }
 
         public bool CanRunAway()
