@@ -24,7 +24,17 @@ public class UIItem : MonoBehaviour
     private void Start()
     {
         itemPanel=FindFirstObjectByType<UIItemPanel>();
+        OnInit();
     }
+
+    private void OnInit()
+    {
+        itemName.text = weaponData.weaponName;
+        itemImg.sprite = weaponData.weaponIcon;
+        itemQty.text = "x"+Random.Range(1, 20).ToString();
+
+    }
+
 
     public void OnClick()
     {

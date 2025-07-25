@@ -13,5 +13,6 @@ namespace _scripts.Systems
         event Action<int> OnHealed;
         event Action OnRevived;
         void TakeDamage(int damage);
+        void TakeHeal(int heal);
     }
 }

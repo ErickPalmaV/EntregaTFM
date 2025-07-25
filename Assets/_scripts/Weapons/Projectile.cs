@@ -42,7 +42,7 @@ namespace _scripts.Weapons
 
         void OnCollisionEnter(Collision other)
         {
-            Debug.Log(other.gameObject.name);
+            //Debug.Log(other.gameObject.name);
             IDamageable damageable = other.gameObject.GetComponent<IDamageable>();
             if (damageable != null)
             {
