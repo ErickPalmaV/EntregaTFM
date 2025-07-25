@@ -13,3 +13,4 @@ MonoBehaviour:
   m_Name: SO_GameManager
   m_EditorClassIdentifier: 
   player: {fileID: 0}
+  canvasManager: {fileID: 0}

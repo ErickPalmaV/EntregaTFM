@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 namespace _scripts.Player
@@ -7,6 +8,7 @@ namespace _scripts.Player
     {
         [Header("Health")]
         public int maxHealth = 100;
+        [NonSerialized]
         public int currentHealth = 100;
 
         [Header("Movement")]
@@ -21,5 +23,8 @@ namespace _scripts.Player
         [Header("Rotation")]
         public float rotationSpeed = 10.0f;
         public Vector3 currentLookDirection;
+
+        [Header("Position")]
+        public Vector3 initPosition;
     }
 }

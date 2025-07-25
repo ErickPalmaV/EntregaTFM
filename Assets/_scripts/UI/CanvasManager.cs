@@ -1,10 +1,12 @@
 using _scripts.Core;
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
 using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
@@ -14,7 +16,7 @@ public class CanvasManager : MonoBehaviour
     [SerializeField]
     private Canvas canvas;
     [SerializeField]
-    
+
     //Screens
     private List<GameObject> screens;
     [SerializeField]
@@ -41,6 +43,12 @@ public class CanvasManager : MonoBehaviour
 
     [SerializeField]
     private GameObject messagePanel;
+    [SerializeField]
+    private GameObject contentMessage;
+    [SerializeField]
+    private TMP_Text titleText, messageText;
+    [SerializeField]
+    private Image messageImg;
 
     [SerializeField]
     private TMP_Text numCoins;
@@ -48,28 +56,20 @@ public class CanvasManager : MonoBehaviour
     [SerializeField]
     private UIFeedbackItem FeedbackPrefab;
 
-    
+
     [SerializeField]
     private InputManager inputManager;
-
+    [SerializeField]
+    private SO_GameManager gameManager;
     private bool isPaused = false;
-
-    //Events
-    public event Action <int>OnPlayerHit;
-    public event Action OnChangeWeapon;
-    public event Action OnChangeWeaponSecondary;
-    public event Action OnChangeWeaponUpgrade;
-    public event Action OnShootWeapon;
-    public event Action OnShootWeaponSecondary;
-    public event Action <int>OnCoinCollected;
 
     //For testing
     private int weaponIndex = 0;
-    private int coinsC = 0;
-    [SerializeField]
-    private int bulletsC = 200;
     [SerializeField]
     private int bulletsSecondaryC = 3;
+    private bool showMessage = false;
+    [SerializeField]
+    private float waitingTimeLoad = 3f;
 
     //Anim
     private Animator animHud;
@@ -78,8 +78,27 @@ public class CanvasManager : MonoBehaviour
     {
         inputManager.OnShowUI += ShowUI;
         inputManager.OnShowInventory += ShowInventory;
-        OnPlayerHit += PlayerHit;
+        inputManager.OnCancel += HideMessage;
+
+        gameManager.OnPlayerHit += PlayerHit;
+        gameManager.OnShootWeapon += ShootWeapon;
+        gameManager.OnCoinCollected += CoinCollected;
+        gameManager.OnShowMessage += ShowMessage;
+        gameManager.OnPlayerDead += PlayerDead;
+        gameManager.OnShowFeedback += ShowFeedback;
+
     }
+
+
+    private void PlayerDead()
+    {
+        ShowScreenByName("GameOver");
+        SceneManager.UnloadSceneAsync(1, UnloadSceneOptions.UnloadAllEmbeddedSceneObjects);
+        ResetAllValues();
+    }
+
+
+
 
     private void ShowInventory()
     {
@@ -95,13 +114,25 @@ public class CanvasManager : MonoBehaviour
 
 
     //Functions to Events
-
-    private void PlayerHit(int value)
+    private void PlayerHit(int value, Transform parent)
     {
-        health.value+= value * 0.01f;
-        UIFeedbackItem fb= Instantiate(FeedbackPrefab,transform.position, Quaternion.identity);
-        fb.Value = value;
+        health.value += value * 0.01f;
+        if (value > 0)
+        {
+            ShowFeedback(value, parent, Color.magenta);
+        }
+        else
+        {
+            ShowFeedback(value, parent, Color.red);
+        }
         animHud.SetTrigger("Health");
+    }
+
+    private void ShowFeedback(int value, Transform parent, Color color)
+    {
+        UIFeedbackItem fb = Instantiate(FeedbackPrefab, parent.position, Quaternion.identity);
+        fb.Value = value;
+        fb.Color = color;
     }
 
     private void ChangeWeapon(int index)
@@ -112,7 +143,7 @@ public class CanvasManager : MonoBehaviour
 
     private void ChangeSecondaryWeapon(int index)
     {
-        for(int i = 0; i < turretSecondaryWeapons.Count; i++)
+        for (int i = 0; i < turretSecondaryWeapons.Count; i++)
         {
             turretSecondaryWeapons[i].GetComponent<Image>().sprite = imgSecondaryWeapons[index];
         }
@@ -120,8 +151,15 @@ public class CanvasManager : MonoBehaviour
 
     private void ShootWeapon(int bullets)
     {
-        bulletsC-=bullets;
-        numBullets.text= "x "+bulletsC.ToString();
+        if (bullets.Equals(-1))
+        {
+            numBullets.text = "\u221e";
+        }
+        else
+        {
+            numBullets.text = "x " + bullets.ToString();
+        }
+
         turretBullets[currentTurretBullet].SetActive(false);
 
         if (currentTurretBullet == turretBullets.Count - 1)
@@ -133,13 +171,15 @@ public class CanvasManager : MonoBehaviour
             }
         }
         currentTurretBullet++;
+        bullets--;
+
     }
 
     private void ShootWeaponSecondary(int bullets)
     {
-        bulletsSecondaryC=-bullets;
+        bulletsSecondaryC = -bullets;
         turretSecondaryWeapons[currentTurretSWeapon].SetActive(false);
-        
+
         if (currentTurretSWeapon == turretSecondaryWeapons.Count - 1)
         {
             for (int i = 0; i < turretSecondaryWeapons.Count; i++)
@@ -166,15 +206,27 @@ public class CanvasManager : MonoBehaviour
         currentTurretUpgradeWeapon++;
     }
 
-    private void ShowMessage()
+    private void ShowMessage(string title, string msg, Sprite img)
     {
-        messagePanel.SetActive(!messagePanel.activeSelf);
+        Vector3 pos = contentMessage.GetComponent<RectTransform>().localPosition;
+        contentMessage.GetComponent<RectTransform>().localPosition = new Vector3(pos.x, 0);
+
+        messageImg.sprite = img;
+        titleText.text = title;
+        messageText.text = msg;
+        showMessage = !showMessage;
+        animHud.SetBool("Message", showMessage);
+    }
+
+    private void HideMessage()
+    {
+        showMessage = false;
+        animHud.SetBool("Message", showMessage);
     }
 
     private void CoinCollected(int coins)
     {
-        coinsC+=coins;
-        numCoins.text = "x "+ coinsC.ToString();
+        numCoins.text = "x " + coins.ToString();
         animHud.SetTrigger("ScoreImage");
     }
 
@@ -189,73 +241,6 @@ public class CanvasManager : MonoBehaviour
         //brightness
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        //For test purposes...
-        if(Input.GetKeyDown(KeyCode.R))
-        {
-            RestartGame();
-        }
-
-        if (Input.GetKeyDown(KeyCode.H))
-        {
-            PlayerHit(-20);
-        }
-
-        if (Input.GetKeyDown(KeyCode.W))
-        {
-            if (weaponIndex < imgWeapons.Count - 1)
-            {
-                weaponIndex++;
-            }
-            else
-            {
-                weaponIndex = 0;
-            }
-            ChangeWeapon(weaponIndex);
-        }
-
-        if (Input.GetKeyDown(KeyCode.Q))
-        {
-            if (weaponIndex < imgSecondaryWeapons.Count - 1)
-            {
-                weaponIndex++;
-            }
-            else
-            {
-                weaponIndex = 0;
-            }
-            ChangeSecondaryWeapon(weaponIndex);
-        }
-
-        if (Input.GetKeyDown(KeyCode.C))
-        {
-            CoinCollected(1);
-        }
-
-        if (Input.GetKeyDown(KeyCode.S))
-        {
-            ShootWeapon(1);
-        }
-
-        if (Input.GetKeyDown(KeyCode.E))
-        {
-            ShootWeaponSecondary(1);
-        }
-
-        if (Input.GetKeyDown(KeyCode.Z))
-        {
-            UpgradeWeapon(1);
-        }
-
-        if (Input.GetKeyDown(KeyCode.M))
-        {
-            ShowMessage();
-        }
-
-
-    }
 
     public void ShowScreenByName(string name)
     {
@@ -264,8 +249,37 @@ public class CanvasManager : MonoBehaviour
         for (int i = 0; i < screens.Count; i++)
         {
             if (!screens[i].Equals(screen))
-            screens[i].SetActive(false);
+                screens[i].SetActive(false);
         }
+    }
+
+    public void StartGame()
+    {
+        StartCoroutine(StartGameEnu());
+    }
+
+    private IEnumerator StartGameEnu()
+    {
+        //Unload Scenes if open
+        if (SceneManager.loadedSceneCount > 1)
+        {
+            AsyncOperation op = SceneManager.UnloadSceneAsync(1, UnloadSceneOptions.UnloadAllEmbeddedSceneObjects);
+            while (!op.isDone)
+            {
+                yield return null;
+            }
+        }
+
+        //LoadScene
+        ShowScreenByName("LoadingScreen");
+        AsyncOperation operation= SceneManager.LoadSceneAsync(1, LoadSceneMode.Additive);
+        yield return new WaitUntil(() => operation.isDone);
+        gameManager.SetPlayerValues();
+        yield return new WaitForSeconds(waitingTimeLoad);
+        ShowScreenByName("LoadingScreen");
+        gameManager.SetPlayerValues();
+        ResetAllValues();
+
     }
 
     public void QuitGame()
@@ -290,11 +304,23 @@ public class CanvasManager : MonoBehaviour
         }
     }
 
+    private void ResetAllValues()
+    {
+        //Update all necessary fields
+        health.value = 1;
+    }
+
+
     private void OnDisable()
     {
         inputManager.OnShowUI -= ShowUI;
         inputManager.OnShowInventory -= ShowInventory;
-        OnPlayerHit -= PlayerHit;
+        inputManager.OnCancel -= HideMessage;
+        gameManager.OnPlayerHit -= PlayerHit;
+        gameManager.OnShootWeapon -= ShootWeapon;
+        gameManager.OnCoinCollected -= CoinCollected;
+        gameManager.OnShowMessage -= ShowMessage;
+        gameManager.OnShowFeedback -= ShowFeedback;
     }
 
 }

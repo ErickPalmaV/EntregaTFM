@@ -703,6 +703,7 @@ MonoBehaviour:
   weapon: {fileID: 8102557313673319296}
   playerData: {fileID: 11400000, guid: c812afbaab401d64e81f49845d543cb7, type: 2}
   body: {fileID: 3452772076998899336}
+  gameManager: {fileID: 11400000, guid: 31cf4871a3e707e46b1635468b4b4d30, type: 2}
 --- !u!114 &3576288015844502324
 MonoBehaviour:
   m_ObjectHideFlags: 0

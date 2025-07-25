@@ -5,8 +5,11 @@ public class UIFeedbackItem : MonoBehaviour
 {
     [SerializeField]
     private int value;
+    [SerializeField]
+    private Color color;
 
     public int Value { get => value; set => this.value = value; }
+    public Color Color { get => color; set => color = value; }
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -23,6 +26,26 @@ public class UIFeedbackItem : MonoBehaviour
 
     private void SetValue()
     {
-        GetComponentInChildren<TMP_Text>().text = value.ToString();
+        string result;
+
+        if (value > 0)
+        {
+            result = "+" + value.ToString();
+        }
+        else
+        {
+            result = value.ToString();
+        }
+
+        TMP_Text txt = GetComponentInChildren<TMP_Text>();
+        txt.text = result;
+        txt.color = color;
+
+
+
+
+
+
+
     }
 }
