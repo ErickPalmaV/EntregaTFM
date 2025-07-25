@@ -16,6 +16,8 @@ namespace _scripts.Systems
         private void OnDisable()
         {
             SystemMediator.OnDamaged -= SetDamage;
+            SystemMediator.OnHealed -= SetHealth;
+            SystemMediator.OnRevived -= ResetHealth;
         }
         private void SetDamage(int damage)
         {
@@ -36,6 +38,7 @@ namespace _scripts.Systems
             {
                 SystemMediator.CurrentHealth = SystemMediator.MaxHealth;
             }
+            Debug.Log(" Health healed: " + SystemMediator.CurrentHealth);
         }
         private void ResetHealth()
         {

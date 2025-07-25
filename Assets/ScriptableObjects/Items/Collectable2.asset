@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afdb97f3df0fa274cb21d31511d98e19, type: 3}
+  m_Name: Collectable2
+  m_EditorClassIdentifier: 
+  nameItem: Collectable #2
+  descriptionItem: 'Wild Wild West, was one of the best productions of all times,
+    sometimes....
+
+'
+  valueItem: 10
+  spriteItem: {fileID: 21300000, guid: df4c157a477b59647ac669c2405cd417, type: 3}
+  prefabItem: {fileID: 5849597345135488109, guid: cd31880113a164245899b10ef6c8cef9, type: 3}
+  colorItem: {r: 0, g: 1, b: 0.16723156, a: 1}
+  typeItem: 2

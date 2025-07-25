@@ -48,9 +48,16 @@ namespace _scripts.Player
             set => playerData.currentLookDirection = value;
         }
 
+        public Vector3 InitPosition
+        {
+            get => playerData.initPosition;
+            set => playerData.initPosition = value;
+        }
+
         private void Awake()
         {
             gameManager.player = this;
+            InitPosition = transform.position;
         }
 
         private void OnEnable()
@@ -60,22 +67,42 @@ namespace _scripts.Player
             inputManager.OnDeviceChange += DeviceChange;
             inputManager.OnAttack += Attack;
             inputManager.OnDash += HandleDash;
+            inputManager.OnNextWeapon += NextWeapon;
+            inputManager.OnPreviousWeapon += PreviousWeapon;
             weapon.Configure(gameObject.tag);
+        }
+
+        private void PreviousWeapon()
+        {
+            weapon = WeaponManager.instance.GetPreviousWeapon();
+        }
+
+        private void NextWeapon()
+        {
+            weapon = WeaponManager.instance.GetNextWeapon();
         }
 
         private void Attack()
         {
             weapon.Shoot();
+            gameManager.PlayerShoot(weapon.CurrentBullets);
         }
         
         public void Dead()
         {
-            Destroy(gameObject);
+            gameManager.PlayerDead();
         }
         
         public void TakeDamage(int damage)
         {
             OnDamaged?.Invoke(damage);
+            gameManager.PlayerDamaged(damage, transform);
+        }
+
+        public void TakeHeal(int heal)
+        {
+            OnHealed?.Invoke(heal);
+            gameManager.PlayerHealed(heal, transform);
         }
 
         private void DeviceChange(Device device)
@@ -123,6 +150,7 @@ namespace _scripts.Player
         {
             return characterController;
         }
-        
+
+       
     }
 }

@@ -15,6 +15,9 @@ namespace _scripts.Core
         public event Action OnShowUI;
         public event Action OnShowInventory;
         public event Action OnAttack;
+        public event Action OnNextWeapon;
+        public event Action OnPreviousWeapon;
+        public event Action OnCancel;
         
         private InputDevice _currentDevice;
         private Device _device;
@@ -32,10 +35,29 @@ namespace _scripts.Core
             _controls.Player.Attack.started += Attack;
             _controls.Player.Dash.performed += Dash;
             _controls.Player.Dash.started += Dash;
+            _controls.Player.Next.started += NextWeapon;
+            _controls.Player.Previous.started += PreviousWeapon;
             _controls.UI.Enable();
             _controls.UI.Menu.started += ShowMenuUI;
             _controls.UI.Inventory.started += ShowInventory;
+            _controls.UI.Close.started += CancelUI;
 
+        }
+
+
+        private void PreviousWeapon(InputAction.CallbackContext context)
+        {
+            OnPreviousWeapon?.Invoke();
+        }
+
+        private void NextWeapon(InputAction.CallbackContext context)
+        {
+            OnNextWeapon?.Invoke();
+        }
+
+        private void CancelUI(InputAction.CallbackContext obj)
+        {
+            OnCancel?.Invoke();
         }
 
         private void ShowInventory(InputAction.CallbackContext obj)
@@ -46,7 +68,6 @@ namespace _scripts.Core
         private void ShowMenuUI(InputAction.CallbackContext obj)
         {
             OnShowUI?.Invoke();
-            
         }
 
         private void OnDisable()
@@ -60,9 +81,12 @@ namespace _scripts.Core
             _controls.Player.Attack.started -= Attack;
             _controls.Player.Dash.performed -= Dash;
             _controls.Player.Dash.started -= Dash;
+            _controls.Player.Next.started -= NextWeapon;
+            _controls.Player.Previous.started -= PreviousWeapon;
             _controls.Player.Disable();
             _controls.UI.Menu.started -= ShowMenuUI;
             _controls.UI.Inventory.started -= ShowInventory;
+            _controls.UI.Close.started -= CancelUI;
             _controls.UI.Disable();
             
         }

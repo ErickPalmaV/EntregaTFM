@@ -52,5 +52,10 @@ namespace Enemy
         {
             OnDamaged?.Invoke(damage);
         }
+
+        public void TakeHeal(int heal)
+        {
+            OnHealed?.Invoke(heal);
+        }
     }
 }
