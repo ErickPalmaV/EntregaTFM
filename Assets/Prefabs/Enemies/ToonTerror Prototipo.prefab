@@ -17,7 +17,7 @@ GameObject:
   - component: {fileID: 2831574403043522364}
   m_Layer: 0
   m_Name: ToonTerror Prototipo
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -148,6 +148,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   player: {fileID: 0}
   weapon: {fileID: 3814016706170452996}
+  EnemyData: {fileID: 0}
+  _currentHealth: 0
+  gameManager: {fileID: 0}
   playerDetectionDistance: 15
   distanceToRunAway: 5
   timeToThrowBombs: 10
