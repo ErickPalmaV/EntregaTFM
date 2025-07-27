@@ -560,6 +560,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5558761630561373813, guid: d4f16252aad65bf44957c6ad5e72e2d4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 881870929}
+    - targetCorrespondingSourceObject: {fileID: 5558761630561373813, guid: d4f16252aad65bf44957c6ad5e72e2d4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 881870937}
   m_SourcePrefab: {fileID: 100100000, guid: d4f16252aad65bf44957c6ad5e72e2d4, type: 3}
 --- !u!4 &881870921 stripped
 Transform:
@@ -582,6 +585,33 @@ NavMeshObstacle:
   m_CarveOnlyStationary: 1
   m_Center: {x: 0, y: 0, z: 0}
   m_TimeToStationary: 0.5
+--- !u!54 &881870937
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 293951673}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &938168396
 GameObject:
   m_ObjectHideFlags: 0
@@ -902,7 +932,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4063358405549639, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 449.47186
+      value: 449.47174
       objectReference: {fileID: 0}
     - target: {fileID: 72822401781548310, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchorMax.y
@@ -1715,6 +1745,10 @@ PrefabInstance:
     - target: {fileID: 4923672598606926641, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_Name
       value: Canvas
+      objectReference: {fileID: 0}
+    - target: {fileID: 4923672598606926641, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5316431057046186921, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchorMax.x
