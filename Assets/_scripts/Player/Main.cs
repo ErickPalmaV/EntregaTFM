@@ -69,7 +69,21 @@ namespace _scripts.Player
             inputManager.OnDash += HandleDash;
             inputManager.OnNextWeapon += NextWeapon;
             inputManager.OnPreviousWeapon += PreviousWeapon;
+            inputManager.OnThrowExplosive += ThrowExplosive;
+            inputManager.OnSwitchExplosive += SwitchExplosive;
             weapon.Configure(gameObject.tag);
+        }
+
+        private void SwitchExplosive()
+        {
+            ExplosiveManager.instance.CycleExplosives();
+        }
+
+        private void ThrowExplosive()
+        {
+            GameObject explosivePrefab = ExplosiveManager.instance.GetExplosive();
+            GameObject explosive = Instantiate(explosivePrefab, transform.position, transform.rotation);
+            explosive.GetComponent<Explosive>().Throw();
         }
 
         private void PreviousWeapon()
