@@ -15,7 +15,7 @@ MonoBehaviour:
   weaponName: InkRifle
   weaponDescription: This gun shoots a burst of three ink pellets that do damage
     on impact.
-  weaponIcon: {fileID: 21300000, guid: 8a3e8948f427c194e8fd29946f8726ac, type: 3}
+  weaponIcon: {fileID: 21300000, guid: 79a033b77941ec44fa84d8eab128d4c0, type: 3}
   weaponType: 2
   firingMode: 0
   fireRate: 2

@@ -3,37 +3,40 @@ using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.UI;
 
-public class UIItemPanel : MonoBehaviour
+namespace _scripts.UI
 {
-    [SerializeField]
-    private TMP_Text itemName;
-    [SerializeField]
-    private UIDescItem[] itemParameters;
-    [SerializeField]
-    private TMP_Text itemDescription;
-    [SerializeField]
-    private Image itemImg;
-
-
-    public TMP_Text ItemName { get => itemName; set => itemName = value; }
-    public TMP_Text ItemDescription { get => itemDescription; set => itemDescription = value; }
-    public Image ItemImg { get => itemImg; set => itemImg = value; }
-    public UIDescItem[] ItemParameters { get => itemParameters; set => itemParameters = value; }
-    
-
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public class UIItemPanel : MonoBehaviour
     {
-        SetValues();
+        [SerializeField]
+        private TMP_Text itemName;
+        [SerializeField]
+        private UIDescItem[] itemParameters;
+        [SerializeField]
+        private TMP_Text itemDescription;
+        [SerializeField]
+        private Image itemImg;
+
+
+        public TMP_Text ItemName { get => itemName; set => itemName = value; }
+        public TMP_Text ItemDescription { get => itemDescription; set => itemDescription = value; }
+        public Image ItemImg { get => itemImg; set => itemImg = value; }
+        public UIDescItem[] ItemParameters { get => itemParameters; set => itemParameters = value; }
+
+
+
+        // Start is called once before the first execution of Update after the MonoBehaviour is created
+        void Start()
+        {
+            SetValues();
+        }
+
+
+        private void SetValues()
+        {
+
+
+        }
+
     }
-
-
-    private void SetValues()
-    {
-
- 
-    }
-
 }
 

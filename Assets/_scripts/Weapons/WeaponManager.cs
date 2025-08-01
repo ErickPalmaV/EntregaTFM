@@ -4,11 +4,12 @@ namespace _scripts.Weapons
 {
     public class WeaponManager : MonoBehaviour
     {
-        public static WeaponManager instance;
+        //public static WeaponManager instance;
 
         [SerializeField] private Weapon[] weapons = new Weapon[4];
         private int selectedWeaponIndex = 0;
 
+        /*
         void Awake()
         {
             if (instance == null)
@@ -21,6 +22,7 @@ namespace _scripts.Weapons
                 Destroy(gameObject);
             }
         }
+        */
 
         void Start()
         {

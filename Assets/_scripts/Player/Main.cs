@@ -16,6 +16,9 @@ namespace _scripts.Player
         [SerializeField] SO_PlayerData playerData;
         [SerializeField] Transform body;
         [SerializeField] SO_GameManager gameManager;
+
+        private WeaponManager weaponManager;
+
         public event Action<Vector3> OnMove;
         public Transform BodyTransform { get => body; }
         public event Action<Vector2> OnRotate;
@@ -53,11 +56,13 @@ namespace _scripts.Player
             get => playerData.initPosition;
             set => playerData.initPosition = value;
         }
+        public SO_PlayerData PlayerData { get => playerData; set => playerData = value; }
 
         private void Awake()
         {
             gameManager.player = this;
             InitPosition = transform.position;
+            weaponManager=GetComponent<WeaponManager>();
         }
 
         private void OnEnable()
@@ -74,12 +79,14 @@ namespace _scripts.Player
 
         private void PreviousWeapon()
         {
-            weapon = WeaponManager.instance.GetPreviousWeapon();
+            weapon = weaponManager.GetPreviousWeapon();
+            gameManager.ChangeWeapon(weapon);
         }
 
         private void NextWeapon()
         {
-            weapon = WeaponManager.instance.GetNextWeapon();
+            weapon = weaponManager.GetNextWeapon();
+            gameManager.ChangeWeapon(weapon);
         }
 
         private void Attack()
