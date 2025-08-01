@@ -17,6 +17,7 @@ namespace _scripts.Weapons
         private string ownerTag;
 
         public int CurrentBullets { get => currentBullets; set => currentBullets = value; }
+        public WeaponData WeaponData { get => weaponData; set => weaponData = value; }
 
         public void Configure( string entityTagOrigin)
         {

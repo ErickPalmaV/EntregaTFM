@@ -1,51 +1,47 @@
 using TMPro;
 using UnityEngine;
 
-public class UIFeedbackItem : MonoBehaviour
+namespace _scripts.UI
 {
-    [SerializeField]
-    private int value;
-    [SerializeField]
-    private Color color;
-
-    public int Value { get => value; set => this.value = value; }
-    public Color Color { get => color; set => color = value; }
-
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public class UIFeedbackItem : MonoBehaviour
     {
-        SetValue();
-        Destroy(this.gameObject, 2f);
-    }
+        [SerializeField]
+        private int value;
+        [SerializeField]
+        private Color color;
 
-    private void Update()
-    {
-        transform.forward = Camera.main.transform.forward;
-    }
+        public int Value { get => value; set => this.value = value; }
+        public Color Color { get => color; set => color = value; }
 
-    private void SetValue()
-    {
-        string result;
 
-        if (value > 0)
+        // Start is called once before the first execution of Update after the MonoBehaviour is created
+        void Start()
         {
-            result = "+" + value.ToString();
-        }
-        else
-        {
-            result = value.ToString();
+            SetValue();
+            Destroy(this.gameObject, 2f);
         }
 
-        TMP_Text txt = GetComponentInChildren<TMP_Text>();
-        txt.text = result;
-        txt.color = color;
+        private void Update()
+        {
+            transform.forward = Camera.main.transform.forward;
+        }
 
+        private void SetValue()
+        {
+            string result;
 
+            if (value > 0)
+            {
+                result = "+" + value.ToString();
+            }
+            else
+            {
+                result = value.ToString();
+            }
 
-
-
-
-
+            TMP_Text txt = GetComponentInChildren<TMP_Text>();
+            txt.text = result;
+            txt.color = color;
+        }
     }
 }

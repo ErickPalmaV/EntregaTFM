@@ -1,15 +1,18 @@
 using TMPro;
 using UnityEngine;
 
-public class UIDescItem : MonoBehaviour
+namespace _scripts.UI
 {
-    [SerializeField]
-    private TMP_Text featureName;
-    [SerializeField]
-    private TMP_Text featureDesc;
+    public class UIDescItem : MonoBehaviour
+    {
+        [SerializeField]
+        private TMP_Text featureName;
+        [SerializeField]
+        private TMP_Text featureDesc;
 
-    public TMP_Text FeatureName { get => featureName; set => featureName = value; }
-    public TMP_Text FeatureDesc { get => featureDesc; set => featureDesc = value; }
+        public TMP_Text FeatureName { get => featureName; set => featureName = value; }
+        public TMP_Text FeatureDesc { get => featureDesc; set => featureDesc = value; }
 
-   
+
+    }
 }
