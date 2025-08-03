@@ -15,8 +15,8 @@ TagManager:
   - Occludable
   - Projectile
   - Weapon
-  - 
-  - 
+  - Player
+  - Wall
   - 
   - 
   - 

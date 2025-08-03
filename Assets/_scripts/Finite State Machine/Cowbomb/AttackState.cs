@@ -24,11 +24,6 @@ namespace FSM_Cowbomb
         {
             enemy.RotateToPlayer();
             DropBombsToPlayer();
-
-            /*if (enemy.HealthPoints <= 0f)
-            {
-                stateMachine.ChangeState(enemy.DefeatedState);
-            }*/
         }
 
         private void DropBombsToPlayer()
@@ -40,7 +35,7 @@ namespace FSM_Cowbomb
                 stateMachine.ChangeState(enemy.CrazyChargeState);
             }
 
-            if (!enemy.CanSeePlayer())
+            if (!enemy.CanSeePlayer() || !enemy.HasLineOfSight())
             {
                 stateMachine.ChangeState(enemy.ChaseState);
             }

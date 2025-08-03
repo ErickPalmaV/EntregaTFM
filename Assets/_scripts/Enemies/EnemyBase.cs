@@ -9,17 +9,17 @@ namespace Enemy
     public abstract class EnemyBase : MonoBehaviour, IDamageable
     {
         [Header("Configuracion general del enemigo")]
-        [SerializeField] protected Transform player;
         [SerializeField] protected Weapon weapon;
         [SerializeField] protected SO_EnemyData EnemyData;
+
+        protected Transform player;
         protected NavMeshAgent navMeshAgent;
         protected int currentPhase = 1;
-        [SerializeField] private int _currentHealth;
-        [SerializeField] protected SO_GameManager gameManager;
+
+        private int _currentHealth;
 
         // Propiedades accesibles desde fuera de la clase
         public Transform Player => player;
-        public int CurrentPhase => currentPhase;
         public int MaxHealth => EnemyData.maxHealth;
         public int CurrentHealth
         {
@@ -34,8 +34,11 @@ namespace Enemy
 
         protected void OnEnable()
         {
-            weapon.SetPool(GameObject.FindAnyObjectByType<ProjectilePool>());
-            player = gameManager.GetPlayerPosition();
+            if (weapon != null)
+            {
+                weapon.SetPool(GameObject.FindAnyObjectByType<ProjectilePool>());
+            }
+            player = EnemyData.gameManager.GetPlayerPosition();
         }
 
         protected virtual void Awake()
@@ -45,6 +48,29 @@ namespace Enemy
 
         public void Dead()
         {
+            if (EnemyData.dropItems.Length > 0)
+            {
+                int randomIndex = UnityEngine.Random.Range(0, EnemyData.dropItems.Length);
+                int amountItems = UnityEngine.Random.Range(EnemyData.minItems, EnemyData.maxItems + 1);
+
+                for (int i = 0; i < amountItems; i++)
+                {
+                    Vector2 randomCircle = UnityEngine.Random.insideUnitCircle * EnemyData.radioDrop;
+                    Vector3 posicionDrop = new Vector3(
+                        transform.position.x + randomCircle.x,
+                        transform.position.y,
+                        transform.position.z + randomCircle.y
+                    );
+
+                    Instantiate(EnemyData.dropItems[randomIndex], posicionDrop, Quaternion.identity);
+
+                    if (EnemyData.differentItems)
+                    {
+                        randomIndex = UnityEngine.Random.Range(0, EnemyData.dropItems.Length);
+                    }
+                }
+            }
+
             Destroy(gameObject);
         }
        

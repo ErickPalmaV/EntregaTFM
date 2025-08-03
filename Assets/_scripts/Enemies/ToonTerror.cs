@@ -1,3 +1,4 @@
+using _scripts.Systems;
 using FiniteStateMachine;
 using FSM_ToonTerror;
 using UnityEngine;
@@ -15,6 +16,7 @@ namespace Enemy
 
         [Header("Configurar estado: Huir")]
         [SerializeField] private float runAwaySpeed;
+        [SerializeField] private float explosionRadius;
 
         [Header("Configurar estado: Lanzar Bombas")]
         [SerializeField] private Transform targetPositionToThrowBombs;
@@ -23,11 +25,19 @@ namespace Enemy
         [SerializeField] private float fastestSpeed;
         [SerializeField] private int bombsToThrow;
 
-        [Header("Configurar estado: Lanzar Bombas")]
+        [Header("Configurar estado: Lanzar Minas")]
         [SerializeField] private GameObject minePrefab;
+        [SerializeField] private Transform centerArea;
+        [SerializeField] private float longArea;
+        [SerializeField] private float widthArea;
         [SerializeField] private int minesToThrow;
 
-        // TO DO : Ajuste de variables al estar en la fase 2
+        [Header("Parámetros potenciados en 2da fase")]
+        [SerializeField] private float movementSpeed2;
+        [SerializeField] private float timeToThrowBombs2;
+        [SerializeField] private float timeBetweenThrowBombs2;
+        [SerializeField] private float fastestSpeed2;
+        [SerializeField] private float bombsToThrow2;
 
         // Maquina de estados
         public StateMachine<ToonTerror> StateMachine { get; private set; }
@@ -41,18 +51,17 @@ namespace Enemy
 
         // Variables
         public float RunAwaySpeed { get => runAwaySpeed; }
-        public float TimeToThrowBombs { get => timeToThrowBombs; }
+        public float ExplosionRadius { get => explosionRadius; }
+        public int ExplosionDamage { get => EnemyData.collisionDamage; }
         public Transform TargetPositionToThrowBombs { get => targetPositionToThrowBombs; }
         public GameObject BombPrefab { get => bombPrefab; }
-        public float TimeBetweenThrowBombs { get => timeBetweenThrowBombs; }
-        public int BombsToThrow { get => bombsToThrow; }
         public GameObject MinePrefab { get => minePrefab; }
         public int MinesToThrow { get => minesToThrow; }
-        public float FastestSpeed { get => fastestSpeed; }
         public float ThrowBombsTimer { get; set; }
 
-        private void Awake()
+        protected override void Awake()
         {
+            base.Awake();
             navMeshAgent = GetComponent<NavMeshAgent>();
             ThrowBombsTimer = 0f;
 
@@ -69,11 +78,20 @@ namespace Enemy
         private void Start()
         {
             StateMachine.Initialize(ChaseState);
+            SetNavMeshSpeed(GetMovementSpeed());
         }
 
         private void Update()
         {
             StateMachine.Update();
+
+            if (Input.GetKeyUp(KeyCode.X))
+            {
+                if (TryGetComponent<IDamageable>(out var damageable))
+                {
+                    damageable.TakeDamage(10);
+                }
+            }
         }
 
         public void EnableNavMeshAgent(bool value)
@@ -83,7 +101,32 @@ namespace Enemy
 
         public void MoveToPlayer()
         {
-            navMeshAgent.destination = player.transform.position;
+            SetSetNavMeshDestination(player.transform.position);
+        }
+
+        public void SetSetNavMeshDestination(Vector3 destination)
+        {
+            navMeshAgent.destination = destination;
+        }
+
+        public void SetNavMeshSpeed(float value)
+        {
+            navMeshAgent.speed = value;
+        }
+
+        public bool NavMeshIsStopped()
+        {
+            if (!navMeshAgent.pathPending)
+            {
+                if (navMeshAgent.remainingDistance <= navMeshAgent.stoppingDistance)
+                {
+                    if (!navMeshAgent.hasPath || navMeshAgent.velocity.sqrMagnitude < 0.01f)
+                    {
+                        return true;
+                    }
+                }
+            }
+            return false;
         }
 
         public void RotateToPlayer()
@@ -115,12 +158,83 @@ namespace Enemy
 
         public bool CanAttackPlayer()
         {
-            return Vector3.Distance(transform.position, Player.position) < navMeshAgent.stoppingDistance;
+            return Vector3.Distance(transform.position, Player.position) < EnemyData.stopDistance;
         }
 
         public bool CanRunAway()
         {
             return Vector3.Distance(transform.position, Player.position) < distanceToRunAway;
+        }
+
+        public bool HasLineOfSight()
+        {
+            if (!CanAttackPlayer())
+            {
+                return false;
+            }
+
+            Vector3 direccion = (player.position - transform.position).normalized;
+            float distancia = Vector3.Distance(transform.position, player.position);
+
+            if (Physics.Raycast(transform.position, direccion, out RaycastHit hit, distancia, EnemyData.obstacleMask | EnemyData.playerMask))
+            {
+                if (((1 << hit.collider.gameObject.layer) & EnemyData.playerMask) != 0)
+                {
+                    return true;
+                }
+            }
+
+            return false;
+        }
+
+        public Vector3 GetRandomPositionInRectangularArea()
+        {
+            float offsetX = Random.Range(-widthArea / 2f, widthArea / 2f);
+            float offsetZ = Random.Range(-longArea / 2f, longArea / 2f);
+
+            return new Vector3(
+                centerArea.position.x + offsetX,
+                centerArea.position.y,
+                centerArea.position.z + offsetZ
+            );
+        }
+
+        public float GetMovementSpeed()
+        {
+            return currentPhase == 2 ? movementSpeed2 : EnemyData.movementSpeed;
+        }
+
+        public float GetTimeToThrowBombs()
+        {
+            return currentPhase == 2 ? timeToThrowBombs2 : timeToThrowBombs;
+        }
+
+        public float GetTimeBetweenThrowBombs()
+        {
+            return currentPhase == 2 ? timeBetweenThrowBombs2 : timeBetweenThrowBombs;
+        }
+
+        public float GetFastestSpeed()
+        {
+            return currentPhase == 2 ? fastestSpeed2 : fastestSpeed;
+        }
+
+        public float GetBombsToThrow()
+        {
+            return currentPhase == 2 ? bombsToThrow2 : bombsToThrow;
+        }
+
+        public bool EvaluatePhase(int phase)
+        {
+            return currentPhase == phase;
+        }
+
+        public void CheckEnemyHealth()
+        {
+            if (currentPhase == 1 && CurrentHealth < MaxHealth * 0.5)
+            {
+                currentPhase++;
+            }
         }
     }
 }

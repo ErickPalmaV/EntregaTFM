@@ -16,11 +16,12 @@ namespace FSM_Cowbomb
         {
             chargeDirection = (enemy.Player.transform.position - enemy.transform.position).normalized;
             chargeDirection.y = 0f;
+            enemy.EneableTriggerCollision(true);
         }
 
         public override void Exit()
         {
-            
+            enemy.EneableTriggerCollision(false);
         }
 
         public override void Update()
@@ -33,7 +34,7 @@ namespace FSM_Cowbomb
             enemy.transform.position += enemy.RammingSpeed * Time.deltaTime * chargeDirection;
             enemy.RotateTowardsMovement(chargeDirection);
 
-            if (!enemy.CanAttackPlayer())
+            if (enemy.CheckCollisionWithWall(chargeDirection) || !enemy.CanAttackPlayer())
             {
                 stateMachine.ChangeState(enemy.ChaseState);
             }

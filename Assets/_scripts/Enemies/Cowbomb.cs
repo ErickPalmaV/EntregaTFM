@@ -1,3 +1,4 @@
+using _scripts.Systems;
 using FiniteStateMachine;
 using FSM_Cowbomb;
 using UnityEngine;
@@ -21,6 +22,8 @@ namespace Enemy
         public float RammingSpeed { get => rammingSpeed; }
         public float TimeToCrazyCharge { get => timeToCrazyCharge; }
 
+        private BoxCollider boxCollider;
+
         // Maquina de estados
         public StateMachine<Cowbomb> StateMachine { get; private set; }
         public ChaseState ChaseState { get; private set; }
@@ -32,6 +35,7 @@ namespace Enemy
         {  
             base.Awake();
             navMeshAgent = GetComponent<NavMeshAgent>();
+            boxCollider = GetComponent<BoxCollider>();
             StateMachine = new StateMachine<Cowbomb>();
             ChaseState = new ChaseState(this, StateMachine);
             AttackState = new AttackState(this, StateMachine);
@@ -42,11 +46,25 @@ namespace Enemy
         private void Start()
         {
             StateMachine.Initialize(ChaseState);
+            navMeshAgent.speed = EnemyData.movementSpeed;
         }
 
         private void Update()
         {
             StateMachine.Update();
+        }
+
+        private void OnTriggerEnter(Collider other)
+        {
+            if (other.CompareTag("Player") && other.TryGetComponent<IDamageable>(out var damageable))
+            {
+                damageable.TakeDamage(EnemyData.collisionDamage);
+            }
+        }
+
+        public void EneableTriggerCollision(bool value)
+        {
+            boxCollider.isTrigger = value;
         }
 
         public void EnableNavMeshAgent(bool value)
@@ -88,12 +106,38 @@ namespace Enemy
 
         public bool CanAttackPlayer()
         {
-            return Vector3.Distance(transform.position, Player.position) < navMeshAgent.stoppingDistance;
+            return Vector3.Distance(transform.position, Player.position) < EnemyData.stopDistance;
         }
 
         public bool CanCrazyChargePlayer()
         {
             return Vector3.Distance(transform.position, Player.position) < distanceToCrazyCharge;
+        }
+
+        public bool HasLineOfSight()
+        {
+            if (!CanAttackPlayer())
+            {
+                return false;
+            }
+
+            Vector3 direccion = (player.position - transform.position).normalized;
+            float distancia = Vector3.Distance(transform.position, player.position);
+
+            if (Physics.Raycast(transform.position, direccion, out RaycastHit hit, distancia, EnemyData.obstacleMask | EnemyData.playerMask))
+            {
+                if (((1 << hit.collider.gameObject.layer) & EnemyData.playerMask) != 0)
+                {
+                    return true;
+                }
+            }
+
+            return false;
+        }
+
+        public bool CheckCollisionWithWall(Vector3 chargeDirection)
+        {
+            return Physics.Raycast(transform.position, chargeDirection, 0.5f, EnemyData.obstacleMask);
         }
     }
 }
