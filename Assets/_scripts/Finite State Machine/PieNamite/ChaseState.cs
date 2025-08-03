@@ -12,7 +12,7 @@ namespace FSM_PieNamite
 
         public override void Enter()
         {
-            
+           
         }
 
         public override void Exit()
@@ -24,7 +24,7 @@ namespace FSM_PieNamite
         {
             enemy.MoveToPlayer();
 
-            if (enemy.CanAttackPlayer())
+            if (enemy.CanAttackPlayer() && enemy.HasLineOfSight())
             {
                 stateMachine.ChangeState(enemy.LongJumpState);
             }

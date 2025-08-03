@@ -19,19 +19,19 @@ namespace FSM_ToonTerror
             enemy.RotateToPlayer();
             enemy.AttackWithWeapon();
 
-            if (enemy.ThrowBombsTimer >= enemy.TimeToThrowBombs)
+            if (enemy.ThrowBombsTimer >= enemy.GetTimeToThrowBombs())
             {
                 stateMachine.ChangeState(enemy.ThrowBombsState);
             }
 
-            if (!enemy.CanSeePlayer())
+            if (!enemy.CanSeePlayer() || !enemy.HasLineOfSight())
             {
                 stateMachine.ChangeState(enemy.ChaseState);
             }
 
             if (enemy.CanRunAway())
             {
-                if (enemy.CurrentPhase == 2)
+                if (enemy.EvaluatePhase(2))
                 {
                     stateMachine.ChangeState(enemy.DetonateBombState);
                 }

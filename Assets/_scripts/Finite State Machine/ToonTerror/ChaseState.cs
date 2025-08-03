@@ -12,7 +12,9 @@ namespace FSM_ToonTerror
 
         public override void Enter()
         {
+            enemy.CheckEnemyHealth();
             enemy.EnableNavMeshAgent(true);
+            enemy.SetNavMeshSpeed(enemy.GetMovementSpeed());
         }
 
         public override void Exit()
@@ -25,12 +27,12 @@ namespace FSM_ToonTerror
             enemy.ThrowBombsTimer += Time.deltaTime;
             enemy.MoveToPlayer();
 
-            if (enemy.ThrowBombsTimer >= enemy.TimeToThrowBombs)
+            if (enemy.ThrowBombsTimer >= enemy.GetTimeToThrowBombs())
             {
                 stateMachine.ChangeState(enemy.ThrowBombsState);
             }
 
-            if (enemy.CanAttackPlayer())
+            if (enemy.HasLineOfSight() && enemy.CanAttackPlayer())
             {
                 stateMachine.ChangeState(enemy.AttackState);
             }
