@@ -82,8 +82,11 @@ namespace _scripts.Player
         private void ThrowExplosive()
         {
             GameObject explosivePrefab = ExplosiveManager.instance.GetExplosive();
-            GameObject explosive = Instantiate(explosivePrefab, transform.position, transform.rotation);
-            explosive.GetComponent<Explosive>().Throw();
+            if (explosivePrefab != null)
+            {
+                GameObject explosive = Instantiate(explosivePrefab, body.position, body.rotation);
+                explosive.GetComponent<Explosive>().Throw();
+            }
         }
 
         private void PreviousWeapon()

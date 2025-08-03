@@ -3,11 +3,11 @@ using UnityEngine;
 
 namespace _scripts.Weapons
 {
-    public class ExplosiveManager : MonoBehaviour
+    public class ExplosiveManager : MonoBehaviour, ISerializationCallbackReceiver
     {
         public static ExplosiveManager instance;
         [SerializeField] private Queue<GameObject> _explosives = new Queue<GameObject>();
-        [SerializeField] private Transform throwPoint;
+        [SerializeField] private List<GameObject> _serializedExplosivesData = new List<GameObject>();
 
 
         void Awake()
@@ -37,7 +37,32 @@ namespace _scripts.Weapons
         // Update is called once per frame
         public GameObject GetExplosive()
         {
-            return _explosives.Dequeue();
+            if (_explosives.Count != 0)
+            {
+                return _explosives.Dequeue();
+            }
+            Debug.Log("No explosives");
+            return null;
+        }
+        
+        // Called before Unity serializes the object
+        public void OnBeforeSerialize()
+        {
+            _serializedExplosivesData.Clear();
+            foreach (GameObject item in _explosives)
+            {
+                _serializedExplosivesData.Add(item);
+            }
+        }
+
+        // Called after Unity deserializes the object
+        public void OnAfterDeserialize()
+        {
+            _explosives.Clear();
+            foreach (GameObject item in _serializedExplosivesData)
+            {
+                _explosives.Enqueue(item);
+            }
         }
     }
 }

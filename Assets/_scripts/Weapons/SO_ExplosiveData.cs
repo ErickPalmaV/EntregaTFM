@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using _scripts.Debuffs;
+using UnityEngine;
 
 namespace _scripts.Weapons
 {
@@ -45,6 +46,10 @@ namespace _scripts.Weapons
         public GameObject explosionFXPrefab;
         [Tooltip("Sound played when the explosive explodes.")]
         public AudioClip explosionSound;
+
+        [Header("Unique Explosive Type Behaviours")]
+        [Tooltip("Debuff to be applied for things caught in the explosion.")]
+        public SO_DebuffData debuff;
 
     }
 }
