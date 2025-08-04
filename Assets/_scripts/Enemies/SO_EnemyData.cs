@@ -1,4 +1,7 @@
-﻿using UnityEngine;
+﻿using _scripts.Weapons;
+using Unity.VisualScripting;
+using UnityEngine;
+using UnityEngine.AI;
 
 namespace Enemy
 {
@@ -8,8 +11,21 @@ namespace Enemy
         [Header("Health")]
         public int maxHealth = 100;
         [Header("Movement")]
-        public float movementSpeed = 10f;
-        
-        
+        public float movementSpeed = 5f;
+        [Header("StopDistance")]
+        public float stopDistance = 10f;
+        [Header("CollisionDamage")]
+        public int collisionDamage = 10;
+        [Header("LayerMasks")]
+        public LayerMask obstacleMask;
+        public LayerMask playerMask;
+        [Header("Drops")]
+        public int minItems = 0;
+        public int maxItems = 3;
+        public bool differentItems = false;
+        public float radioDrop = 1.5f;
+        public GameObject[] dropItems;
+        [Header("GameManager")]
+        public SO_GameManager gameManager;
     }
 }

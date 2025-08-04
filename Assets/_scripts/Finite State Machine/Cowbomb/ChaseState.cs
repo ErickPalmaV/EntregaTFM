@@ -28,14 +28,17 @@ namespace FSM_Cowbomb
             timer += Time.deltaTime;
             enemy.MoveToPlayer();
 
-            if (timer >= enemy.TimeToCrazyCharge && enemy.CanCrazyChargePlayer())
+            if (enemy.HasLineOfSight())
             {
-                stateMachine.ChangeState(enemy.CrazyChargeState);
+                if (timer >= enemy.TimeToCrazyCharge && enemy.CanCrazyChargePlayer())
+                {
+                    stateMachine.ChangeState(enemy.CrazyChargeState);
+                }
+                else if (enemy.CanAttackPlayer())
+                {
+                    stateMachine.ChangeState(enemy.AttackState);
+                }
             }
-            else if (enemy.CanAttackPlayer())
-            {
-                stateMachine.ChangeState(enemy.AttackState);
-            } 
         }
     }
 }

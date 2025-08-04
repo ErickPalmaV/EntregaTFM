@@ -1,3 +1,4 @@
+using _scripts.Weapons;
 using Enemy;
 using FiniteStateMachine;
 using TMPro;
@@ -10,13 +11,15 @@ namespace FSM_ToonTerror
         private int bombsThrown;
         private float throwTimer = 0f;
         private bool reachedPoint = false;
-        private Vector3 lastPosition;
+        private readonly float launchAngle = 45f;
 
         public ThrowBombsState(ToonTerror enemy, StateMachine<ToonTerror> stateMachine) : base(enemy, stateMachine) { }
 
         public override void Enter()
         {
-            lastPosition = enemy.transform.position;
+            enemy.EnableNavMeshAgent(true);
+            enemy.SetNavMeshSpeed(enemy.GetFastestSpeed());
+            enemy.SetSetNavMeshDestination(enemy.TargetPositionToThrowBombs.position);
             enemy.ThrowBombsTimer = 0f;
             bombsThrown = 0;
             throwTimer = 0f;
@@ -27,10 +30,10 @@ namespace FSM_ToonTerror
         {
             if (!reachedPoint)
             {
-                MoveTo(enemy.TargetPositionToThrowBombs.position);
-                if (Vector3.Distance(enemy.transform.position, enemy.TargetPositionToThrowBombs.position) < 0.1f)
+                if (enemy.NavMeshIsStopped())
                 {
                     reachedPoint = true;
+                    enemy.EnableNavMeshAgent(false);
                 }
             }
             else
@@ -38,28 +41,23 @@ namespace FSM_ToonTerror
                 throwTimer += Time.deltaTime;
                 enemy.RotateToPlayer();
 
-                if (bombsThrown < enemy.BombsToThrow && throwTimer >= enemy.TimeBetweenThrowBombs)
+                if (throwTimer >= enemy.GetTimeBetweenThrowBombs())
                 {
-                    ThrowBomb();
-                    bombsThrown++;
-                    throwTimer = 0f;
-                }
-
-                if (bombsThrown >= enemy.BombsToThrow)
-                {
-                    if (enemy.CurrentPhase == 2)
+                    if (bombsThrown < enemy.GetBombsToThrow())
                     {
-                        stateMachine.ChangeState(enemy.ThrowMinesState);
+                        ThrowBomb();
+                        bombsThrown++;
+                        throwTimer = 0f;
                     }
                     else
                     {
-                        if (Vector3.Distance(enemy.transform.position, lastPosition) < 0.1f)
+                        if (enemy.EvaluatePhase(2))
                         {
-                            stateMachine.ChangeState(enemy.ChaseState);
+                            stateMachine.ChangeState(enemy.ThrowMinesState);
                         }
                         else
                         {
-                            MoveTo(lastPosition);
+                            stateMachine.ChangeState(enemy.ChaseState);
                         }
                     }
                 }
@@ -68,32 +66,34 @@ namespace FSM_ToonTerror
 
         public override void Exit()
         {
-
-        }
-
-        private void MoveTo(Vector3 targetPosition)
-        {
-            enemy.transform.position = Vector3.MoveTowards(
-                enemy.transform.position,
-                targetPosition,
-                (enemy.FastestSpeed) * Time.deltaTime
-            );
+            enemy.EnableNavMeshAgent(false);
         }
 
         private void ThrowBomb()
         {
-            if (enemy.BombPrefab != null)
-            {
-                Vector3 direction = (enemy.Player.position - enemy.transform.position).normalized;
-                Quaternion rotation = Quaternion.LookRotation(direction);
+            Vector3 targetPos = enemy.Player.position;
+            targetPos.y -= 1f;
+            Vector3 startPos = enemy.transform.position;
+            startPos.y += 1f;
 
-                GameObject bomb = GameObject.Instantiate(enemy.BombPrefab, enemy.transform.position, rotation);
-                bomb.transform.localScale = Vector3.one * 5f;
-                bomb.AddComponent<Rigidbody>();
-                if (bomb.TryGetComponent<Rigidbody>(out var rb))
-                {
-                    rb.linearVelocity = direction * 20f;
-                }
+            Vector3 toTarget = targetPos - startPos;
+            toTarget.y = 0f;
+            float distance = toTarget.magnitude;
+
+            float angleRad = launchAngle * Mathf.Deg2Rad;
+            float gravity = Physics.gravity.y;
+
+            float initialVelocity = Mathf.Sqrt(distance * -gravity / Mathf.Sin(2 * angleRad));
+
+            Vector3 velocity = initialVelocity * Mathf.Cos(angleRad) * toTarget.normalized;
+            velocity.y = initialVelocity * Mathf.Sin(angleRad);
+
+            GameObject bomb = GameObject.Instantiate(enemy.BombPrefab, startPos, Quaternion.identity);
+            bomb.transform.localScale = Vector3.one * 10f;
+            bomb.AddComponent<Rigidbody>();
+            if (bomb.TryGetComponent<Rigidbody>(out var rb))
+            {
+                rb.linearVelocity = velocity;
             }
         }
     }

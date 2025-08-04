@@ -1,3 +1,4 @@
+using _scripts.Systems;
 using Enemy;
 using FiniteStateMachine;
 using UnityEngine;
@@ -30,9 +31,9 @@ namespace FSM_PieNamite
             Collider[] hitColliders = Physics.OverlapSphere(enemy.transform.position, enemy.ExplosionRadius);
             foreach (var hit in hitColliders)
             {
-                if (hit.CompareTag("Player"))
+                if (hit.CompareTag("Player") && hit.TryGetComponent<IDamageable>(out var damageable))
                 {
-                    Debug.Log("Ataque al jugador");
+                    damageable.TakeDamage(enemy.ExplosionDamage);
                 }
             }
 

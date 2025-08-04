@@ -1,3 +1,4 @@
+using _scripts.Systems;
 using FiniteStateMachine;
 using FSM_PieNamite;
 using UnityEngine;
@@ -9,7 +10,6 @@ namespace Enemy
     {
         [Header("Configurar estado: Ataque Explosivo")]
         [SerializeField] private float explosionRadius;
-        [SerializeField] private float explosionDamage;
 
         [Header("Configurar estado: Salto Largo")]
         [SerializeField] private float longJumpForce;
@@ -22,12 +22,12 @@ namespace Enemy
         public DefeatedState DefeatedState { get; private set; }
 
         // Variables
-        public float LongJumpForce { get => longJumpForce; }
         public float ExplosionRadius { get => explosionRadius; }
-        public float ExplosionDamage { get => explosionDamage; }
+        public int ExplosionDamage { get => EnemyData.collisionDamage; }
 
-        private void Awake()
+        protected override void Awake()
         {
+            base.Awake();
             navMeshAgent = GetComponent<NavMeshAgent>();
 
             StateMachine = new StateMachine<PieNamite>();
@@ -40,6 +40,7 @@ namespace Enemy
         private void Start()
         {
             StateMachine.Initialize(ChaseState);
+            navMeshAgent.speed = EnemyData.movementSpeed;
         }
 
         private void Update()
@@ -49,7 +50,27 @@ namespace Enemy
 
         public bool CanAttackPlayer()
         {
-            return Vector3.Distance(transform.position, Player.position) < navMeshAgent.stoppingDistance;
+            return Vector3.Distance(transform.position, player.position) < EnemyData.stopDistance;
+        }
+
+        public bool HasLineOfSight()
+        {
+            if (!CanAttackPlayer())
+            {
+                return false;
+            }
+
+            Vector3 direccion = (player.position - transform.position).normalized;
+            float distancia = Vector3.Distance(transform.position, player.position);
+
+            if (Physics.Raycast(transform.position + Vector3.up, direccion, out RaycastHit hit, distancia, EnemyData.obstacleMask | EnemyData.playerMask))
+            {
+                if (((1 << hit.collider.gameObject.layer) & EnemyData.playerMask) != 0)
+                {
+                    return true;
+                }
+            }
+            return false;
         }
 
         public void MoveToPlayer()
