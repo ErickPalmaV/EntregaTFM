@@ -17,9 +17,10 @@ MonoBehaviour:
   explosiveIcon: {fileID: 0}
   explosiveType: 0
   damage: 15
-  throwForce: 10
+  throwForce: 100
   explosionRadius: 10
   explosionDelay: 3
   cost: 250
   explosionFXPrefab: {fileID: 0}
   explosionSound: {fileID: 0}
+  debuff: {fileID: 0}

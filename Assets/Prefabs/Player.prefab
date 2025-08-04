@@ -640,7 +640,7 @@ GameObject:
   - component: {fileID: 5782703303377678428}
   - component: {fileID: 8353402606957083826}
   - component: {fileID: 6756743169530149536}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Player
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -706,6 +706,9 @@ MonoBehaviour:
   playerData: {fileID: 11400000, guid: c812afbaab401d64e81f49845d543cb7, type: 2}
   body: {fileID: 3452772076998899336}
   gameManager: {fileID: 11400000, guid: 31cf4871a3e707e46b1635468b4b4d30, type: 2}
+  layerMask:
+    serializedVersion: 2
+    m_Bits: 4096
 --- !u!114 &3576288015844502324
 MonoBehaviour:
   m_ObjectHideFlags: 0

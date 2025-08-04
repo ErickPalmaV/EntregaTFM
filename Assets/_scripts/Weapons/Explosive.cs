@@ -12,16 +12,33 @@ namespace _scripts.Weapons
         [SerializeField] SO_ExplosiveData soExplosiveData;
         [SerializeField] private Rigidbody _rb;
 
+        private string tagOrigin;
+        public string TagOrigin { set => tagOrigin = value;}
+
         void Start()
         {
             _rb = GetComponent<Rigidbody>();
         }
         
-        public void Throw()
+        public void Throw(Vector3 endPosition)
         {
-            _rb.linearVelocity = transform.forward * soExplosiveData.throwForce;
+            // _rb.linearVelocity = transform.forward * soExplosiveData.throwForce;
+            StartCoroutine(ThrowCoroutine(endPosition));
             Debug.Log("Started explosion countdown...");
             StartCoroutine(TriggerExplosionDelay());
+        }
+        
+        private IEnumerator ThrowCoroutine(Vector3 endPosition)
+        {
+            Vector3 startPosition = transform.position;
+            Debug.Log(startPosition);
+            Debug.Log(endPosition);
+            while (transform.position != endPosition )
+            {
+                // Aplicar el movimiento del dash
+                transform.position = Vector3.MoveTowards(transform.position, endPosition, Time.deltaTime * 20);
+                yield return null; // Esperar al siguiente frame
+            }
         }
 
         private IEnumerator TriggerExplosionDelay()
@@ -37,7 +54,7 @@ namespace _scripts.Weapons
             foreach (Collider nearby in colliders)
             {
                 IDamageable damageable = nearby.gameObject.GetComponent<IDamageable>();
-                if (damageable != null)
+                if (damageable != null && !nearby.gameObject.CompareTag(tagOrigin))
                 {
                     Debug.Log("exploded: " + nearby.name);
                     if (soExplosiveData.explosiveType == ExplosiveType.Basic)
