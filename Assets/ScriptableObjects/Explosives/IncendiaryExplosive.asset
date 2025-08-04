@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b108f8d84cb54d247a5752f3fa1cdece, type: 3}
+  m_Name: IncendiaryExplosive
+  m_EditorClassIdentifier: 
+  explosiveName: IncendiaryExplosive
+  explosiveDescription: "Explota despu\xE9s de 3 segundos de ser lanzado, prende
+    a los afectados en llamas"
+  explosiveIcon: {fileID: 0}
+  explosiveType: 2
+  damage: 0
+  throwForce: 30
+  explosionRadius: 20
+  explosionDelay: 3
+  cost: 300
+  explosionFXPrefab: {fileID: 0}
+  explosionSound: {fileID: 0}
+  debuff: {fileID: 11400000, guid: 02b06c06943af3045a6db7613c0d1de9, type: 2}

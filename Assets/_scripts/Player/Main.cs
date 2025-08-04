@@ -16,8 +16,10 @@ namespace _scripts.Player
         [SerializeField] SO_PlayerData playerData;
         [SerializeField] Transform body;
         [SerializeField] SO_GameManager gameManager;
+        [SerializeField] LayerMask layerMask;
 
         private WeaponManager weaponManager;
+        private ExplosiveManager explosiveManager;
 
         public event Action<Vector3> OnMove;
         public Transform BodyTransform { get => body; }
@@ -63,6 +65,7 @@ namespace _scripts.Player
             gameManager.player = this;
             InitPosition = transform.position;
             weaponManager=GetComponent<WeaponManager>();
+            explosiveManager=GetComponent<ExplosiveManager>();
         }
 
         private void OnEnable()
@@ -74,7 +77,35 @@ namespace _scripts.Player
             inputManager.OnDash += HandleDash;
             inputManager.OnNextWeapon += NextWeapon;
             inputManager.OnPreviousWeapon += PreviousWeapon;
+            inputManager.OnThrowExplosive += ThrowExplosive;
+            inputManager.OnSwitchExplosive += SwitchExplosive;
             weapon.Configure(gameObject.tag);
+        }
+
+        private void SwitchExplosive()
+        {
+            explosiveManager.CycleExplosives();
+        }
+
+        private void ThrowExplosive()
+        {
+            Vector3 screenPos = Input.mousePosition;
+            Ray ray = Camera.main.ScreenPointToRay(screenPos);
+            RaycastHit hit;
+            if (Physics.Raycast(ray, out hit, 300f,layerMask))
+            {
+                // La coordenada exacta de la colisión en el mundo.
+                Vector3 worldPositionRaycast = hit.point;
+                Debug.Log($"Posición en el mundo sobre el objeto '{hit.collider.name}': {worldPositionRaycast}");
+                GameObject explosivePrefab = explosiveManager.GetExplosive();
+                if (explosivePrefab != null)
+                {
+                    GameObject explosive = Instantiate(explosivePrefab, body.position, body.rotation);
+                    Explosive explosiveScript = explosive.GetComponent<Explosive>();
+                    explosiveScript.TagOrigin = gameObject.tag;
+                    explosiveScript.Throw(worldPositionRaycast);
+                }
+            }
         }
 
         private void PreviousWeapon()
