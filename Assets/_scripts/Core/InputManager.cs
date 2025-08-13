@@ -18,8 +18,11 @@ namespace _scripts.Core
         public event Action OnNextWeapon;
         public event Action OnPreviousWeapon;
         public event Action OnCancel;
+        public event Action OnContinue;
         public event Action OnThrowExplosive;
         public event Action OnSwitchExplosive;
+        public event Action OnInteract;
+        
         
         private InputDevice _currentDevice;
         private Device _device;
@@ -41,11 +44,23 @@ namespace _scripts.Core
             _controls.Player.Previous.started += PreviousWeapon;
             _controls.Player.ThrowExplosive.started += ThrowExplosive;
             _controls.Player.SwitchExplosive.started += SwitchExplosive;
+            _controls.Player.Interact.started += Interact;
             _controls.UI.Enable();
             _controls.UI.Menu.started += ShowMenuUI;
             _controls.UI.Inventory.started += ShowInventory;
             _controls.UI.Close.started += CancelUI;
+            _controls.UI.Continue.started += Continue;
 
+        }
+
+        private void Continue(InputAction.CallbackContext obj)
+        {
+            OnContinue?.Invoke();
+        }
+
+        private void Interact(InputAction.CallbackContext obj)
+        {
+            OnInteract?.Invoke();
         }
 
         private void SwitchExplosive(InputAction.CallbackContext obj)
@@ -99,10 +114,12 @@ namespace _scripts.Core
             _controls.Player.Previous.started -= PreviousWeapon;
             _controls.Player.ThrowExplosive.started -= ThrowExplosive;
             _controls.Player.SwitchExplosive.started -= SwitchExplosive;
+            _controls.Player.Interact.started -= Interact;
             _controls.Player.Disable();
             _controls.UI.Menu.started -= ShowMenuUI;
             _controls.UI.Inventory.started -= ShowInventory;
             _controls.UI.Close.started -= CancelUI;
+            _controls.UI.Continue.started -= Continue;
             _controls.UI.Disable();
             
         }

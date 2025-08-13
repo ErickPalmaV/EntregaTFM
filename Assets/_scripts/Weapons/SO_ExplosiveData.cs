@@ -24,6 +24,8 @@ namespace _scripts.Weapons
         public string explosiveDescription = "Default explosive description.";
         [Tooltip("Icon for the explosive for inventory, HUD, etc.")]
         public Sprite explosiveIcon;
+        [Tooltip("Color for the explosive for inventory, HUD, etc.")]
+        public Color explosiveColor;
         [Tooltip("Type of explosive, as defined in the ExplosiveType enum.")]
         public ExplosiveType explosiveType = ExplosiveType.Basic;
         

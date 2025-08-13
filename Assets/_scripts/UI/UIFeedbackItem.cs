@@ -21,11 +21,6 @@ namespace _scripts.UI
             Destroy(this.gameObject, 2f);
         }
 
-        private void Update()
-        {
-            transform.forward = Camera.main.transform.forward;
-        }
-
         private void SetValue()
         {
             string result;

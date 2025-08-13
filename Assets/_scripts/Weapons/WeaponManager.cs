@@ -9,6 +9,8 @@ namespace _scripts.Weapons
         [SerializeField] private Weapon[] weapons = new Weapon[4];
         private int selectedWeaponIndex = 0;
 
+        public Weapon[] Weapons { get => weapons; set => weapons = value; }
+
         /*
         void Awake()
         {
@@ -24,23 +26,32 @@ namespace _scripts.Weapons
         }
         */
 
-        void Start()
+        public void SetInitWeapon()
+        {
+           for (int i = 0; i < weapons.Length; i++)
+           {
+               if (weapons[i] != null)
+               {
+                   if (i != selectedWeaponIndex)
+                   {
+                       weapons[i].gameObject.SetActive(false);
+                   }
+                   else
+                   {
+                       weapons[i].gameObject.SetActive(true);
+                   }
+               }
+           } 
+        }
+
+        public void ClearAllWeapons()
         {
             for (int i = 0; i < weapons.Length; i++)
             {
-                if (weapons[i] != null)
-                {
-                    if (i != selectedWeaponIndex)
-                    {
-                        weapons[i].gameObject.SetActive(false);
-                    }
-                    else
-                    {
-                        weapons[i].gameObject.SetActive(true);
-                    }
-                }
-            }   
+                weapons[i].gameObject.SetActive(false);
+            }
         }
+
 
         public void SetWeaponSlot(Weapon weapon, int index)
         {
@@ -73,7 +84,7 @@ namespace _scripts.Weapons
             return GetWeapon(previousIndex);
         }
 
-        private Weapon GetWeapon(int index)
+        public Weapon GetWeapon(int index)
         {
             Weapon weapon = null;
             try

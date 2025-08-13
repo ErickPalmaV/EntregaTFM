@@ -8,6 +8,7 @@ public class Item : MonoBehaviour, IPickable
     protected SO_Item item;
     [SerializeField]
     protected SO_GameManager gameManager;
+    private float intensityEmissive = 10f;
 
     private void Start()
     {
@@ -16,8 +17,12 @@ public class Item : MonoBehaviour, IPickable
 
     private void OnInit()
     {
-        GetComponentInChildren<MeshFilter>().mesh = item.PrefabItem.GetComponent<MeshFilter>().sharedMesh;
-        GetComponentInChildren<Renderer>().material.color = item.ColorItem;
+        //GetComponentInChildren<MeshFilter>().mesh = item.PrefabItem.GetComponent<MeshFilter>() ? item.PrefabItem.GetComponent<MeshFilter>().sharedMesh:item.PrefabItem.GetComponentInChildren<MeshFilter>().sharedMesh;
+        if(item.PrefabItem.GetComponent<MeshFilter>())GetComponentInChildren<MeshFilter>().mesh = item.PrefabItem.GetComponent<MeshFilter>().sharedMesh;
+        Renderer rend = GetComponentInChildren<Renderer>();
+        rend.material.SetColor("_Emissive_Color", item.ColorItem*intensityEmissive);
+        rend.material.SetColor("_BaseColor", item.ColorItem);
+        rend.material.EnableKeyword("_EMISSION");
     }
 
     public virtual bool CanPick()
@@ -40,5 +45,4 @@ public class Item : MonoBehaviour, IPickable
             }
         }
     }
-
 }

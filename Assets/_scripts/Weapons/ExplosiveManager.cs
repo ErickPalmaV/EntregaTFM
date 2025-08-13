@@ -9,6 +9,9 @@ namespace _scripts.Weapons
         [SerializeField] private Queue<GameObject> _explosives = new Queue<GameObject>();
         [SerializeField] private List<GameObject> _serializedExplosivesData = new List<GameObject>();
 
+        public List<GameObject> SerializedExplosivesData { get => _serializedExplosivesData; set => _serializedExplosivesData = value; }
+        public Queue<GameObject> Explosives { get => _explosives; set => _explosives = value; }
+
 
         // void Awake()
         // {
