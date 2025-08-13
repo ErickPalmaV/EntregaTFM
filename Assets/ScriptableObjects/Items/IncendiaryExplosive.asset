@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afdb97f3df0fa274cb21d31511d98e19, type: 3}
+  m_Name: IncendiaryExplosive
+  m_EditorClassIdentifier: 
+  nameItem: IncendiaryExplosive
+  descriptionItem: 
+  valueItem: 0
+  spriteItem: {fileID: 21300000, guid: 4c9f4ccc2beae5a45a307ed0b53bf262, type: 3}
+  prefabItem: {fileID: 7648624666995966685, guid: e3cb45078bf93434789737d68f71fddc, type: 3}
+  colorItem: {r: 1, g: 1, b: 1, a: 1}
+  typeItem: 5

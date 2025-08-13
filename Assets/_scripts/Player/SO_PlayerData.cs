@@ -26,5 +26,8 @@ namespace _scripts.Player
 
         [Header("Position")]
         public Vector3 initPosition;
+
+        [Header("Interaction")]
+        public float interactionRadius=5f;
     }
 }

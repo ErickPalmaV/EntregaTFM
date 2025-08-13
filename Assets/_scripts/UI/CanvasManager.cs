@@ -1,5 +1,6 @@
 using _scripts.Core;
 using _scripts.Weapons;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
@@ -28,7 +29,7 @@ namespace _scripts.UI
         [SerializeField]
         private GameObject hud;
         [SerializeField]
-        private Slider health;
+        private Slider health, dashCoolDown;
         [SerializeField]
         private Image imgWeapon, imgSecondaryWeapon;
         [SerializeField]
@@ -49,6 +50,9 @@ namespace _scripts.UI
         private TMP_Text titleText, messageText;
         [SerializeField]
         private Image messageImg;
+        [SerializeField]
+        private float timeBetweenLetters=0.1f;
+        private bool isWriting = false;
 
         [SerializeField]
         private TMP_Text numCoins;
@@ -90,10 +94,24 @@ namespace _scripts.UI
             gameManager.OnShowFeedback += ShowFeedback;
             gameManager.OnPauseGame += PauseGame;
             gameManager.OnChangeWeapon += ChangeWeapon;
+            gameManager.OnShootWeaponSecondary += ShootWeaponSecondary;
+            gameManager.OnChangeWeaponSecondary += ChangeSecondaryWeapon;
+            gameManager.OnSetSecondaryWeapons += SetSecondaryWeapons;
+            gameManager.OnDash += PlayerDash;
+            gameManager.OnContinue += ContinueDialogue;
 
         }
 
+        private void ContinueDialogue(string msg)
+        {
+            StopAllCoroutines();
+            StartCoroutine(WritePhrase(msg));
+        }
 
+        private void PlayerDash(float coolDown)
+        {
+            dashCoolDown.value = 1f - (coolDown*0.33333f);
+        }
 
         private void PlayerDead()
         {
@@ -142,45 +160,73 @@ namespace _scripts.UI
             animHud.SetTrigger("WeaponHolder");
         }
 
-        private void ChangeSecondaryWeapon(int index)
+        public void SetSecondaryWeapons(List<GameObject> explosives)
         {
             for (int i = 0; i < turretSecondaryWeapons.Count; i++)
             {
+                if (i < explosives.Count)
+                {
+                    turretSecondaryWeapons[i].SetActive(true);
+                    turretSecondaryWeapons[i].GetComponent<Image>().color = explosives[i].GetComponent<Explosive>().SoExplosiveData.explosiveColor;
+                }
+                else
+                {
+                    turretSecondaryWeapons[i].SetActive(false);
+                }
+            }
+        }
+
+        private void ChangeSecondaryWeapon(Explosive explosive)
+        {
+            /*
+            for (int i = 0; i < turretSecondaryWeapons.Count; i++)
+            {
                 turretSecondaryWeapons[i].GetComponent<Image>().sprite = imgSecondaryWeapons[index];
+            }
+            */
+            for (int i = 0; i < turretSecondaryWeapons.Count; i++)
+            {
+                Image img = turretSecondaryWeapons[i].GetComponent<Image>();
+                img.sprite = explosive.SoExplosiveData.explosiveIcon;
+                img.color= explosive.SoExplosiveData.explosiveColor;
             }
         }
 
         private void ShootWeapon(int bullets)
         {
-            if (bullets.Equals(-1))
+            if (gameManager.player.Weapon != null)
             {
-                numBullets.text = "\u221e";
-            }
-            else
-            {
-                numBullets.text = "x " + bullets.ToString();
-            }
 
-            turretBullets[currentTurretBullet].SetActive(false);
-
-            if (currentTurretBullet == turretBullets.Count - 1)
-            {
-                for (int i = 0; i < turretBullets.Count; i++)
+                if (bullets.Equals(-1))
                 {
-                    turretBullets[i].SetActive(true);
-                    currentTurretBullet = -1;
+                    numBullets.text = "\u221e";
                 }
-            }
-            currentTurretBullet++;
-            bullets--;
+                else
+                {
+                    numBullets.text = "x " + bullets.ToString();
+                }
 
+                turretBullets[currentTurretBullet].SetActive(false);
+
+                if (currentTurretBullet == turretBullets.Count - 1)
+                {
+                    for (int i = 0; i < turretBullets.Count; i++)
+                    {
+                        turretBullets[i].SetActive(true);
+                        currentTurretBullet = -1;
+                    }
+                }
+                currentTurretBullet++;
+                bullets--;
+            }
         }
 
-        private void ShootWeaponSecondary(int bullets)
+        private void ShootWeaponSecondary(int explosives)
         {
-            bulletsSecondaryC = -bullets;
-            turretSecondaryWeapons[currentTurretSWeapon].SetActive(false);
 
+            bulletsSecondaryC = -explosives;
+            turretSecondaryWeapons[currentTurretSWeapon].SetActive(false);
+            /*
             if (currentTurretSWeapon == turretSecondaryWeapons.Count - 1)
             {
                 for (int i = 0; i < turretSecondaryWeapons.Count; i++)
@@ -190,7 +236,12 @@ namespace _scripts.UI
                 }
 
             }
+            */
             currentTurretSWeapon++;
+
+            //SetSecondaryWeapons(explosives);
+
+
         }
 
         private void UpgradeWeapon(int bullets)
@@ -209,19 +260,41 @@ namespace _scripts.UI
 
         private void ShowMessage(string title, string msg, Sprite img)
         {
-            Vector3 pos = contentMessage.GetComponent<RectTransform>().localPosition;
-            contentMessage.GetComponent<RectTransform>().localPosition = new Vector3(pos.x, 0);
+            //if (!isWriting)
+            //{
+                Vector3 pos = contentMessage.GetComponent<RectTransform>().localPosition;
+                contentMessage.GetComponent<RectTransform>().localPosition = new Vector3(pos.x, 0);
 
-            messageImg.sprite = img;
-            titleText.text = title;
-            messageText.text = msg;
-            showMessage = !showMessage;
-            animHud.SetBool("Message", showMessage);
-            PauseGame();
+                messageImg.sprite = img;
+                titleText.text = title;
+                messageText.text = "";
+                StopAllCoroutines();
+                StartCoroutine(WritePhrase(msg));
+                showMessage = !showMessage;
+                animHud.SetBool("Message", showMessage);
+                PauseGame();
+            //}
         }
+
+        private IEnumerator WritePhrase(String phrase)
+        {
+            isWriting = true;
+            messageText.text = "";
+            char[] letters = phrase.ToCharArray();
+            foreach (char character in letters)
+            {
+                messageText.text += character;
+                yield return new WaitForSecondsRealtime(timeBetweenLetters);
+            }
+
+            isWriting = false;
+        }
+
 
         private void HideMessage()
         {
+            StopAllCoroutines();
+            messageText.text = "";
             showMessage = false;
             animHud.SetBool("Message", showMessage);
             PauseGame(false);
@@ -347,11 +420,13 @@ namespace _scripts.UI
             {
                 Time.timeScale = 0;
                 animHud.updateMode = AnimatorUpdateMode.UnscaledTime;
+                gameManager.PlayerCanShoot(false);
             }
             else
             {
                 Time.timeScale = 1;
                 animHud.updateMode = AnimatorUpdateMode.Normal;
+                gameManager.PlayerCanShoot(true);
             }
         }
 
@@ -390,6 +465,7 @@ namespace _scripts.UI
             //Update all necessary fields
             health.value = 1;
             CoinCollected(0);
+            bulletsSecondaryC = 3;
             gameManager.ResetGame();
             isShowingUI = false;
             isInventory = false;
@@ -409,6 +485,9 @@ namespace _scripts.UI
             gameManager.OnShowFeedback -= ShowFeedback;
             gameManager.OnPauseGame -= PauseGame;
             gameManager.OnChangeWeapon -= ChangeWeapon;
+            gameManager.OnSetSecondaryWeapons -= SetSecondaryWeapons;
+            gameManager.OnDash -= PlayerDash;
+            gameManager.OnContinue -= ContinueDialogue;
         }
 
     }

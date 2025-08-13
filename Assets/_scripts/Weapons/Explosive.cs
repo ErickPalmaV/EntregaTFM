@@ -14,6 +14,7 @@ namespace _scripts.Weapons
 
         private string tagOrigin;
         public string TagOrigin { set => tagOrigin = value;}
+        public SO_ExplosiveData SoExplosiveData { get => soExplosiveData; set => soExplosiveData = value; }
 
         void Start()
         {

@@ -4,6 +4,8 @@ using _scripts.Systems;
 using _scripts.Core;
 using UnityEngine;
 using _scripts.Weapons;
+using NUnit.Framework;
+using System.Collections.Generic;
 
 
 namespace _scripts.Player
@@ -16,10 +18,14 @@ namespace _scripts.Player
         [SerializeField] SO_PlayerData playerData;
         [SerializeField] Transform body;
         [SerializeField] SO_GameManager gameManager;
-        [SerializeField] LayerMask layerMask;
+        [SerializeField] LayerMask whatIsTarget, whatIsInteractable;
+        [SerializeField] Transform interactionPoint;
+        
 
         private WeaponManager weaponManager;
         private ExplosiveManager explosiveManager;
+        [SerializeField]
+        private bool canShoot = true;
 
         public event Action<Vector3> OnMove;
         public Transform BodyTransform { get => body; }
@@ -34,6 +40,7 @@ namespace _scripts.Player
         public bool IsInvincible { get; set; }
         
         private float _dashCooldownTimer;
+
         public float CurrentSpeed => playerData.movementSpeed;
         public float rotationSpeed => playerData.rotationSpeed;
         public bool IsDashing { get ; set ; }
@@ -58,7 +65,17 @@ namespace _scripts.Player
             get => playerData.initPosition;
             set => playerData.initPosition = value;
         }
+
+        public float InteractionRadius
+        {
+            get => playerData.interactionRadius;
+            set => playerData.interactionRadius = value;
+        }
+
         public SO_PlayerData PlayerData { get => playerData; set => playerData = value; }
+        public float DashCooldownTimer { get => _dashCooldownTimer; set => _dashCooldownTimer = value; }
+        public bool CanShoot { get => canShoot; set => canShoot = value; }
+        public Weapon Weapon { get => weapon; set => weapon = value; }
 
         private void Awake()
         {
@@ -79,51 +96,88 @@ namespace _scripts.Player
             inputManager.OnPreviousWeapon += PreviousWeapon;
             inputManager.OnThrowExplosive += ThrowExplosive;
             inputManager.OnSwitchExplosive += SwitchExplosive;
+            inputManager.OnInteract += Interact;
             weapon.Configure(gameObject.tag);
+        }
+
+        private void Interact()
+        {
+            Collider [] cols = Physics.OverlapSphere(interactionPoint.position, InteractionRadius,whatIsInteractable);
+            foreach(Collider col in cols)
+            {
+                if(col.TryGetComponent(out IInteractable interactable))
+                {
+                    interactable.Interact();    
+                }
+            }
         }
 
         private void SwitchExplosive()
         {
-            explosiveManager.CycleExplosives();
+            if (canShoot)
+            {
+                explosiveManager.CycleExplosives();
+                //gameManager.ChangeWeaponSecondary(explosiveManager.SerializedExplosivesData.GetComponent<Explosive>());
+            }
         }
 
         private void ThrowExplosive()
         {
-            Vector3 screenPos = Input.mousePosition;
-            Ray ray = Camera.main.ScreenPointToRay(screenPos);
-            RaycastHit hit;
-            if (Physics.Raycast(ray, out hit, 300f,layerMask))
+            if (canShoot)
             {
-                // La coordenada exacta de la colisión en el mundo.
-                Vector3 worldPositionRaycast = hit.point;
-                Debug.Log($"Posición en el mundo sobre el objeto '{hit.collider.name}': {worldPositionRaycast}");
-                GameObject explosivePrefab = explosiveManager.GetExplosive();
-                if (explosivePrefab != null)
+                Vector3 screenPos = Input.mousePosition;
+                Ray ray = Camera.main.ScreenPointToRay(screenPos);
+                RaycastHit hit;
+                if (Physics.Raycast(ray, out hit, 300f, whatIsTarget))
                 {
-                    GameObject explosive = Instantiate(explosivePrefab, body.position, body.rotation);
-                    Explosive explosiveScript = explosive.GetComponent<Explosive>();
-                    explosiveScript.TagOrigin = gameObject.tag;
-                    explosiveScript.Throw(worldPositionRaycast);
+                    // La coordenada exacta de la colisión en el mundo.
+                    Vector3 worldPositionRaycast = hit.point;
+                    Debug.Log($"Posición en el mundo sobre el objeto '{hit.collider.name}': {worldPositionRaycast}");
+                    GameObject explosivePrefab = explosiveManager.GetExplosive();
+                    if (explosivePrefab != null)
+                    {
+                        GameObject explosive = Instantiate(explosivePrefab, body.position, body.rotation);
+                        Explosive explosiveScript = explosive.GetComponent<Explosive>();
+                        explosiveScript.TagOrigin = gameObject.tag;
+                        explosiveScript.Throw(worldPositionRaycast);
+                        Debug.LogWarning("explosiveManager.SerializedExplosivesData.Count: " + explosiveManager.SerializedExplosivesData.Count);//
+                        gameManager.PlayerShootSecondary(explosiveManager.Explosives.Count);
+                    }
                 }
             }
         }
 
         private void PreviousWeapon()
         {
-            weapon = weaponManager.GetPreviousWeapon();
-            gameManager.ChangeWeapon(weapon);
+            if (canShoot)
+            {
+                weapon = weaponManager.GetPreviousWeapon();
+                gameManager.ChangeWeapon(weapon);
+            }
         }
 
-        private void NextWeapon()
+        public void NextWeapon()
         {
-            weapon = weaponManager.GetNextWeapon();
+            if (canShoot)
+            {
+                weapon = weaponManager.GetNextWeapon();
+                gameManager.ChangeWeapon(weapon);
+            }
+        }
+
+        public void SetWeapon()
+        { 
+            weapon = weaponManager.GetWeapon(0);
             gameManager.ChangeWeapon(weapon);
         }
 
         private void Attack()
         {
-            weapon.Shoot();
-            gameManager.PlayerShoot(weapon.CurrentBullets);
+            if (canShoot && weapon!=null)
+            {
+                weapon.Shoot();
+                gameManager.PlayerShoot(weapon.CurrentBullets);
+            }
         }
         
         public void Dead()
@@ -157,6 +211,14 @@ namespace _scripts.Player
         {
             inputManager.OnMove -= Move;
             inputManager.OnDash -= HandleDashInput;
+            inputManager.OnRotate -= Rotate;
+            inputManager.OnDeviceChange -= DeviceChange;
+            inputManager.OnAttack -= Attack;
+            inputManager.OnNextWeapon -= NextWeapon;
+            inputManager.OnPreviousWeapon -= PreviousWeapon;
+            inputManager.OnThrowExplosive -= ThrowExplosive;
+            inputManager.OnSwitchExplosive -= SwitchExplosive;
+            inputManager.OnInteract -= Interact;
         }
 
         private void Move(Vector2 direction)
@@ -174,6 +236,7 @@ namespace _scripts.Player
             }
             else
             {
+                
                 Debug.Log($"Dash on cooldown. Remaining: {_dashCooldownTimer:F2}s");
             }
         }
@@ -182,6 +245,7 @@ namespace _scripts.Player
             if (_dashCooldownTimer > 0)
             {
                 _dashCooldownTimer -= Time.deltaTime;
+                gameManager.PlayerDash(_dashCooldownTimer);
             }
         }
         public CharacterController GetCharacterController()
@@ -189,6 +253,12 @@ namespace _scripts.Player
             return characterController;
         }
 
-       
+
+        private void OnDrawGizmos()
+        {
+            //for testing
+            //Gizmos.DrawSphere(interactionPoint.position, InteractionRadius);
+        }
+
     }
 }

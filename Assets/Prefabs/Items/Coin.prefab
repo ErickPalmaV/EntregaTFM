@@ -49,6 +49,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4548766631367888159, guid: 3483111c278b4fa4aa4568b732ac442d, type: 3}
+      propertyPath: m_Icon
+      value: 
+      objectReference: {fileID: 5721338939258241955, guid: 0000000000000000d000000000000000, type: 0}
+    - target: {fileID: 4548766631367888159, guid: 3483111c278b4fa4aa4568b732ac442d, type: 3}
       propertyPath: m_Name
       value: Coin
       objectReference: {fileID: 0}

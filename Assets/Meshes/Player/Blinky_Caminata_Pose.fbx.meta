@@ -3,7 +3,42 @@ guid: 3d339e498748a4a46ac640dfcebcf279
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cuero
+    second: {fileID: 2100000, guid: e87356b303ef33e4d87b57525ede58e2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cuero Oscuro
+    second: {fileID: 2100000, guid: 87bd4f9b6cf8501488cfceb94abd7564, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hebilla
+    second: {fileID: 2100000, guid: de562651e7e66a941bf6d37b0abdb360, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Piel
+    second: {fileID: 2100000, guid: d59135e9df1cad7489bf199920ad2fa9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistola
+    second: {fileID: 2100000, guid: 554643fb06992604a89f818ec8bea5ff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Poncho
+    second: {fileID: 2100000, guid: e1c2e3320368a8142bc50bc0e44485fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pupila
+    second: {fileID: 2100000, guid: 3e75388e40ebe2747ab8750aa62aaffa, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

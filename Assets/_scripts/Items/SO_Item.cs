@@ -7,7 +7,8 @@ public enum TypeItem
     Coin,
     Collectable,
     Weapon,
-    Health
+    Health,
+    Explosive
 
 }
 

@@ -10,8 +10,9 @@ GameObject:
   m_Component:
   - component: {fileID: 1248897246817658027}
   - component: {fileID: 2336637555840173389}
+  - component: {fileID: 3392961894049751449}
   - component: {fileID: 3069704691980141347}
-  m_Layer: 0
+  m_Layer: 5
   m_Name: UI_Feedback_Item
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48,6 +49,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   value: 0
   color: {r: 0.4867924, g: 0, b: 0.42304578, a: 1}
+--- !u!114 &3392961894049751449
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 463446518869704685}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2fd514f5b9873849b9f02a0c70014d6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!95 &3069704691980141347
 Animator:
   serializedVersion: 7
