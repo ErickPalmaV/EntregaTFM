@@ -12,7 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6d93ed332852d204aa73ecff65620d1d, type: 3}
   m_Name: SO_Dialogue_Tutorial2
   m_EditorClassIdentifier: 
-  dialoguesPlayer: []
-  dialoguesNonPlayer:
-  - To look at a specific point, you need to move mouse cursor.
-  - It easy! Don't you think?
+  _dialoguesPlayer: []
+  _dialoguesNonPlayer:
+  - _lineMsg: To look at a specific point, you need to move the mouse cursor.
+    _sprite: {fileID: 0}
+    _animTrigger: 
+  - _lineMsg: Its easy! Don't you think?
+    _sprite: {fileID: 0}
+    _animTrigger: 

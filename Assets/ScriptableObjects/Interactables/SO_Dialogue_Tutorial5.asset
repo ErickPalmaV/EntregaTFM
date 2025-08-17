@@ -12,8 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6d93ed332852d204aa73ecff65620d1d, type: 3}
   m_Name: SO_Dialogue_Tutorial5
   m_EditorClassIdentifier: 
-  dialoguesPlayer: []
-  dialoguesNonPlayer:
-  - Now you need to wait for reloading your weapon
-  - Press "xxx" to Reload..
-  - Its really easy.
+  _dialoguesPlayer: []
+  _dialoguesNonPlayer:
+  - _lineMsg: Now you need to wait for reloading your weapon.
+    _sprite: {fileID: 0}
+    _animTrigger: 
+  - _lineMsg: Press "xxx" to Reload...
+    _sprite: {fileID: 0}
+    _animTrigger: 
+  - _lineMsg: Its really easy.
+    _sprite: {fileID: 0}
+    _animTrigger: 

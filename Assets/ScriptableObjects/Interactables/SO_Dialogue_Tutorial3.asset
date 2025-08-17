@@ -12,10 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6d93ed332852d204aa73ecff65620d1d, type: 3}
   m_Name: SO_Dialogue_Tutorial3
   m_EditorClassIdentifier: 
-  dialoguesPlayer: []
-  dialoguesNonPlayer:
-  - At this time you need to dash..
-  - Press SPACEBAR and add a direction with WASD!
-  - At bottom left side of the screen, you have "Dash Power". It will recharge until
-    you can dash again.
-  - Watch out with poisoned ink puddles
+  _dialoguesPlayer: []
+  _dialoguesNonPlayer:
+  - _lineMsg: There's an obstacle in your way, you should avoid it by dashing.
+    _sprite: {fileID: 0}
+    _animTrigger: 
+  - _lineMsg: Press SPACEBAR and add a direction with WASD!
+    _sprite: {fileID: 0}
+    _animTrigger: 
+  - _lineMsg: At bottom left side of the screen, you have "Dash Power". It will recharge
+      until you can dash again.
+    _sprite: {fileID: 0}
+    _animTrigger: 
+  - _lineMsg: Watch out with poisoned ink puddles.
+    _sprite: {fileID: 0}
+    _animTrigger: 

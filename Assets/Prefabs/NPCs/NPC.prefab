@@ -163,6 +163,7 @@ MonoBehaviour:
   _gameManager: {fileID: 11400000, guid: 31cf4871a3e707e46b1635468b4b4d30, type: 2}
   _img: {fileID: 21300000, guid: d2811b61cc6b14c48bea6bc1b072c3f2, type: 3}
   _inputManager: {fileID: 11400000, guid: 8a1c50d4de29759439f584cd4c19d1f8, type: 2}
+  _animator: {fileID: 6598613217938968202}
 --- !u!114 &9003135707538764438
 MonoBehaviour:
   m_ObjectHideFlags: 0

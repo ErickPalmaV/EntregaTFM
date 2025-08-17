@@ -14,6 +14,8 @@ namespace _scripts.Interactables
         private Sprite _img;
         [SerializeField]
         private InputManager _inputManager;
+        [SerializeField]
+        private Animator _animator;
         private bool isInteracting=false;
         public bool IsInteracting { get => isInteracting; set => isInteracting=value; }
 
@@ -41,7 +43,13 @@ namespace _scripts.Interactables
                 IsInteracting = true;
                 _dialogueSystem.CurrentPhrase = "";
                 _dialogueSystem.NextPhrase();
-                _gameManager.ShowMessage("Tutorial", _dialogueSystem.CurrentPhrase, _img);
+                Sprite imgToShow = _img;
+                if (_dialogueSystem.CurrentPhrase != null)
+                {
+                    imgToShow = _dialogueSystem.CurrentSprite;
+                }
+                _animator.SetTrigger(_dialogueSystem.CurrentAnimTrigger);
+                _gameManager.ShowMessage("Tutorial", _dialogueSystem.CurrentPhrase, imgToShow);
             }
         }
         
@@ -57,7 +65,13 @@ namespace _scripts.Interactables
             {
                 _dialogueSystem.CurrentPhrase = "";
                 _dialogueSystem.NextPhrase();
-                _gameManager.ContinueDialogue(_dialogueSystem.CurrentPhrase);
+                Sprite imgToShow = _img;
+                if (_dialogueSystem.CurrentSprite != null)
+                {
+                    imgToShow = _dialogueSystem.CurrentSprite;
+                }
+                _animator.SetTrigger(_dialogueSystem.CurrentAnimTrigger);
+                _gameManager.ContinueDialogue(_dialogueSystem.CurrentPhrase, imgToShow);
             }
             else
             {

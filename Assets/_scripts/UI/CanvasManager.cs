@@ -102,9 +102,13 @@ namespace _scripts.UI
 
         }
 
-        private void ContinueDialogue(string msg)
+        private void ContinueDialogue(string msg, Sprite img = null)
         {
             StopAllCoroutines();
+            if (img != null)
+            {
+                messageImg.sprite = img;
+            }
             StartCoroutine(WritePhrase(msg));
         }
 
