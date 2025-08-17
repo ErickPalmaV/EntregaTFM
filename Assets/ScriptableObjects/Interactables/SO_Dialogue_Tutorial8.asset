@@ -16,10 +16,10 @@ MonoBehaviour:
   _dialoguesNonPlayer:
   - _lineMsg: When you are in trouble, it's better to use a better explosive.
     _sprite: {fileID: 0}
-    _animTrigger: 
+    _animTrigger: Explaining
   - _lineMsg: '''Press "G" to change next explosive. '''
     _sprite: {fileID: 0}
     _animTrigger: 
   - _lineMsg: Beautiful, isn't? :D
     _sprite: {fileID: 0}
-    _animTrigger: 
+    _animTrigger: Point

@@ -19,11 +19,11 @@ MonoBehaviour:
     _animTrigger: 
   - _lineMsg: Press SPACEBAR and add a direction with WASD!
     _sprite: {fileID: 0}
-    _animTrigger: 
+    _animTrigger: Explaining
   - _lineMsg: At bottom left side of the screen, you have "Dash Power". It will recharge
       until you can dash again.
     _sprite: {fileID: 0}
-    _animTrigger: 
+    _animTrigger: ExplainingLong
   - _lineMsg: Watch out with poisoned ink puddles.
     _sprite: {fileID: 0}
     _animTrigger: 

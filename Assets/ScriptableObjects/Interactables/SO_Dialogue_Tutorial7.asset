@@ -16,13 +16,13 @@ MonoBehaviour:
   _dialoguesNonPlayer:
   - _lineMsg: In some cases you'll need to destroy something using more firepower.
     _sprite: {fileID: 0}
-    _animTrigger: 
+    _animTrigger: Explaining
   - _lineMsg: '''Press Middle mouse button to throw some explosives. '''
     _sprite: {fileID: 0}
     _animTrigger: 
   - _lineMsg: Point target with mouse cursor.
     _sprite: {fileID: 0}
-    _animTrigger: 
+    _animTrigger: Point
   - _lineMsg: They're a little bit noisy, so use them wisely.
     _sprite: {fileID: 0}
     _animTrigger: 

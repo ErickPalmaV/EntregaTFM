@@ -17,7 +17,7 @@ MonoBehaviour:
   - _lineMsg: Alright!, now you can see a corrupted friend, find your revolver to
       convert him...
     _sprite: {fileID: 0}
-    _animTrigger: 
+    _animTrigger: Point
   - _lineMsg: Press Left Mouse Button to Shoot..
     _sprite: {fileID: 0}
     _animTrigger: 

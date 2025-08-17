@@ -16,7 +16,7 @@ MonoBehaviour:
   _dialoguesNonPlayer:
   - _lineMsg: Sometimes it's better to have another weapons.
     _sprite: {fileID: 0}
-    _animTrigger: 
+    _animTrigger: ExplainingLong
   - _lineMsg: Press "2" to switch next weapon or "1" to previous weapon...
     _sprite: {fileID: 0}
     _animTrigger: 

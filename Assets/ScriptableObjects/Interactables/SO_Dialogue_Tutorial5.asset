@@ -16,10 +16,10 @@ MonoBehaviour:
   _dialoguesNonPlayer:
   - _lineMsg: Now you need to wait for reloading your weapon.
     _sprite: {fileID: 0}
-    _animTrigger: 
+    _animTrigger: Point
   - _lineMsg: Press "xxx" to Reload...
     _sprite: {fileID: 0}
     _animTrigger: 
   - _lineMsg: Its really easy.
     _sprite: {fileID: 0}
-    _animTrigger: 
+    _animTrigger: Explaining

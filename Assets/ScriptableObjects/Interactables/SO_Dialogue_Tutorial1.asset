@@ -21,5 +21,5 @@ MonoBehaviour:
     _sprite: {fileID: 0}
     _animTrigger: Explaining
   - _lineMsg: Now it's your turn.
-    _sprite: {fileID: 0}
+    _sprite: {fileID: 21300000, guid: 70380c7cbb882524d8db916ba1619068, type: 3}
     _animTrigger: Point

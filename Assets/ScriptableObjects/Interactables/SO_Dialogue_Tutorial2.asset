@@ -16,7 +16,7 @@ MonoBehaviour:
   _dialoguesNonPlayer:
   - _lineMsg: To look at a specific point, you need to move the mouse cursor.
     _sprite: {fileID: 0}
-    _animTrigger: 
+    _animTrigger: Point
   - _lineMsg: Its easy! Don't you think?
     _sprite: {fileID: 0}
-    _animTrigger: 
+    _animTrigger: Explaining

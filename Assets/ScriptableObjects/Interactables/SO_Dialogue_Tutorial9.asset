@@ -16,10 +16,10 @@ MonoBehaviour:
   _dialoguesNonPlayer:
   - _lineMsg: Alright Blinky, at this time, we are prepared to save our friends.
     _sprite: {fileID: 0}
-    _animTrigger: 
+    _animTrigger: Explaining
   - _lineMsg: If you have any questions, you can find me around this hard quest.
     _sprite: {fileID: 0}
     _animTrigger: 
   - _lineMsg: Good luck!
     _sprite: {fileID: 0}
-    _animTrigger: 
+    _animTrigger: Point
