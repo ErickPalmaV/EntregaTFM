@@ -12,9 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6d93ed332852d204aa73ecff65620d1d, type: 3}
   m_Name: SO_Dialogue_Tutorial7
   m_EditorClassIdentifier: 
-  dialoguesPlayer: []
-  dialoguesNonPlayer:
-  - Ufff in some cases you need to destroy something with more damage.
-  - 'Press Middle mouse button to throw some explosives. '
-  - Point target with mouse cursor.
-  - It's a little bit noising, use it wisely.
+  _dialoguesPlayer: []
+  _dialoguesNonPlayer:
+  - _lineMsg: In some cases you'll need to destroy something using more firepower.
+    _sprite: {fileID: 0}
+    _animTrigger: Explaining
+  - _lineMsg: '''Press Middle mouse button to throw some explosives. '''
+    _sprite: {fileID: 0}
+    _animTrigger: 
+  - _lineMsg: Point target with mouse cursor.
+    _sprite: {fileID: 0}
+    _animTrigger: Point
+  - _lineMsg: They're a little bit noisy, so use them wisely.
+    _sprite: {fileID: 0}
+    _animTrigger: 

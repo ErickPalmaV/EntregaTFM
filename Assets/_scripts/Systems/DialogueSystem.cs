@@ -29,18 +29,25 @@ namespace _scripts.Interactables
         public string TextDialogStr { get => textDialogStr; set => textDialogStr = value; }
         public string CurrentPhrase { get => currentPhrase; set => currentPhrase = value; }
         public int CurrentIndex { get => currentIndex; set => currentIndex = value; }
+        
+        public Sprite CurrentSprite { get; set; }
+        public string CurrentAnimTrigger { get; set; }
 
         private void CompletePhrase()
         {
             StopAllCoroutines();
-            currentPhrase = dialogue.DialoguesNonPlayer[currentIndex];
+            currentPhrase = dialogue.DialoguesNonPlayer[currentIndex].LineMsg;
+            CurrentSprite = dialogue.DialoguesNonPlayer[currentIndex].Sprite;
+            CurrentAnimTrigger = dialogue.DialoguesNonPlayer[currentIndex].AnimTrigger;
             isTalking = false;
         }
 
         public void NextPhrase()
         {
             currentIndex++;
-            currentPhrase = dialogue.DialoguesNonPlayer[currentIndex] + "\nPress C to continue...".ToUpper();
+            currentPhrase = dialogue.DialoguesNonPlayer[currentIndex].LineMsg + "\nPress C to continue...".ToUpper();
+            CurrentSprite = dialogue.DialoguesNonPlayer[currentIndex].Sprite;
+            CurrentAnimTrigger = dialogue.DialoguesNonPlayer[currentIndex].AnimTrigger;
 
             if (currentIndex+1 == dialogue.DialoguesNonPlayer.Length)
             {

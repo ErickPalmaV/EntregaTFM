@@ -12,8 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6d93ed332852d204aa73ecff65620d1d, type: 3}
   m_Name: SO_Dialogue_Tutorial6
   m_EditorClassIdentifier: 
-  dialoguesPlayer: []
-  dialoguesNonPlayer:
-  - Sometimes it's better to have another weapons.
-  - Press "2" to switch next weapon or "1" to previous weapon..
-  - You got it?
+  _dialoguesPlayer: []
+  _dialoguesNonPlayer:
+  - _lineMsg: Sometimes it's better to have another weapons.
+    _sprite: {fileID: 0}
+    _animTrigger: ExplainingLong
+  - _lineMsg: Press "2" to switch next weapon or "1" to previous weapon...
+    _sprite: {fileID: 0}
+    _animTrigger: 
+  - _lineMsg: You got it?
+    _sprite: {fileID: 0}
+    _animTrigger: 
