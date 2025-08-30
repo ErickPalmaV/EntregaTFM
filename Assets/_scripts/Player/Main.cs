@@ -97,7 +97,6 @@ namespace _scripts.Player
             inputManager.OnThrowExplosive += ThrowExplosive;
             inputManager.OnSwitchExplosive += SwitchExplosive;
             inputManager.OnInteract += Interact;
-            weapon.Configure(gameObject.tag);
         }
 
         private void Interact()
@@ -165,9 +164,10 @@ namespace _scripts.Player
             }
         }
 
-        public void SetWeapon()
+        public void SetWeapon(GameObject weaponPrefab)
         { 
-            weapon = weaponManager.GetWeapon(0);
+            weapon = weaponManager.SetWeaponSlot(weaponPrefab);
+            weapon.Configure(gameObject.tag);
             gameManager.ChangeWeapon(weapon);
         }
 

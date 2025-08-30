@@ -121,25 +121,12 @@ public class SO_GameManager : ScriptableObject
                 player.TakeHeal(item.ValueItem);
                 break;
             case TypeItem.Explosive:
-                List<GameObject> explosives = player.GetComponent<ExplosiveManager>().SerializedExplosivesData; // review thiss.. Xavier
-                explosives.Add(item.PrefabItem);
-                SetSecondaryWeapons(explosives);
+                ExplosiveManager explosiveManager = player.GetComponent<ExplosiveManager>();
+                explosiveManager.AddExplosive(item.PrefabItem);
+                SetSecondaryWeapons(explosiveManager.SerializedExplosivesData);
                 break;
             case TypeItem.Weapon:
-
-                switch (item.PrefabItem.GetComponent<Weapon>().WeaponData.weaponName)
-                {
-                    case "Revolver":
-                        player.SetWeapon();
-                        player.GetComponent<WeaponManager>().Weapons[0].gameObject.SetActive(true); //REview thiss .. Xavier
-
-                        break;
-                    
-                    case "InkRifle":
-                        player.NextWeapon();
-                        break;
-                }
-                
+                player.SetWeapon(item.PrefabItem);
                 break;
         }
     }
