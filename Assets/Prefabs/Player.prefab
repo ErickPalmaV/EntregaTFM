@@ -640,6 +640,8 @@ GameObject:
   - component: {fileID: 5782703303377678428}
   - component: {fileID: 8353402606957083826}
   - component: {fileID: 6756743169530149536}
+  - component: {fileID: 8937991047579605223}
+  - component: {fileID: 1877740637863627940}
   m_Layer: 10
   m_Name: Player
   m_TagString: Player
@@ -702,13 +704,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   inputManager: {fileID: 11400000, guid: 8a1c50d4de29759439f584cd4c19d1f8, type: 2}
   characterController: {fileID: 4274590839753640321}
-  weapon: {fileID: 8102557313673319296}
+  weapon: {fileID: 0}
   playerData: {fileID: 11400000, guid: c812afbaab401d64e81f49845d543cb7, type: 2}
   body: {fileID: 3452772076998899336}
   gameManager: {fileID: 11400000, guid: 31cf4871a3e707e46b1635468b4b4d30, type: 2}
-  layerMask:
+  whatIsTarget:
     serializedVersion: 2
-    m_Bits: 4096
+    m_Bits: 0
+  whatIsInteractable:
+    serializedVersion: 2
+    m_Bits: 0
+  interactionPoint: {fileID: 0}
+  canShoot: 1
 --- !u!114 &3576288015844502324
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -823,6 +830,37 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &8937991047579605223
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5558761630561373813}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf990fd6cd9f1644baaa5aa0086d2e90, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  weapons:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  playerBody: {fileID: 3452772076998899336}
+--- !u!114 &1877740637863627940
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5558761630561373813}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c00d7a33adb90284ea6d65f5008d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _serializedExplosivesData: []
 --- !u!1 &6525498704914049352
 GameObject:
   m_ObjectHideFlags: 0

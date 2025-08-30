@@ -126,20 +126,7 @@ public class SO_GameManager : ScriptableObject
                 SetSecondaryWeapons(explosives);
                 break;
             case TypeItem.Weapon:
-
-                switch (item.PrefabItem.GetComponent<Weapon>().WeaponData.weaponName)
-                {
-                    case "Revolver":
-                        player.SetWeapon();
-                        player.GetComponent<WeaponManager>().Weapons[0].gameObject.SetActive(true); //REview thiss .. Xavier
-
-                        break;
-                    
-                    case "InkRifle":
-                        player.NextWeapon();
-                        break;
-                }
-                
+                player.SetWeapon(item.PrefabItem);
                 break;
         }
     }

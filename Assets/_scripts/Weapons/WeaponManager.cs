@@ -4,27 +4,11 @@ namespace _scripts.Weapons
 {
     public class WeaponManager : MonoBehaviour
     {
-        //public static WeaponManager instance;
-
         [SerializeField] private Weapon[] weapons = new Weapon[4];
+        [SerializeField] private Transform playerBody;
         private int selectedWeaponIndex = 0;
 
         public Weapon[] Weapons { get => weapons; set => weapons = value; }
-
-        /*
-        void Awake()
-        {
-            if (instance == null)
-            {
-                instance = this;
-                DontDestroyOnLoad(gameObject);
-            }
-            else
-            {
-                Destroy(gameObject);
-            }
-        }
-        */
 
         public void SetInitWeapon()
         {
@@ -53,35 +37,67 @@ namespace _scripts.Weapons
         }
 
 
-        public void SetWeaponSlot(Weapon weapon, int index)
+        public Weapon SetWeaponSlot(GameObject weapon)
         {
+            weapon = Instantiate(weapon, playerBody);
+            weapon.SetActive(true);
+            Debug.Log("Instantiated: " + weapon.name + ", Active: " + weapon.activeSelf);
+            Debug.Log("activeInHierarchy: " + weapon.activeInHierarchy);
             try
             {
-                weapons[index] = weapon;
+                for (int i = 0; i < weapons.Length; i++)
+                {
+                    if (weapons[i] == null)
+                    {
+                        weapons[i] = weapon.GetComponent<Weapon>();
+                        selectedWeaponIndex = i;
+                        return GetWeapon(i);
+                    }
+                }
+                Debug.Log("Weapon manager is full.");
             }
             catch (System.IndexOutOfRangeException ex)
             {
                 Debug.Log("Weapon manager only supports 4 slots.");
                 Debug.Log(ex.Message);
             }
+            return null;
         }
 
         public Weapon GetNextWeapon()
         {
-            int nextIndex = (selectedWeaponIndex + 1) % (weapons.Length - 1);
-            Debug.Log(nextIndex);
-            return GetWeapon(nextIndex);
+            try
+            {
+                int nextIndex = (selectedWeaponIndex + 1) % (weapons.Length - 1);
+                Debug.Log(nextIndex);
+                return GetWeapon(nextIndex);
+            }
+            catch (System.IndexOutOfRangeException ex)
+            {
+                Debug.Log("Weapon manager only supports 4 slots.");
+                Debug.Log(ex.Message);
+            }
+            return null;
         }
 
         public Weapon GetPreviousWeapon()
         {
-            int previousIndex = (selectedWeaponIndex - 1) % (weapons.Length - 1);
-            if (previousIndex < 0)
+            try
             {
-                previousIndex = weapons.Length - 1;
+                int previousIndex = (selectedWeaponIndex - 1) % (weapons.Length - 1);
+                if (previousIndex < 0)
+                {
+                    previousIndex = weapons.Length - 1;
+                }
+                Debug.Log(previousIndex);
+                return GetWeapon(previousIndex);
             }
-            Debug.Log(previousIndex);
-            return GetWeapon(previousIndex);
+            catch (System.IndexOutOfRangeException ex)
+            {
+                Debug.Log("Weapon manager only supports 4 slots.");
+                Debug.Log(ex.Message);
+            }
+            return null;
         }
 
         public Weapon GetWeapon(int index)
@@ -100,16 +116,13 @@ namespace _scripts.Weapons
             Weapon oldWeapon = weapons[selectedWeaponIndex];
             if (weapon != null)
             {
+                if (oldWeapon != null) { oldWeapon.gameObject.SetActive(false); }
                 selectedWeaponIndex = index;
                 weapon.gameObject.SetActive(true);
-                oldWeapon.gameObject.SetActive(false);
                 return weapon;
             }
-            else
-            {
-                Debug.Log(string.Format("No weapon was found on slot {0}.", index + 1));
-                return oldWeapon;
-            }
+            Debug.Log(string.Format("No weapon was found on slot {0}.", index + 1));
+            return oldWeapon;
         }
     }
 }

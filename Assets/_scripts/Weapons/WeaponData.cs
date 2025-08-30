@@ -103,6 +103,10 @@ namespace _scripts.Weapons
         [Header("Upgrade System Link")]
         [Tooltip("Reference to the ScriptableObject defining the upgrade tree for this weapon type. Replace 'ScriptableObject' with your specific data type if available (e.g., UpgradeTreeData).")]
         public ScriptableObject upgradeTreeDefinition;
+        
+        [Header("Meta")]
+        [Tooltip("Start local position for the weapon")]
+        public Vector3 startLocalPosition;
 
         public float FireRate { get => fireRate; set => fireRate = value; }
         public int ProjectilesPerShot { get => projectilesPerShot; set => projectilesPerShot = value; }

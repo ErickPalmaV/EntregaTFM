@@ -45,3 +45,4 @@ MonoBehaviour:
   sprayMovementSpeedModifier: 1
   sprayPreventsDash: 0
   upgradeTreeDefinition: {fileID: 0}
+  startLocalPosition: {x: 0.14, y: 0, z: 0}
