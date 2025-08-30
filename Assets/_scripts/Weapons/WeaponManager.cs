@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 namespace _scripts.Weapons
@@ -32,7 +33,15 @@ namespace _scripts.Weapons
         {
             for (int i = 0; i < weapons.Length; i++)
             {
-                weapons[i].gameObject.SetActive(false);
+                try
+                {
+                    weapons[i].gameObject.SetActive(false);
+                }
+                catch (Exception ex)
+                {
+                    Debug.Log("Weapon not found for deactivation in: " + i);
+                    Debug.Log(ex.Message);
+                }
             }
         }
 

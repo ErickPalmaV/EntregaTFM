@@ -97,7 +97,6 @@ namespace _scripts.Player
             inputManager.OnThrowExplosive += ThrowExplosive;
             inputManager.OnSwitchExplosive += SwitchExplosive;
             inputManager.OnInteract += Interact;
-            weapon.Configure(gameObject.tag);
         }
 
         private void Interact()

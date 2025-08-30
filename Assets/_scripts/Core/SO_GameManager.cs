@@ -121,9 +121,9 @@ public class SO_GameManager : ScriptableObject
                 player.TakeHeal(item.ValueItem);
                 break;
             case TypeItem.Explosive:
-                List<GameObject> explosives = player.GetComponent<ExplosiveManager>().SerializedExplosivesData; // review thiss.. Xavier
-                explosives.Add(item.PrefabItem);
-                SetSecondaryWeapons(explosives);
+                ExplosiveManager explosiveManager = player.GetComponent<ExplosiveManager>();
+                explosiveManager.AddExplosive(item.PrefabItem);
+                SetSecondaryWeapons(explosiveManager.SerializedExplosivesData);
                 break;
             case TypeItem.Weapon:
                 player.SetWeapon(item.PrefabItem);
