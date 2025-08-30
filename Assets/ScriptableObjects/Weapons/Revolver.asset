@@ -29,7 +29,7 @@ MonoBehaviour:
   reloadTime: 0
   ammoConsumedPerShot: 1
   defaultProjectileData: {fileID: 11400000, guid: 5dfea2a3b4c75194a91c9d89a500bd24, type: 2}
-  muzzleFlashPrefab: {fileID: 0}
+  muzzleFlashPrefab: {fileID: 2213373122782662855, guid: ade52070719855040991044525d92755, type: 3}
   genericImpactEffectPrefab: {fileID: 0}
   fireSound: {fileID: 0}
   reloadSound: {fileID: 0}

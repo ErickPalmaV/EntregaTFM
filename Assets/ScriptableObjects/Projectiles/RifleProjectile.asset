@@ -18,7 +18,7 @@ MonoBehaviour:
   lifetime: 3
   range: 180
   projectilePrefab: {fileID: 8831479786265876225, guid: d4b3942b60b9ac54d8dd96950f75b983, type: 3}
-  impactEffectPrefab: {fileID: 0}
+  impactEffectPrefab: {fileID: 2213373122782662855, guid: 291380994a3bb6242b81203a4865c6c2, type: 3}
   hitDamageableSound: {fileID: 0}
   hitEnvironmentSound: {fileID: 0}
   explodesOnImpact: 0

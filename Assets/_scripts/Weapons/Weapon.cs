@@ -108,6 +108,7 @@ namespace _scripts.Weapons
 
         private void SimpleFire()
         {
+            Instantiate(weaponData.muzzleFlashPrefab,  firePoint);
             float spreadPercent = Random.Range(weaponData.SpreadPercentageMin/100, weaponData.SpreadPercentageMax/100);
             float deviation = weaponData.MaxSpreadAngle * spreadPercent;
             float x = Random.Range(-deviation, deviation);
