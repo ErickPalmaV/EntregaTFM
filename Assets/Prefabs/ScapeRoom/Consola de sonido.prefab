@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 4799594566537530801}
   - component: {fileID: 7347967324505087910}
   - component: {fileID: 2911165454108617206}
-  - component: {fileID: 6491839421484999108}
+  - component: {fileID: 8278205728084191825}
   m_Layer: 0
   m_Name: Consola de sonido
   m_TagString: Untagged
@@ -93,8 +93,8 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &6491839421484999108
-MeshCollider:
+--- !u!65 &8278205728084191825
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -111,10 +111,9 @@ MeshCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43691013548761600, guid: b179925ca760d6f41b43c8ad75d2efe9, type: 2}
+  serializedVersion: 3
+  m_Size: {x: 1.2194076, y: 0.8108728, z: 0.5217315}
+  m_Center: {x: -0.00000074505806, y: 0.4054364, z: 0.0000003427267}
 --- !u!1001 &594087412082440262
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -179,7 +178,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 64789779885842538, guid: ad65c70d5d6d67741a126b2e0a7fda4e, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -253,7 +253,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 180
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 64030533934532502, guid: 3c44efd40a931d843806020bebcaf163, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -327,7 +328,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 64803421732263992, guid: 648319a311a552e4ca32f2e5a04b3530, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -401,7 +403,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 64964900258018454, guid: 900e61fd97a1d524aab1ec6baa411214, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -479,11 +482,41 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 64009165785110510, guid: abfdf619f6135554ca8fd57ba8703f91, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1232675859579728, guid: abfdf619f6135554ca8fd57ba8703f91, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5269550481518524315}
   m_SourcePrefab: {fileID: 100100000, guid: abfdf619f6135554ca8fd57ba8703f91, type: 3}
+--- !u!1 &5036214556516210916 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1232675859579728, guid: abfdf619f6135554ca8fd57ba8703f91, type: 3}
+  m_PrefabInstance: {fileID: 5035124887572126644}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &5269550481518524315
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5036214556516210916}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.2194076, y: 0.8108728, z: 0.5217315}
+  m_Center: {x: -0.00000074505806, y: 0.4054364, z: 0.0000003427267}
 --- !u!4 &5039078001924633168 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4008643020515812, guid: abfdf619f6135554ca8fd57ba8703f91, type: 3}
@@ -553,7 +586,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 64964900258018454, guid: 900e61fd97a1d524aab1ec6baa411214, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
