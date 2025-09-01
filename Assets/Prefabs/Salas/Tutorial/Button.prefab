@@ -139,6 +139,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 4226635019591657374}
   - {fileID: 2405706863814830512}
   - {fileID: 5239866481169522760}
   - {fileID: 1291521701209934468}
@@ -288,6 +289,84 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!1001 &4231459692251880908
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2848723580970322479}
+    m_Modifications:
+    - target: {fileID: 1172479987788564, guid: c045d8e313a8e304f846177d95269414, type: 3}
+      propertyPath: m_Name
+      value: SM_Prop_Barricade_Sand_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 4833468818274898, guid: c045d8e313a8e304f846177d95269414, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4833468818274898, guid: c045d8e313a8e304f846177d95269414, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4833468818274898, guid: c045d8e313a8e304f846177d95269414, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4833468818274898, guid: c045d8e313a8e304f846177d95269414, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.9517212
+      objectReference: {fileID: 0}
+    - target: {fileID: 4833468818274898, guid: c045d8e313a8e304f846177d95269414, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4833468818274898, guid: c045d8e313a8e304f846177d95269414, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.000002503395
+      objectReference: {fileID: 0}
+    - target: {fileID: 4833468818274898, guid: c045d8e313a8e304f846177d95269414, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071078
+      objectReference: {fileID: 0}
+    - target: {fileID: 4833468818274898, guid: c045d8e313a8e304f846177d95269414, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4833468818274898, guid: c045d8e313a8e304f846177d95269414, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7071058
+      objectReference: {fileID: 0}
+    - target: {fileID: 4833468818274898, guid: c045d8e313a8e304f846177d95269414, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4833468818274898, guid: c045d8e313a8e304f846177d95269414, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4833468818274898, guid: c045d8e313a8e304f846177d95269414, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 4833468818274898, guid: c045d8e313a8e304f846177d95269414, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4833468818274898, guid: c045d8e313a8e304f846177d95269414, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c045d8e313a8e304f846177d95269414, type: 3}
+--- !u!4 &4226635019591657374 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4833468818274898, guid: c045d8e313a8e304f846177d95269414, type: 3}
+  m_PrefabInstance: {fileID: 4231459692251880908}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &4314837760894544042
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -385,6 +464,10 @@ PrefabInstance:
     - target: {fileID: 5287990019029675382, guid: 175e1ec7d4b0abb4eb00049d8960732f, type: 3}
       propertyPath: m_Name
       value: Cobertura
+      objectReference: {fileID: 0}
+    - target: {fileID: 5287990019029675382, guid: 175e1ec7d4b0abb4eb00049d8960732f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6106364311720394435, guid: 175e1ec7d4b0abb4eb00049d8960732f, type: 3}
       propertyPath: m_LocalScale.z

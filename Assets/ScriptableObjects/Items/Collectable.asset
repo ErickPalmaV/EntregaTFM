@@ -20,6 +20,6 @@ MonoBehaviour:
     Atte: Anonym'
   valueItem: 10
   spriteItem: {fileID: 21300000, guid: 62636ed53c94df741a6e849be60fb567, type: 3}
-  prefabItem: {fileID: 5849597345135488109, guid: cd31880113a164245899b10ef6c8cef9, type: 3}
+  prefabItem: {fileID: 5923972992805410746, guid: 2c19505c3f3b0ce489bbc1852e94c484, type: 3}
   colorItem: {r: 1, g: 0.9933983, b: 0, a: 1}
   typeItem: 2
