@@ -10,7 +10,7 @@ namespace FSM_ToonTerror
 
         public override void Enter()
         {
-            
+            enemy.SetAnimatorBoolParameter("IsShooting", true);
         }
 
         public override void Update()
@@ -44,7 +44,7 @@ namespace FSM_ToonTerror
 
         public override void Exit()
         {
-
+            enemy.SetAnimatorBoolParameter("IsShooting");
         }
     }
 }

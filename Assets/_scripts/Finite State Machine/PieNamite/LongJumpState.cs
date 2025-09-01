@@ -15,6 +15,7 @@ namespace FSM_PieNamite
 
         public override void Enter()
         {
+            enemy.SetAnimatorTriggerParameter("Attack");
             enemy.JumpToPlayer();
         }
 

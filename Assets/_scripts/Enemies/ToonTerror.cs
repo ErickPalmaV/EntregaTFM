@@ -73,6 +73,8 @@ namespace Enemy
             DetonateBombState = new DetonateBombState(this, StateMachine);
             ThrowMinesState = new ThrowMinesState(this, StateMachine);
             DefeatedState = new DefeatedState(this, StateMachine);
+
+            InitAnimatorParameters();
         }
 
         private void Start()
@@ -84,14 +86,6 @@ namespace Enemy
         private void Update()
         {
             StateMachine.Update();
-
-            if (Input.GetKeyUp(KeyCode.X))
-            {
-                if (TryGetComponent<IDamageable>(out var damageable))
-                {
-                    damageable.TakeDamage(10);
-                }
-            }
         }
 
         public void EnableNavMeshAgent(bool value)
@@ -235,6 +229,29 @@ namespace Enemy
             {
                 currentPhase++;
             }
+        }
+
+        public void SetAnimatorBoolParameter(string parameter, bool value = false)
+        {
+            if (animator != null)
+            {
+                animator.SetBool(parameter, value);
+            }
+        }
+
+        public void SetAnimatorTriggerParameter(string parameter)
+        {
+            if (animator != null)
+            {
+                animator.SetTrigger(parameter);
+            }
+        }
+
+        private void InitAnimatorParameters()
+        {
+            SetAnimatorBoolParameter("IsShooting");
+            SetAnimatorBoolParameter("IsThrowing");
+            SetAnimatorBoolParameter("IsDead");
         }
     }
 }

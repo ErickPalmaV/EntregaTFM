@@ -34,6 +34,7 @@ namespace FSM_ToonTerror
                 {
                     reachedPoint = true;
                     enemy.EnableNavMeshAgent(false);
+                    enemy.SetAnimatorBoolParameter("IsThrowing", true);
                 }
             }
             else
@@ -45,6 +46,7 @@ namespace FSM_ToonTerror
                 {
                     if (bombsThrown < enemy.GetBombsToThrow())
                     {
+                        enemy.SetAnimatorTriggerParameter("Throw");
                         ThrowBomb();
                         bombsThrown++;
                         throwTimer = 0f;
@@ -66,6 +68,7 @@ namespace FSM_ToonTerror
 
         public override void Exit()
         {
+            enemy.SetAnimatorBoolParameter("IsThrowing");
             enemy.EnableNavMeshAgent(false);
         }
 
@@ -74,7 +77,7 @@ namespace FSM_ToonTerror
             Vector3 targetPos = enemy.Player.position;
             targetPos.y -= 1f;
             Vector3 startPos = enemy.transform.position;
-            startPos.y += 1f;
+            startPos.y += 2f;
 
             Vector3 toTarget = targetPos - startPos;
             toTarget.y = 0f;
@@ -89,11 +92,9 @@ namespace FSM_ToonTerror
             velocity.y = initialVelocity * Mathf.Sin(angleRad);
 
             GameObject bomb = GameObject.Instantiate(enemy.BombPrefab, startPos, Quaternion.identity);
-            bomb.transform.localScale = Vector3.one * 10f;
-            bomb.AddComponent<Rigidbody>();
-            if (bomb.TryGetComponent<Rigidbody>(out var rb))
+            if (bomb.TryGetComponent<EnemyBomb>(out var enemyBombScript))
             {
-                rb.linearVelocity = velocity;
+                enemyBombScript.SetLinearVelocity(velocity);
             }
         }
     }
