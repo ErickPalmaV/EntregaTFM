@@ -20,6 +20,7 @@ namespace _scripts.Player
         [SerializeField] SO_GameManager gameManager;
         [SerializeField] LayerMask whatIsTarget, whatIsInteractable;
         [SerializeField] Transform interactionPoint;
+        [SerializeField] AnimatorController animatorController;
         
 
         private WeaponManager weaponManager;
@@ -35,6 +36,7 @@ namespace _scripts.Player
         public event Action<int> OnDamaged;
         public event Action<int> OnHealed;
         public event Action OnRevived;
+        
 
         public float InvincibilityDuration => playerData.invincibilityDuration;
         public bool IsInvincible { get; set; }
@@ -225,6 +227,7 @@ namespace _scripts.Player
         {
             var movement = new Vector3(direction.x, 0, direction.y);
             OnMove?.Invoke(movement);
+            animatorController.Movement(direction);
         }
 
         private void HandleDash()
@@ -233,10 +236,10 @@ namespace _scripts.Player
             {
                 HandleDashInput?.Invoke();
                 _dashCooldownTimer = playerData.dashCooldown;
+                animatorController.Dahs();
             }
             else
             {
-                
                 Debug.Log($"Dash on cooldown. Remaining: {_dashCooldownTimer:F2}s");
             }
         }
