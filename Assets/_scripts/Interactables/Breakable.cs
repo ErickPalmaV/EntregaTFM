@@ -27,7 +27,7 @@ namespace _scripts.Interactables
             {
                 return;
             }
-            GetComponent<Renderer>().material.color = Color.red;
+            GetComponentInChildren<Renderer>().material.color = Color.red;
         }
       
         public void Dead()
