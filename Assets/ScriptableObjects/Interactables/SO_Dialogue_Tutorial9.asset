@@ -12,8 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6d93ed332852d204aa73ecff65620d1d, type: 3}
   m_Name: SO_Dialogue_Tutorial9
   m_EditorClassIdentifier: 
-  dialoguesPlayer: []
-  dialoguesNonPlayer:
-  - Alright Blinky, at this time, we are prepared to save our friends.
-  - If you have any question, you can find me around this hard quest.
-  - Good luck!
+  _dialoguesPlayer: []
+  _dialoguesNonPlayer:
+  - _lineMsg: Alright Blinky, at this time, we are prepared to save our friends.
+    _sprite: {fileID: 0}
+    _animTrigger: Explaining
+  - _lineMsg: If you have any questions, you can find me around this hard quest.
+    _sprite: {fileID: 0}
+    _animTrigger: 
+  - _lineMsg: Good luck!
+    _sprite: {fileID: 0}
+    _animTrigger: Point

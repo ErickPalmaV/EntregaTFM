@@ -1,12 +1,13 @@
 using System.Collections.Generic;
+using _scripts.Interactables;
 using UnityEngine;
 
 [CreateAssetMenu(fileName ="SO_Dialogue", menuName = "Scriptable Objects/SO_Dialogue")]
 public class SO_Dialogue : ScriptableObject
 {
-	[TextArea (4,4)][SerializeField] private string [] dialoguesPlayer;
-	[TextArea(4, 4)][SerializeField] private string[] dialoguesNonPlayer;
+	[SerializeField] private DialogueLine [] _dialoguesPlayer;
+	[SerializeField] private DialogueLine[] _dialoguesNonPlayer;
 
-	public string[] DialoguesPlayer { get => dialoguesPlayer; set => dialoguesPlayer = value; }
-	public string[] DialoguesNonPlayer { get => dialoguesNonPlayer; set => dialoguesNonPlayer = value; }
+	public DialogueLine[] DialoguesPlayer { get => _dialoguesPlayer; set => _dialoguesPlayer = value; }
+	public DialogueLine[] DialoguesNonPlayer { get => _dialoguesNonPlayer; set => _dialoguesNonPlayer = value; }
 }

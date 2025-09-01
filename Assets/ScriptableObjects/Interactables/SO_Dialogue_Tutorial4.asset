@@ -12,9 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6d93ed332852d204aa73ecff65620d1d, type: 3}
   m_Name: SO_Dialogue_Tutorial4
   m_EditorClassIdentifier: 
-  dialoguesPlayer: []
-  dialoguesNonPlayer:
-  - Alright!, now you can see a corrupted friend, find your revolver to convert him...
-  - Press Left Mouse Button to Shoot..
-  - Be aware of his attacks...
-  - I'll be here if you forget this instruction. ;)
+  _dialoguesPlayer: []
+  _dialoguesNonPlayer:
+  - _lineMsg: Alright!, now you can see a corrupted friend, find your revolver to
+      convert him...
+    _sprite: {fileID: 0}
+    _animTrigger: Point
+  - _lineMsg: Press Left Mouse Button to Shoot..
+    _sprite: {fileID: 0}
+    _animTrigger: 
+  - _lineMsg: Be aware of his attacks...
+    _sprite: {fileID: 0}
+    _animTrigger: 
+  - _lineMsg: I'll be here if you forget this instruction.
+    _sprite: {fileID: 0}
+    _animTrigger: 

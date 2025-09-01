@@ -5,27 +5,18 @@ namespace _scripts.Weapons
 {
     public class ExplosiveManager : MonoBehaviour, ISerializationCallbackReceiver
     {
-        // public static ExplosiveManager instance;
         [SerializeField] private Queue<GameObject> _explosives = new Queue<GameObject>();
         [SerializeField] private List<GameObject> _serializedExplosivesData = new List<GameObject>();
 
         public List<GameObject> SerializedExplosivesData { get => _serializedExplosivesData; set => _serializedExplosivesData = value; }
         public Queue<GameObject> Explosives { get => _explosives; set => _explosives = value; }
 
-
-        // void Awake()
-        // {
-        //     if (instance == null)
-        //     {
-        //         instance = this;
-        //         DontDestroyOnLoad(gameObject);
-        //     }
-        //     else
-        //     {
-        //         Destroy(gameObject);
-        //     }
-        // }
-
+        public void AddExplosive(GameObject explosive)
+        {
+            _explosives.Enqueue(explosive);
+            OnBeforeSerialize();
+        }
+        
         public void CycleExplosives()
         {
             if (_explosives.Count == 0)

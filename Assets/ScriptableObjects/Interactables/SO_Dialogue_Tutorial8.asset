@@ -12,9 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6d93ed332852d204aa73ecff65620d1d, type: 3}
   m_Name: SO_Dialogue_Tutorial8
   m_EditorClassIdentifier: 
-  dialoguesPlayer: []
-  dialoguesNonPlayer:
-  - When you are in troubles, it's better to use a better explosive.
-  - 'Press "XXX" to change next explosive. '
-  - Point target with mouse cursor.
-  - Beautiful, isn't? :D
+  _dialoguesPlayer: []
+  _dialoguesNonPlayer:
+  - _lineMsg: When you are in trouble, it's better to use a better explosive.
+    _sprite: {fileID: 0}
+    _animTrigger: Explaining
+  - _lineMsg: '''Press "G" to change next explosive. '''
+    _sprite: {fileID: 0}
+    _animTrigger: 
+  - _lineMsg: Beautiful, isn't? :D
+    _sprite: {fileID: 0}
+    _animTrigger: Point

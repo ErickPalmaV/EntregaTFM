@@ -33,7 +33,7 @@ public class SO_GameManager : ScriptableObject
     public event Action OnPauseGame;
     public event Action<float> OnDash;
     public event Action <List<GameObject>>OnSetSecondaryWeapons;
-    public event Action <string>OnContinue;
+    public event Action <string, Sprite>OnContinue;
 
     private void OnEnable()
     {
@@ -121,25 +121,12 @@ public class SO_GameManager : ScriptableObject
                 player.TakeHeal(item.ValueItem);
                 break;
             case TypeItem.Explosive:
-                List<GameObject> explosives = player.GetComponent<ExplosiveManager>().SerializedExplosivesData; // review thiss.. Xavier
-                explosives.Add(item.PrefabItem);
-                SetSecondaryWeapons(explosives);
+                ExplosiveManager explosiveManager = player.GetComponent<ExplosiveManager>();
+                explosiveManager.AddExplosive(item.PrefabItem);
+                SetSecondaryWeapons(explosiveManager.SerializedExplosivesData);
                 break;
             case TypeItem.Weapon:
-
-                switch (item.PrefabItem.GetComponent<Weapon>().WeaponData.weaponName)
-                {
-                    case "Revolver":
-                        player.SetWeapon();
-                        player.GetComponent<WeaponManager>().Weapons[0].gameObject.SetActive(true); //REview thiss .. Xavier
-
-                        break;
-                    
-                    case "InkRifle":
-                        player.NextWeapon();
-                        break;
-                }
-                
+                player.SetWeapon(item.PrefabItem);
                 break;
         }
     }
@@ -154,9 +141,9 @@ public class SO_GameManager : ScriptableObject
         OnShowFeedback?.Invoke(value, parent, color);
     }
 
-    public void ContinueDialogue(string msg)
+    public void ContinueDialogue(string msg, Sprite img = null)
     {
-        OnContinue?.Invoke(msg);
+        OnContinue?.Invoke(msg, img);
     }
 
     public void PlayerDead()

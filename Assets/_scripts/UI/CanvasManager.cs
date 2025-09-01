@@ -102,9 +102,13 @@ namespace _scripts.UI
 
         }
 
-        private void ContinueDialogue(string msg)
+        private void ContinueDialogue(string msg, Sprite img = null)
         {
             StopAllCoroutines();
+            if (img != null)
+            {
+                messageImg.sprite = img;
+            }
             StartCoroutine(WritePhrase(msg));
         }
 
@@ -156,8 +160,15 @@ namespace _scripts.UI
 
         private void ChangeWeapon(Weapon weapon)
         {
-            imgWeapon.sprite = weapon.WeaponData.weaponIcon;
-            animHud.SetTrigger("WeaponHolder");
+            try
+            {
+                imgWeapon.sprite = weapon.WeaponData.weaponIcon;
+                animHud.SetTrigger("WeaponHolder");
+            }
+            catch (Exception ex)
+            {
+                Debug.Log(ex.Message);
+            }
         }
 
         public void SetSecondaryWeapons(List<GameObject> explosives)

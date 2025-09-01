@@ -27,6 +27,17 @@ namespace _scripts.Weapons
         void Start()
         {
             currentBullets = weaponData.AmmoCapacity;
+            gameObject.transform.localPosition = weaponData.startLocalPosition;
+            try
+            {
+                projectilePool = GameObject.FindWithTag("ProjectilePool").GetComponent<ProjectilePool>();
+            }
+            catch (System.Exception ex)
+            {
+                Debug.Log("Couldn't get projectile pool.");
+                Debug.Log(ex.Message);
+            }
+            
         }
 
         void Update()

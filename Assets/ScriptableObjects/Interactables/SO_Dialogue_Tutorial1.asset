@@ -12,10 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6d93ed332852d204aa73ecff65620d1d, type: 3}
   m_Name: SO_Dialogue_Tutorial1
   m_EditorClassIdentifier: 
-  dialoguesPlayer: []
-  dialoguesNonPlayer:
-  - Hey Blinky!, you need to move..
-  - 'Press WASD to move and continue to way out.
-
-'
-  - Now it's your turn.
+  _dialoguesPlayer: []
+  _dialoguesNonPlayer:
+  - _lineMsg: Hey Blinky!, you need to move..
+    _sprite: {fileID: 0}
+    _animTrigger: Startled
+  - _lineMsg: "'Press WASD to move and find the way out.'\r"
+    _sprite: {fileID: 0}
+    _animTrigger: Explaining
+  - _lineMsg: Now it's your turn.
+    _sprite: {fileID: 21300000, guid: 70380c7cbb882524d8db916ba1619068, type: 3}
+    _animTrigger: Point
