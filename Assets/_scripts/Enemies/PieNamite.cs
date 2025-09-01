@@ -35,6 +35,8 @@ namespace Enemy
             LongJumpState = new LongJumpState(this, StateMachine);
             ExplosiveAttackState = new ExplosiveAttackState(this, StateMachine);
             DefeatedState = new DefeatedState(this, StateMachine);
+
+            InitAnimatorParameters();
         }
 
         private void Start()
@@ -93,6 +95,27 @@ namespace Enemy
                 rb.linearVelocity = Vector3.zero;
                 rb.AddForce((direction + Vector3.up) * longJumpForce, ForceMode.VelocityChange);
             }
+        }
+
+        public void SetAnimatorBoolParameter(string parameter, bool value = false)
+        {
+            if (animator != null)
+            {
+                animator.SetBool(parameter, value);
+            }
+        }
+
+        public void SetAnimatorTriggerParameter(string parameter)
+        {
+            if (animator != null)
+            {
+                animator.SetTrigger(parameter);
+            }
+        }
+
+        private void InitAnimatorParameters()
+        {
+            SetAnimatorBoolParameter("IsDead");
         }
     }
 }

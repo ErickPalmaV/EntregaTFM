@@ -17,11 +17,13 @@ namespace FSM_Cowbomb
             chargeDirection = (enemy.Player.transform.position - enemy.transform.position).normalized;
             chargeDirection.y = 0f;
             enemy.EneableTriggerCollision(true);
+            enemy.SetAnimatorBoolParameter("IsAngry", true);
         }
 
         public override void Exit()
         {
             enemy.EneableTriggerCollision(false);
+            enemy.SetAnimatorBoolParameter("IsAngry");
         }
 
         public override void Update()

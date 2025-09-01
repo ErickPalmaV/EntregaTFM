@@ -16,6 +16,7 @@ namespace FSM_ToonTerror
         {
             minesThrown = 0;
             throwTimer = 0f;
+            enemy.SetAnimatorBoolParameter("IsThrowing", true);
             enemy.RotateToPlayer();
         }
 
@@ -26,7 +27,7 @@ namespace FSM_ToonTerror
 
         public override void Exit()
         {
-
+            enemy.SetAnimatorBoolParameter("IsThrowing");
         }
 
         private void Explosion()
@@ -36,6 +37,7 @@ namespace FSM_ToonTerror
             {
                 if (minesThrown < enemy.MinesToThrow)
                 {
+                    enemy.SetAnimatorTriggerParameter("Throw");
                     ThrowMine();
                     minesThrown++;
                     throwTimer = 0f;
@@ -65,11 +67,9 @@ namespace FSM_ToonTerror
             velocity.y = initialVelocity * Mathf.Sin(angleRad);
 
             GameObject mine = GameObject.Instantiate(enemy.MinePrefab, startPos, Quaternion.identity);
-            mine.transform.localScale = Vector3.one * 5f;
-            mine.AddComponent<Rigidbody>();
-            if (mine.TryGetComponent<Rigidbody>(out var rb))
+            if (mine.TryGetComponent<EnemyBomb>(out var enemyBombScript))
             {
-                rb.linearVelocity = velocity;
+                enemyBombScript.SetLinearVelocity(velocity);
             }
         }
     }
