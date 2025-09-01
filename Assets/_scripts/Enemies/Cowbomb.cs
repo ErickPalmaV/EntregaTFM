@@ -22,7 +22,7 @@ namespace Enemy
         public float RammingSpeed { get => rammingSpeed; }
         public float TimeToCrazyCharge { get => timeToCrazyCharge; }
 
-        private BoxCollider boxCollider;
+        private CapsuleCollider capsuleCollider;
 
         // Maquina de estados
         public StateMachine<Cowbomb> StateMachine { get; private set; }
@@ -35,12 +35,13 @@ namespace Enemy
         {  
             base.Awake();
             navMeshAgent = GetComponent<NavMeshAgent>();
-            boxCollider = GetComponent<BoxCollider>();
+            capsuleCollider = GetComponent<CapsuleCollider>();
             StateMachine = new StateMachine<Cowbomb>();
             ChaseState = new ChaseState(this, StateMachine);
             AttackState = new AttackState(this, StateMachine);
             CrazyChargeState = new CrazyChargeState(this, StateMachine);
             DefeatedState = new DefeatedState(this, StateMachine);
+            InitAnimatorParameters();
         }
 
         private void Start()
@@ -64,7 +65,7 @@ namespace Enemy
 
         public void EneableTriggerCollision(bool value)
         {
-            boxCollider.isTrigger = value;
+            capsuleCollider.isTrigger = value;
         }
 
         public void EnableNavMeshAgent(bool value)
@@ -138,6 +139,21 @@ namespace Enemy
         public bool CheckCollisionWithWall(Vector3 chargeDirection)
         {
             return Physics.Raycast(transform.position, chargeDirection, 0.5f, EnemyData.obstacleMask);
+        }
+
+        public void SetAnimatorBoolParameter(string parameter, bool value = false)
+        {
+            if (animator != null)
+            {
+                animator.SetBool(parameter, value);
+            }
+        }
+
+        private void InitAnimatorParameters()
+        {
+            SetAnimatorBoolParameter("IsShooting");
+            SetAnimatorBoolParameter("IsAngry");
+            SetAnimatorBoolParameter("IsDead");
         }
     }
 }

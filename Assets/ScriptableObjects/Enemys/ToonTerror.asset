@@ -18,10 +18,10 @@ MonoBehaviour:
   collisionDamage: 20
   obstacleMask:
     serializedVersion: 2
-    m_Bits: 1024
+    m_Bits: 2048
   playerMask:
     serializedVersion: 2
-    m_Bits: 512
+    m_Bits: 1024
   minItems: 1
   maxItems: 1
   differentItems: 0

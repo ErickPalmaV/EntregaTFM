@@ -11,6 +11,7 @@ namespace Enemy
         [Header("Configuracion general del enemigo")]
         [SerializeField] protected Weapon weapon;
         [SerializeField] protected SO_EnemyData EnemyData;
+        [SerializeField] protected Animator animator;
 
         protected Transform player;
         protected NavMeshAgent navMeshAgent;
@@ -48,6 +49,11 @@ namespace Enemy
 
         public void Dead()
         {
+            if (animator != null)
+            {
+                animator.SetBool("IsDead", true);
+            }
+
             if (EnemyData.dropItems.Length > 0)
             {
                 int randomIndex = UnityEngine.Random.Range(0, EnemyData.dropItems.Length);
@@ -76,6 +82,10 @@ namespace Enemy
        
         public void TakeDamage(int damage)
         {
+            if (animator != null)
+            {
+                animator.SetTrigger("Damaged");
+            }
             OnDamaged?.Invoke(damage);
         }
 

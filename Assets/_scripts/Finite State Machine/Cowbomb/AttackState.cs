@@ -12,12 +12,12 @@ namespace FSM_Cowbomb
 
         public override void Enter()
         {
-            
+            enemy.SetAnimatorBoolParameter("IsShooting", true);
         }
 
         public override void Exit()
         {
-            
+            enemy.SetAnimatorBoolParameter("IsShooting");
         }
 
         public override void Update()
