@@ -886,6 +886,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2336047849160840802, guid: 8846b6ea9acf64340a4eeb927cf0fc7f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -24.994045
+      objectReference: {fileID: 0}
     - target: {fileID: 3787420133300692020, guid: 8846b6ea9acf64340a4eeb927cf0fc7f, type: 3}
       propertyPath: m_Name
       value: Combate 5
