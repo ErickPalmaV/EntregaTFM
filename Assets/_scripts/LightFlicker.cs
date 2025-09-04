@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class LightFlicker : MonoBehaviour
 {
-    [SerializeField] private Light light;
+    [SerializeField] private new Light light;
     [SerializeField] private float minIntensity = 0.5f;
     [SerializeField] private float maxIntensity = 200f;
     [SerializeField] private float flickerSpeed = 0.1f;

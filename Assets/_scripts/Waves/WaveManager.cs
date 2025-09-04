@@ -1,16 +1,24 @@
+using Mono.Cecil.Cil;
 using UnityEngine;
 
 public class WaveManager : MonoBehaviour
 {
+    [Header("Datos de oleadas")]
     public SO_WaveData[] oleadas;
     public Transform[] puntosDeSpawn;
 
+    [Header("Eventos")]
+    public UnityEngine.Events.UnityEvent OnCombatFinished;
+
     private int oleadaActual = 0;
     private bool combateActivo = false;
+    private float tiempoMaximo = 120f;
+    private float tiempoTranscurrido;
 
     public void IniciarCombate() 
     {
         if (combateActivo) return;
+
         combateActivo=true;
         IniciarOleada(oleadaActual);
     }
@@ -45,11 +53,25 @@ public class WaveManager : MonoBehaviour
 
     private System.Collections.IEnumerator EsperarFinOleada()
     {
+        tiempoTranscurrido = 0f;
+
         yield return new WaitForSeconds(1f);
 
         while (GameObject.FindGameObjectsWithTag("Enemy").Length > 0)
         {
             yield return null;
+            tiempoTranscurrido += Time.deltaTime;
+
+            if (GameObject.FindGameObjectsWithTag("Enemy").Length == 1)
+            {
+                if (tiempoTranscurrido > tiempoMaximo)
+                {
+                    Debug.LogWarning("Tiempo maximo alcanzado, finalizando combate. Ultimo enemigo bugueado.");
+                    Destroy(GameObject.FindGameObjectsWithTag("Enemy")[0]);
+                    FinDelCombate(); 
+                    yield break;
+                }
+            }
         }
 
         oleadaActual++;
@@ -59,6 +81,9 @@ public class WaveManager : MonoBehaviour
     private void FinDelCombate()
     {
         combateActivo = false;
+        Debug.Log("Fin del combate en sala: " + gameObject.name);
+
+        OnCombatFinished?.Invoke();
         // Espacio para futuro codigo de puertas o drops
     }
 

@@ -1749,7 +1749,7 @@ GameObject:
   - component: {fileID: 8773012602754100493}
   - component: {fileID: 5844280798050363037}
   m_Layer: 0
-  m_Name: HUB
+  m_Name: Proyeccion_HUB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
