@@ -59,7 +59,6 @@ namespace _scripts.Weapons
                     if (weapons[i] == null)
                     {
                         weapons[i] = weapon.GetComponent<Weapon>();
-                        selectedWeaponIndex = i;
                         return GetWeapon(i);
                     }
                 }

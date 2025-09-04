@@ -48,10 +48,10 @@ namespace _scripts.Weapons
             {
                 if (!other.gameObject.CompareTag(tagOrigin))
                 {
-                    damageable.TakeDamage(projectileData.damage); 
-                    
+                    damageable.TakeDamage(projectileData.damage);
                 }
             }
+            Instantiate(projectileData.impactEffectPrefab, transform.position, Quaternion.identity);
             pool.ReturnProjectile(this);
         }
     }

@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -5,15 +6,28 @@ namespace _scripts.Weapons
 {
     public class ExplosiveManager : MonoBehaviour, ISerializationCallbackReceiver
     {
-        [SerializeField] private Queue<GameObject> _explosives = new Queue<GameObject>();
+        [SerializeField] private LimitedQueue<GameObject> _explosives;
         [SerializeField] private List<GameObject> _serializedExplosivesData = new List<GameObject>();
+        [SerializeField] private int capacity;
 
         public List<GameObject> SerializedExplosivesData { get => _serializedExplosivesData; set => _serializedExplosivesData = value; }
-        public Queue<GameObject> Explosives { get => _explosives; set => _explosives = value; }
+        public LimitedQueue<GameObject> Explosives { get => _explosives; set => _explosives = value; }
+
+        private void Start()
+        {
+            _explosives =  new LimitedQueue<GameObject>(capacity);
+        }
 
         public void AddExplosive(GameObject explosive)
         {
-            _explosives.Enqueue(explosive);
+            try
+            {
+                _explosives.Enqueue(explosive);
+            }
+            catch (Exception ex)
+            {
+                Debug.Log(ex);
+            }
             OnBeforeSerialize();
         }
         
@@ -43,19 +57,33 @@ namespace _scripts.Weapons
         public void OnBeforeSerialize()
         {
             _serializedExplosivesData.Clear();
-            foreach (GameObject item in _explosives)
+            if (_explosives != null)
             {
-                _serializedExplosivesData.Add(item);
+                foreach (GameObject item in _explosives)
+                {
+                    _serializedExplosivesData.Add(item);
+                }
             }
+            
         }
 
         // Called after Unity deserializes the object
         public void OnAfterDeserialize()
         {
-            _explosives.Clear();
-            foreach (GameObject item in _serializedExplosivesData)
+            if (_explosives != null)
             {
-                _explosives.Enqueue(item);
+                _explosives.Clear();
+                foreach (GameObject item in _serializedExplosivesData)
+                {
+                    try
+                    {
+                        _explosives.Enqueue(item);
+                    }
+                    catch (Exception ex)
+                    {
+                        Debug.Log(ex);
+                    }
+                }
             }
         }
     }

@@ -241,6 +241,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _serializedExplosivesData: []
+  capacity: 3
 --- !u!114 &861726867871049658
 MonoBehaviour:
   m_ObjectHideFlags: 0
