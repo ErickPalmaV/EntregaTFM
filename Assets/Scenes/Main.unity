@@ -545,6 +545,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8937991047579605223, guid: d4f16252aad65bf44957c6ad5e72e2d4, type: 3}
+      propertyPath: weapons.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8937991047579605223, guid: d4f16252aad65bf44957c6ad5e72e2d4, type: 3}
+      propertyPath: 'weapons.Array.data[0]'
+      value: 
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -942,7 +950,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4063358405549639, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 449.47122
+      value: 449.47116
       objectReference: {fileID: 0}
     - target: {fileID: 72822401781548310, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchorMax.y

@@ -14,5 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   enemigos:
   - enemyPrefab: {fileID: 4536473674641060959, guid: b3ef0951624e50149967b7bf8e18cc9c, type: 3}
+    cantidad: 10
+  - enemyPrefab: {fileID: 5270930980402015695, guid: 6c0cdd602449f85489d031220a62c510, type: 3}
     cantidad: 5
   tiempoAntesDeComenzar: 0.5
