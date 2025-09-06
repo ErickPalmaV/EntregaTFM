@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 37004f18e2ef49a5b0dbab16fd1023f2, type: 3}
   m_Name: PieNamite
   m_EditorClassIdentifier: 
-  maxHealth: 40
+  maxHealth: 7
   movementSpeed: 5
   stopDistance: 8
   collisionDamage: 20
