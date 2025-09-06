@@ -46,9 +46,16 @@ namespace _scripts.Weapons
             IDamageable damageable = other.gameObject.GetComponent<IDamageable>();
             if (damageable != null)
             {
-                if (!other.gameObject.CompareTag(tagOrigin))
+                try
                 {
-                    damageable.TakeDamage(projectileData.damage);
+                    if (!other.gameObject.CompareTag(tagOrigin))
+                    {
+                        damageable.TakeDamage(projectileData.damage);
+                    }
+                }
+                catch (Exception e)
+                {
+                    Debug.Log(e);
                 }
             }
             Instantiate(projectileData.impactEffectPrefab, transform.position, Quaternion.identity);
