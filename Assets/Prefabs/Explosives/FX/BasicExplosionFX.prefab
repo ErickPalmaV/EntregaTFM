@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5642858619654192056}
   - component: {fileID: 3390531820727911141}
   - component: {fileID: 1436630085713065549}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Smoke
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4902,7 +4902,7 @@ GameObject:
   - component: {fileID: 7949038439413177187}
   - component: {fileID: 3054998494620409067}
   - component: {fileID: 3948176369512187396}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: BasicExplosionFX
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9739,7 +9739,7 @@ GameObject:
   - component: {fileID: 6028486459025593299}
   - component: {fileID: 8950592641865164162}
   - component: {fileID: 8884475079088905266}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Lightning
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14666,7 +14666,7 @@ GameObject:
   - component: {fileID: 3435581515772463625}
   - component: {fileID: 3724966979183803612}
   - component: {fileID: 1745453135950355757}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Smoke
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19593,7 +19593,7 @@ GameObject:
   - component: {fileID: 8731497999528777644}
   - component: {fileID: 6802547271470044069}
   - component: {fileID: 3345799787088303739}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Text_Bam
   m_TagString: Untagged
   m_Icon: {fileID: 0}
