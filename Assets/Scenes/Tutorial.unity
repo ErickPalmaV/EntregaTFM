@@ -2657,6 +2657,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 5c2a45be01ba8574c938f8b4ff601040, type: 2}
   puntosDeSpawn:
   - {fileID: 7204277783330880377}
+  OnCombatFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &215524418
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2669,6 +2672,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00c15aafc6a614b488958b690dbe67a0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  puertas: []
+  luces: []
+  colorNormal: {r: 0, g: 1, b: 0, a: 1}
+  colorCombate: {r: 1, g: 0, b: 0, a: 1}
 --- !u!114 &215524421
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6349,6 +6356,9 @@ MonoBehaviour:
   puntosDeSpawn:
   - {fileID: 1644387387}
   - {fileID: 1758034110}
+  OnCombatFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &596503273
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6361,6 +6371,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00c15aafc6a614b488958b690dbe67a0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  puertas: []
+  luces: []
+  colorNormal: {r: 0, g: 1, b: 0, a: 1}
+  colorCombate: {r: 1, g: 0, b: 0, a: 1}
 --- !u!114 &596503276
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8793,11 +8807,11 @@ PrefabInstance:
     - target: {fileID: 1373137835711274115, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 613f1f5eeb6fb444999914d9794cd887, type: 2}
+      objectReference: {fileID: 2100000, guid: 021258930332ad04593eb874627d5364, type: 2}
     - target: {fileID: 2496107867853531057, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 613f1f5eeb6fb444999914d9794cd887, type: 2}
+      objectReference: {fileID: 2100000, guid: 021258930332ad04593eb874627d5364, type: 2}
     - target: {fileID: 2567461715472136475, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4
@@ -8809,11 +8823,11 @@ PrefabInstance:
     - target: {fileID: 4450709342590932145, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 613f1f5eeb6fb444999914d9794cd887, type: 2}
+      objectReference: {fileID: 2100000, guid: 021258930332ad04593eb874627d5364, type: 2}
     - target: {fileID: 5102782921244425751, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 613f1f5eeb6fb444999914d9794cd887, type: 2}
+      objectReference: {fileID: 2100000, guid: 021258930332ad04593eb874627d5364, type: 2}
     - target: {fileID: 5327822715768145147, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -8821,11 +8835,11 @@ PrefabInstance:
     - target: {fileID: 5828346432074709783, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 613f1f5eeb6fb444999914d9794cd887, type: 2}
+      objectReference: {fileID: 2100000, guid: 021258930332ad04593eb874627d5364, type: 2}
     - target: {fileID: 7122332230692005525, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 613f1f5eeb6fb444999914d9794cd887, type: 2}
+      objectReference: {fileID: 2100000, guid: 021258930332ad04593eb874627d5364, type: 2}
     - target: {fileID: 7871741027177707489, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
       propertyPath: m_Name
       value: SalaLineal (5)
@@ -11144,6 +11158,9 @@ MonoBehaviour:
   puntosDeSpawn:
   - {fileID: 1310127118}
   - {fileID: 1088186260}
+  OnCombatFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &1032887027
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11156,6 +11173,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00c15aafc6a614b488958b690dbe67a0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  puertas: []
+  luces: []
+  colorNormal: {r: 0, g: 1, b: 0, a: 1}
+  colorCombate: {r: 1, g: 0, b: 0, a: 1}
 --- !u!114 &1032887030
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12741,6 +12762,9 @@ MonoBehaviour:
   puntosDeSpawn:
   - {fileID: 1310127118}
   - {fileID: 1088186260}
+  OnCombatFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &1193551371
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12753,6 +12777,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00c15aafc6a614b488958b690dbe67a0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  puertas: []
+  luces: []
+  colorNormal: {r: 0, g: 1, b: 0, a: 1}
+  colorCombate: {r: 1, g: 0, b: 0, a: 1}
 --- !u!1001 &1195475815
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -20265,6 +20293,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 5c2a45be01ba8574c938f8b4ff601040, type: 2}
   puntosDeSpawn:
   - {fileID: 1794927969}
+  OnCombatFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &1899268859
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20277,6 +20308,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00c15aafc6a614b488958b690dbe67a0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  puertas: []
+  luces: []
+  colorNormal: {r: 0, g: 1, b: 0, a: 1}
+  colorCombate: {r: 1, g: 0, b: 0, a: 1}
 --- !u!114 &1899268862
 MonoBehaviour:
   m_ObjectHideFlags: 0

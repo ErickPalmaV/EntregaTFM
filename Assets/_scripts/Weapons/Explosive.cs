@@ -51,6 +51,10 @@ namespace _scripts.Weapons
         private void Explode()
         {
             Debug.Log("Started explosion...");
+            if (soExplosiveData.explosionFXPrefab != null)
+            {
+                Instantiate(soExplosiveData.explosionFXPrefab, new Vector3(transform.position.x, 1, transform.position.z), this.transform.rotation);
+            }
             Collider[] colliders = Physics.OverlapSphere(transform.position, soExplosiveData.explosionRadius);
             foreach (Collider nearby in colliders)
             {

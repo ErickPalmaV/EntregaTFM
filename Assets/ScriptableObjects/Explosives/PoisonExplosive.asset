@@ -23,6 +23,6 @@ MonoBehaviour:
   explosionRadius: 20
   explosionDelay: 3
   cost: 250
-  explosionFXPrefab: {fileID: 0}
+  explosionFXPrefab: {fileID: 7662680880199568629, guid: fd4750ab705077645ab790816440390e, type: 3}
   explosionSound: {fileID: 0}
   debuff: {fileID: 11400000, guid: 06675b06f748b464c9a2006e918faf56, type: 2}
