@@ -14,9 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _dialoguesPlayer: []
   _dialoguesNonPlayer:
-  - _lineMsg: To look at a specific point, you need to move the mouse cursor.
+  - _lineMsg: If you explore, maybe you can find surprises on youy way...
     _sprite: {fileID: 0}
     _animTrigger: Point
-  - _lineMsg: Its easy! Don't you think?
-    _sprite: {fileID: 0}
-    _animTrigger: Explaining

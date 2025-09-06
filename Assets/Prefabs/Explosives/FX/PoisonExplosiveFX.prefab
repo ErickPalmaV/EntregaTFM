@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 4324074684497395664}
   - component: {fileID: 1018040943856475837}
   - component: {fileID: 1470962658808087196}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Smoke
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4902,7 +4902,7 @@ GameObject:
   - component: {fileID: 922529669404960885}
   - component: {fileID: 3176852250128478950}
   - component: {fileID: 6285438056129044878}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Light_Ray_Green
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9829,7 +9829,7 @@ GameObject:
   - component: {fileID: 4384181707839865132}
   - component: {fileID: 5048936444524011692}
   - component: {fileID: 2613915132309413555}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Smoke
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14738,7 +14738,7 @@ GameObject:
   - component: {fileID: 562298828842181861}
   - component: {fileID: 5539968011893450835}
   - component: {fileID: 7869693725086294896}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Skull_Green
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19656,7 +19656,7 @@ GameObject:
   - component: {fileID: 6100319532017934491}
   - component: {fileID: 332421204120075355}
   - component: {fileID: 8852286399358066412}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Impact4_Green
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24556,7 +24556,7 @@ GameObject:
   - component: {fileID: 2023662317908683637}
   - component: {fileID: 6790921108592822693}
   - component: {fileID: 14431499603777519}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Circle_Impact_Green
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29465,7 +29465,7 @@ GameObject:
   - component: {fileID: 1659246767568542233}
   - component: {fileID: 2905568945557968479}
   - component: {fileID: 7450604441118650404}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Smoke
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34298,7 +34298,7 @@ GameObject:
   - component: {fileID: 4915845271595227857}
   - component: {fileID: 6975408942610913073}
   - component: {fileID: 6623046973715128991}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: PoisonExplosiveFX
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39138,7 +39138,7 @@ GameObject:
   - component: {fileID: 5481521935375626143}
   - component: {fileID: 6727993565714800213}
   - component: {fileID: 4142887843907244460}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Smoke
   m_TagString: Untagged
   m_Icon: {fileID: 0}
