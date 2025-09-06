@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 1980127055089849523}
   - component: {fileID: 3246799920120556005}
   - component: {fileID: 8800841089505852780}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Smoke
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4902,7 +4902,7 @@ GameObject:
   - component: {fileID: 7575060638839105044}
   - component: {fileID: 7366950950374168192}
   - component: {fileID: 7179422225219422431}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: IncendiaryExplosiveFX
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9743,7 +9743,7 @@ GameObject:
   - component: {fileID: 4204676580624565254}
   - component: {fileID: 2952077475709842082}
   - component: {fileID: 2573026538027131460}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Smoke
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14576,7 +14576,7 @@ GameObject:
   - component: {fileID: 9047990820631405146}
   - component: {fileID: 682628863739139487}
   - component: {fileID: 4768771464958285388}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Explosion Fire
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19403,7 +19403,7 @@ GameObject:
   - component: {fileID: 122947597440861609}
   - component: {fileID: 5373311016773237284}
   - component: {fileID: 3532143268068320274}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Impact4_Red
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24303,7 +24303,7 @@ GameObject:
   - component: {fileID: 8810358391711264638}
   - component: {fileID: 6327160129723917199}
   - component: {fileID: 6835570850297374914}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Smoke
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29212,7 +29212,7 @@ GameObject:
   - component: {fileID: 7176800292731464386}
   - component: {fileID: 8159694681303079705}
   - component: {fileID: 137953788592180600}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Impact1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34130,7 +34130,7 @@ GameObject:
   - component: {fileID: 1830368426444212980}
   - component: {fileID: 5026135869743651791}
   - component: {fileID: 797643900250635418}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Explosion Smoke
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38946,7 +38946,7 @@ GameObject:
   - component: {fileID: 5185085537870697963}
   - component: {fileID: 7260182482653154379}
   - component: {fileID: 1471146001099514645}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Circle_Impact_Red
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -43855,7 +43855,7 @@ GameObject:
   - component: {fileID: 7050408864106727936}
   - component: {fileID: 764981864574195796}
   - component: {fileID: 5249768873415030568}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Smoke
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48747,7 +48747,7 @@ GameObject:
   - component: {fileID: 1032403836111126125}
   - component: {fileID: 239836132232716994}
   - component: {fileID: 1938028948732936744}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: FX_Explosion_Rubble
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53509,7 +53509,7 @@ GameObject:
   - component: {fileID: 3458951434871881333}
   - component: {fileID: 5661887987772118233}
   - component: {fileID: 5210842706533781692}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Text_Bomb
   m_TagString: Untagged
   m_Icon: {fileID: 0}
