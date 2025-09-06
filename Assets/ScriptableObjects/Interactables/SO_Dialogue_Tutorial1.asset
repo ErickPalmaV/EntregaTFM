@@ -15,13 +15,13 @@ MonoBehaviour:
   _dialoguesPlayer: []
   _dialoguesNonPlayer:
   - _lineMsg: Hey Blinky!, you need to move..
-    _sprite: {fileID: 0}
+    _sprite: {fileID: 21300000, guid: d2811b61cc6b14c48bea6bc1b072c3f2, type: 3}
     _animTrigger: Startled
   - _lineMsg: "'Press WASD to move and find the way out.'\r"
-    _sprite: {fileID: 0}
+    _sprite: {fileID: 21300000, guid: d2811b61cc6b14c48bea6bc1b072c3f2, type: 3}
     _animTrigger: Explaining
   - _lineMsg: To look at a specific point, you need to move the mouse cursor.
-    _sprite: {fileID: 0}
+    _sprite: {fileID: 21300000, guid: d2811b61cc6b14c48bea6bc1b072c3f2, type: 3}
     _animTrigger: Point
   - _lineMsg: Now it's your turn.
     _sprite: {fileID: 21300000, guid: 70380c7cbb882524d8db916ba1619068, type: 3}

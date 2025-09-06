@@ -1889,7 +1889,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   gameManager: {fileID: 11400000, guid: 31cf4871a3e707e46b1635468b4b4d30, type: 2}
-  dialogue: {fileID: 11400000, guid: f98975dd74d815f4ba43b789ad6e5789, type: 2}
+  dialogue: {fileID: 11400000, guid: d7aa1d5d28f9af44da8d76a5497dcbfe, type: 2}
   npcTransform: {fileID: 1239055274}
   npc: {fileID: 767961386}
   isTalking: 0
@@ -1941,6 +1941,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 242646493529753509, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.88
+      objectReference: {fileID: 0}
+    - target: {fileID: 242646493529753509, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -16.59
+      objectReference: {fileID: 0}
     - target: {fileID: 2567461715472136475, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 20.999998
@@ -1998,7 +2006,8 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 7040372824544697586, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 7871741027177707489, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
@@ -2009,8 +2018,13 @@ PrefabInstance:
       addedObject: {fileID: 1899268858}
     - targetCorrespondingSourceObject: {fileID: 7871741027177707489, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1899268862}
+      addedObject: {fileID: 1899268865}
   m_SourcePrefab: {fileID: 100100000, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
+--- !u!4 &205327152 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 242646493529753509, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
+  m_PrefabInstance: {fileID: 205327151}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &209770488
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2178,7 +2192,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   gameManager: {fileID: 11400000, guid: 31cf4871a3e707e46b1635468b4b4d30, type: 2}
-  dialogue: {fileID: 11400000, guid: d7aa1d5d28f9af44da8d76a5497dcbfe, type: 2}
+  dialogue: {fileID: 11400000, guid: 150f3dbbe0973c14590e1095ee7eea10, type: 2}
   npcTransform: {fileID: 1163705286}
   npc: {fileID: 767961386}
   isTalking: 0
@@ -6165,7 +6179,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   gameManager: {fileID: 11400000, guid: 31cf4871a3e707e46b1635468b4b4d30, type: 2}
-  dialogue: {fileID: 11400000, guid: eee76ba05fe01b04b8ce5c74a8dc1d76, type: 2}
+  dialogue: {fileID: 11400000, guid: ebd16cc6afd184e48bee47a004faa103, type: 2}
   npcTransform: {fileID: 293756546}
   npc: {fileID: 767961386}
   isTalking: 0
@@ -6364,6 +6378,14 @@ PrefabInstance:
     - target: {fileID: 6395269688658355233, guid: fa5700f0cbf073a4d9317759eeae30f8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6989116455938791455, guid: fa5700f0cbf073a4d9317759eeae30f8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 19.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6989116455938791455, guid: fa5700f0cbf073a4d9317759eeae30f8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: 8343198188071436431, guid: fa5700f0cbf073a4d9317759eeae30f8, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -8988,23 +9010,6 @@ MonoBehaviour:
   luces: []
   colorNormal: {r: 0, g: 1, b: 0, a: 1}
   colorCombate: {r: 1, g: 0, b: 0, a: 1}
---- !u!114 &1032887030
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1032887023}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: af9ed48b22ee441499eb35cf40c906ec, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  gameManager: {fileID: 11400000, guid: 31cf4871a3e707e46b1635468b4b4d30, type: 2}
-  dialogue: {fileID: 11400000, guid: 6ad16c90eeb4f584dbc3358785ed95de, type: 2}
-  npcTransform: {fileID: 1312710010}
-  npc: {fileID: 767961386}
-  isTalking: 0
 --- !u!1001 &1032893618
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9746,7 +9751,9 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 2824367474496828793, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
+    - {fileID: 7040372824544697586, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 7871741027177707489, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
@@ -9755,9 +9762,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7871741027177707489, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1032887026}
-    - targetCorrespondingSourceObject: {fileID: 7871741027177707489, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1032887030}
   m_SourcePrefab: {fileID: 100100000, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
 --- !u!1001 &1145721623
 PrefabInstance:
@@ -11207,11 +11211,6 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 1714382030485707243, guid: 8fd7be925ada88a44bdfa1e6208edbcf, type: 3}
   m_PrefabInstance: {fileID: 1311687253}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &1312710010 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 2567461715472136475, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
-  m_PrefabInstance: {fileID: 1127352631}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &1313083127 stripped
 Transform:
@@ -14548,11 +14547,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4248475023985292, guid: 54f2a90a1ea43574da9770d622ecf47d, type: 3}
   m_PrefabInstance: {fileID: 616966454}
   m_PrefabAsset: {fileID: 0}
---- !u!4 &1720963354 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 2567461715472136475, guid: 835932778f2607f41aa667349b48ebe5, type: 3}
-  m_PrefabInstance: {fileID: 205327151}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1745302859
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16195,7 +16189,7 @@ MonoBehaviour:
   luces: []
   colorNormal: {r: 0, g: 1, b: 0, a: 1}
   colorCombate: {r: 1, g: 0, b: 0, a: 1}
---- !u!114 &1899268862
+--- !u!114 &1899268865
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -16208,8 +16202,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   gameManager: {fileID: 11400000, guid: 31cf4871a3e707e46b1635468b4b4d30, type: 2}
-  dialogue: {fileID: 11400000, guid: 150f3dbbe0973c14590e1095ee7eea10, type: 2}
-  npcTransform: {fileID: 1720963354}
+  dialogue: {fileID: 11400000, guid: 6ad16c90eeb4f584dbc3358785ed95de, type: 2}
+  npcTransform: {fileID: 205327152}
   npc: {fileID: 767961386}
   isTalking: 0
 --- !u!1001 &1900136293

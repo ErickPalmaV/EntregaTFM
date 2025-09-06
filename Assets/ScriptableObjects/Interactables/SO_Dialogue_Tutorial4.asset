@@ -14,16 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _dialoguesPlayer: []
   _dialoguesNonPlayer:
-  - _lineMsg: Alright!, now you can see a corrupted friend, find your revolver to
+  - _lineMsg: Be careful Blinky!! there's a Cow Bomb ahead, use your revolver to
       convert him...
-    _sprite: {fileID: 0}
+    _sprite: {fileID: 21300000, guid: d2811b61cc6b14c48bea6bc1b072c3f2, type: 3}
     _animTrigger: Point
   - _lineMsg: Press Left Mouse Button to Shoot..
-    _sprite: {fileID: 0}
+    _sprite: {fileID: 21300000, guid: d2811b61cc6b14c48bea6bc1b072c3f2, type: 3}
     _animTrigger: 
-  - _lineMsg: Be aware of his attacks...
-    _sprite: {fileID: 0}
-    _animTrigger: 
-  - _lineMsg: I'll be here if you forget this instruction.
-    _sprite: {fileID: 0}
+  - _lineMsg: Beware his attacks...
+    _sprite: {fileID: 21300000, guid: d2811b61cc6b14c48bea6bc1b072c3f2, type: 3}
     _animTrigger: 

@@ -14,16 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _dialoguesPlayer: []
   _dialoguesNonPlayer:
-  - _lineMsg: There's an obstacle in your way, you should avoid it by dashing.
-    _sprite: {fileID: 0}
+  - _lineMsg: There's poisoned ink in your way, you should avoid it by dashing.
+    _sprite: {fileID: 21300000, guid: d2811b61cc6b14c48bea6bc1b072c3f2, type: 3}
     _animTrigger: 
   - _lineMsg: Press SPACEBAR and add a direction with WASD!
-    _sprite: {fileID: 0}
+    _sprite: {fileID: 21300000, guid: d2811b61cc6b14c48bea6bc1b072c3f2, type: 3}
     _animTrigger: Explaining
   - _lineMsg: At bottom left side of the screen, you have "Dash Power". It will recharge
       until you can dash again.
-    _sprite: {fileID: 0}
+    _sprite: {fileID: 21300000, guid: d2811b61cc6b14c48bea6bc1b072c3f2, type: 3}
     _animTrigger: ExplainingLong
-  - _lineMsg: Watch out with poisoned ink puddles.
-    _sprite: {fileID: 0}
-    _animTrigger: 
