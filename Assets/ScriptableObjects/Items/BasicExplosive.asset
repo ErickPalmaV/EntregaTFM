@@ -17,5 +17,5 @@ MonoBehaviour:
   valueItem: 0
   spriteItem: {fileID: 21300000, guid: 4c9f4ccc2beae5a45a307ed0b53bf262, type: 3}
   prefabItem: {fileID: 7648624666995966685, guid: c96d5906c67888940855775ab62676ac, type: 3}
-  colorItem: {r: 1, g: 1, b: 1, a: 1}
+  colorItem: {r: 0.10424781, g: 1, b: 0, a: 1}
   typeItem: 5

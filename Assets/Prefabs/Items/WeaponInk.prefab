@@ -83,3 +83,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   item: {fileID: 11400000, guid: 2febb13e621fd9c499cee2a0f01a9659, type: 2}
   gameManager: {fileID: 11400000, guid: 31cf4871a3e707e46b1635468b4b4d30, type: 2}
+  speedRotation: 1
