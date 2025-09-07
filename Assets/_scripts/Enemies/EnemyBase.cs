@@ -54,7 +54,8 @@ namespace Enemy
                 animator.SetBool("IsDead", true);
             }
 
-            if (EnemyData.dropItems.Length > 0)
+            float dropRoll = UnityEngine.Random.Range(0f, 1f);
+            if (EnemyData.dropItems.Length > 0 && dropRoll < EnemyData.dropChance)
             {
                 int randomIndex = UnityEngine.Random.Range(0, EnemyData.dropItems.Length);
                 int amountItems = UnityEngine.Random.Range(EnemyData.minItems, EnemyData.maxItems + 1);
