@@ -10,7 +10,8 @@ namespace _scripts.Systems
         private Vector3 _movementDirection;
         private Vector3 _dashDirection;
         private bool isDashing;
-        
+        public float timeBetweenSteps = 0.1f; 
+        private float stepTimer;
         protected override void Awake()
         {
             base.Awake();
@@ -25,7 +26,19 @@ namespace _scripts.Systems
         
         private void Update()
         {
-            _controller.Move(_movementDirection * ( SystemMediator.CurrentSpeed * Time.deltaTime));
+            if (_movementDirection.magnitude > 0.1f)
+            {
+                stepTimer += Time.deltaTime;
+                if (stepTimer >= timeBetweenSteps)
+                {
+                    SoundManager.Instance.PlayStepsSound();
+                    stepTimer = 0f;
+                }
+            }
+            else
+            {
+                stepTimer = 0f;
+            }
             if (!SystemMediator.IsDashing)
             {
                 _controller.Move(_movementDirection * ( SystemMediator.CurrentSpeed * Time.deltaTime));

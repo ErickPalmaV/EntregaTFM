@@ -191,6 +191,7 @@ namespace _scripts.Player
         {
             OnDamaged?.Invoke(damage);
             gameManager.PlayerDamaged(damage, transform);
+            SoundManager.Instance.PlayHitSound();
         }
 
         public void TakeHeal(int heal)
@@ -237,6 +238,7 @@ namespace _scripts.Player
                 HandleDashInput?.Invoke();
                 _dashCooldownTimer = playerData.dashCooldown;
                 animatorController.Dahs();
+                SoundManager.Instance.PlayDashSound();
             }
             else
             {

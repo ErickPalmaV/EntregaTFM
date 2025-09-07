@@ -13,12 +13,12 @@ MonoBehaviour:
   m_Name: SO_DefaultPlayerData
   m_EditorClassIdentifier: 
   maxHealth: 100
-  movementSpeed: 5
+  movementSpeed: 10
   dashSpeed: 25
   dashDuration: 0.3
-  dashCooldown: 3
+  dashCooldown: 2
   invincibilityDuration: 1
   rotationSpeed: 10
-  currentLookDirection: {x: -0.9629179, y: 0, z: 0.26979434}
+  currentLookDirection: {x: -0.96297854, y: 0, z: 0.26957783}
   initPosition: {x: 63.83, y: 1.2, z: -136.31}
   interactionRadius: 3
