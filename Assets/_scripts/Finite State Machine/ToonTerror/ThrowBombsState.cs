@@ -77,7 +77,7 @@ namespace FSM_ToonTerror
             Vector3 targetPos = enemy.Player.position;
             targetPos.y -= 1f;
             Vector3 startPos = enemy.transform.position;
-            startPos.y += 2f;
+            startPos.y += 1f;
 
             Vector3 toTarget = targetPos - startPos;
             toTarget.y = 0f;

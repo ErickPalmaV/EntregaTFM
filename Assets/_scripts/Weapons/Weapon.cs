@@ -62,9 +62,11 @@ namespace _scripts.Weapons
                             switch (weaponData.weaponType)
                             {
                                 case WeaponType.ShortGun:
+                                    SoundManager.Instance.PlayRevolverShotSound();
                                     SimpleFire();
                                     break;
                                 case WeaponType.Rifle:
+                                    SoundManager.Instance.PlayRifleShotSound();
                                     if (weaponData.IsBurstFire)
                                     {
                                         StartCoroutine(BurstFire());

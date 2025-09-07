@@ -13,24 +13,19 @@ namespace _scripts.UI
 
 		private void OnEnable()
 		{
-			SystemMediator.OnHealed += SetHealth;
-			SystemMediator.OnDamaged += SetDamage;
+			SystemMediator.OnHealed += SetSliderValue;
+			SystemMediator.OnDamaged += SetSliderValue;
 		}
 
-		private void SetHealth(int health)
-		{
-			healthSlider.value+= health * 0.01f;
-		}
+        private void SetSliderValue(int damage)
+        {
+            healthSlider.value = (float)SystemMediator.CurrentHealth / (float)SystemMediator.MaxHealth;  
+        }
 
-		private void SetDamage(int damage)
+        private void OnDisable()
 		{
-			healthSlider.value-= damage * 0.01f;  
-		}
-
-		private void OnDisable()
-		{
-			SystemMediator.OnHealed -= SetHealth;
-			SystemMediator.OnDamaged -= SetDamage;
+			SystemMediator.OnHealed -= SetSliderValue;
+			SystemMediator.OnDamaged -= SetSliderValue;
 		}
 
 	}
