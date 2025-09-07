@@ -45,7 +45,7 @@ namespace _scripts.Interactables
         public void NextPhrase()
         {
             currentIndex++;
-            currentPhrase = dialogue.DialoguesNonPlayer[currentIndex].LineMsg + "\nPress C to continue...".ToUpper();
+            currentPhrase = dialogue.DialoguesNonPlayer[currentIndex].LineMsg + "\n\n[Press C to continue...]".ToUpper();
             CurrentSprite = dialogue.DialoguesNonPlayer[currentIndex].Sprite;
             CurrentAnimTrigger = dialogue.DialoguesNonPlayer[currentIndex].AnimTrigger;
 
