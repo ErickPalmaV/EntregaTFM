@@ -115,6 +115,7 @@ public class SO_GameManager : ScriptableObject
         {
             case TypeItem.Collectable:
                 PlayerCanShoot(false);
+                Debug.Log("Show collectable");
                 ShowMessage(item.NameItem, item.DescriptionItem, item.SpriteItem);
                 SoundManager.Instance.PlayCollectSound();
                 break;

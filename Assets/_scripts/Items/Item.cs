@@ -1,6 +1,7 @@
 using _scripts.Player;
 using _scripts.Systems;
 using UnityEngine;
+using UnityEngine.Rendering;
 
 public class Item : MonoBehaviour, IPickable
 {
@@ -35,10 +36,13 @@ public class Item : MonoBehaviour, IPickable
         Destroy(gameObject);
     }
 
-    private void OnTriggerEnter(Collider other)
+    protected void OnTriggerEnter(Collider other)
     {
         if(other.TryGetComponent(out Main player))
         {
+            Debug.Log("collectable triggered");
+            Debug.Log(other.gameObject.GetInstanceID());
+            Debug.Log(other.gameObject.GetInstanceID());
             if (CanPick())
             {
                 Pick();
