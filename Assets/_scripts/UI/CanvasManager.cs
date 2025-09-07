@@ -76,6 +76,7 @@ namespace _scripts.UI
         private float waitingTimeLoad = 3f;
         [SerializeField]
         private string uiNameScene = "UI";
+        bool isOnlyUI = true;
 
         //Anim
         private Animator animHud;
@@ -99,6 +100,14 @@ namespace _scripts.UI
             gameManager.OnSetSecondaryWeapons += SetSecondaryWeapons;
             gameManager.OnDash += PlayerDash;
             gameManager.OnContinue += ContinueDialogue;
+
+            SceneManager.sceneLoaded += OnLoadScene;
+
+        }
+
+        private void OnLoadScene(Scene arg0, LoadSceneMode arg1)
+        {
+            
 
         }
 
@@ -135,6 +144,14 @@ namespace _scripts.UI
                 ShowScreenByName("MainScreen");
         }
 
+
+        private void Update()
+        {
+            if (Input.GetKeyDown(KeyCode.Z))
+            {
+                gameManager.SetPlayerValues();
+            }
+        }
 
         //Functions to Events
         private void PlayerHit(int value, Transform parent)
@@ -345,6 +362,8 @@ namespace _scripts.UI
 
         public void ShowScreenByName(string name)
         {
+            Debug.LogWarning("screens: " + screens.Count);
+            Debug.LogWarning("screensname: " + name);
             GameObject screen = screens.Find(x => x.gameObject.name.Contains(name));
             screen.SetActive(!screen.activeSelf);
             for (int i = 0; i < screens.Count; i++)
@@ -370,46 +389,72 @@ namespace _scripts.UI
 
         private IEnumerator StartGameEnu()
         {
-            bool isOnlyUI = false;
 
-            //Unload Scenes if open, Main always persists
             List<Scene> scenes = gameManager.GetActiveScenes();
-            //if (scenes.Count > 1 && scenes.Find(x=>x.name.Equals(uiNameScene))==null) 
-            //{
-            for (int i = 0; i < scenes.Count; i++)
+            Scene currentScene = SceneManager.GetActiveScene();
+
+            //Starting from UI Scene
+            if (currentScene.name.Equals(uiNameScene))
             {
-                if (!scenes[i].name.Equals("Main"))
+                isOnlyUI = true;
+            }
+            else
+            {
+                isOnlyUI = false;
+            }
+
+            if (!isOnlyUI)
+            {
+                PauseGame(false);
+                gameManager.SetPlayerValues();
+                yield return new WaitForSecondsRealtime(0.25f);
+                gameManager.SetPlayerValues();
+                ShowScreenByName("SaveLoadScreen");
+                ResetAllValues();
+                Debug.Log("Game ReStarted!");
+            }
+            else
+            {
+
+
+
+                gameManager.ClearAllGameObjects();
+                //LoadScenes indicated in SO GameManager "scenesToLoad"
+                ShowScreenByName("LoadingScreen");
+
+                for (int i = 0; i < gameManager.scenesToLoad.Length; i++)
                 {
-                    AsyncOperation op = SceneManager.UnloadSceneAsync(scenes[i]);
-                    while (!op.isDone)
+                    if (!(gameManager.scenesToLoad[i].Equals("UI") || scenes.Find(x => x.name.Equals("UI")) == null))
                     {
-                        yield return null;
+                        AsyncOperation operation = SceneManager.LoadSceneAsync(gameManager.scenesToLoad[i], LoadSceneMode.Additive);
+                        yield return new WaitUntil(() => operation.isDone);
+                    }
+
+                }
+
+                
+                PauseGame(false);
+                gameManager.SetPlayerValues();
+                yield return new WaitForSecondsRealtime(waitingTimeLoad);
+                ShowScreenByName("LoadingScreen");
+                gameManager.SetPlayerValues();
+                ResetAllValues();
+                Debug.Log("Game Started!");
+
+                //Unload UI
+                for (int i = 0; i < scenes.Count; i++)
+                {
+                    if (scenes[i].name.Equals("UI"))
+                    {
+                        AsyncOperation op = SceneManager.UnloadSceneAsync(scenes[i]);
+                        while (!op.isDone)
+                        {
+                            yield return null;
+                        }
                     }
                 }
+
             }
-            //}
-
-            gameManager.ClearAllGameObjects();
-            //LoadScenes indicated in SO GameManager "scenesToLoad"
-            ShowScreenByName("LoadingScreen");
-
-            for (int i = 0; i < gameManager.scenesToLoad.Length; i++)
-            {
-                if (!(gameManager.scenesToLoad[i].Equals("Main") || scenes.Find(x => x.name.Equals("Main")) == null))
-                {
-                    AsyncOperation operation = SceneManager.LoadSceneAsync(gameManager.scenesToLoad[i], LoadSceneMode.Additive);
-                    yield return new WaitUntil(() => operation.isDone);
-                }
-            }
-
-            PauseGame(false);
-            gameManager.SetPlayerValues();
-            yield return new WaitForSecondsRealtime(waitingTimeLoad);
-            ShowScreenByName("LoadingScreen");
-            gameManager.SetPlayerValues();
-            ResetAllValues();
-            Debug.Log("Game Started!");
-
         }
 
         public void QuitGame()
@@ -476,7 +521,7 @@ namespace _scripts.UI
             //Update all necessary fields
             health.value = 1;
             CoinCollected(0);
-            bulletsSecondaryC = 3;
+            bulletsSecondaryC = 0;
             gameManager.ResetGame();
             isShowingUI = false;
             isInventory = false;
@@ -499,6 +544,8 @@ namespace _scripts.UI
             gameManager.OnSetSecondaryWeapons -= SetSecondaryWeapons;
             gameManager.OnDash -= PlayerDash;
             gameManager.OnContinue -= ContinueDialogue;
+
+            SceneManager.sceneLoaded -= OnLoadScene;
         }
 
     }

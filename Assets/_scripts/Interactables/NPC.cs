@@ -17,6 +17,12 @@ namespace _scripts.Interactables
         [SerializeField]
         private Animator _animator;
         private bool isInteracting=false;
+        [SerializeField]
+        private ParticleSystem particleVfx;
+        [SerializeField]
+        private string npcName;
+
+
         public bool IsInteracting { get => isInteracting; set => isInteracting=value; }
 
         private void OnEnable()
@@ -49,7 +55,7 @@ namespace _scripts.Interactables
                     imgToShow = _dialogueSystem.CurrentSprite;
                 }
                 _animator.SetTrigger(_dialogueSystem.CurrentAnimTrigger);
-                _gameManager.ShowMessage("Tutorial", _dialogueSystem.CurrentPhrase, imgToShow);
+                _gameManager.ShowMessage(npcName, _dialogueSystem.CurrentPhrase, imgToShow);
             }
         }
         
@@ -57,6 +63,7 @@ namespace _scripts.Interactables
         {
             //Set animation & VFX
             Debug.LogWarning("I'm NPC, Im showing");
+            particleVfx.Play();
         }
 
         private void ShowNextPhrase()
@@ -78,7 +85,7 @@ namespace _scripts.Interactables
                 if (!_dialogueSystem.CurrentPhrase.Equals(" "))
                 {
                     _dialogueSystem.CurrentPhrase = " ";
-                    _gameManager.ShowMessage("Tutorial", _dialogueSystem.CurrentPhrase, _img);
+                    _gameManager.ShowMessage(npcName, _dialogueSystem.CurrentPhrase, _img);
                     IsInteracting=false;
                 }
             }

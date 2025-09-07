@@ -43,18 +43,21 @@ public class SO_GameManager : ScriptableObject
     private void OnSceneLoaded(Scene arg0, LoadSceneMode arg1)
     {
         //Set explosives
-        SetSecondaryWeapons(player.GetComponent<ExplosiveManager>().SerializedExplosivesData);
+        if (player != null)
+        {
+            SetSecondaryWeapons(player.GetComponent<ExplosiveManager>().SerializedExplosivesData);
 
-        if (arg0.name.Equals("Tutorial"))
-        {
-            SetPlayerValues();
-            player.Weapon = null;
-            player.GetComponent<WeaponManager>().ClearAllWeapons();
-        }
-        else if(!arg0.name.Equals("Main"))
-        {
-            player.GetComponent<WeaponManager>().SetInitWeapon();
-            PlayerCanShoot(true);
+            if (arg0.name.Equals("Tutorial"))
+            {
+                SetPlayerValues();
+                player.Weapon = null;
+                player.GetComponent<WeaponManager>().ClearAllWeapons();
+            }
+            else if (!arg0.name.Equals("Main"))
+            {
+                player.GetComponent<WeaponManager>().SetInitWeapon();
+                PlayerCanShoot(true);
+            }
         }
 
     }
@@ -177,6 +180,7 @@ public class SO_GameManager : ScriptableObject
         player.CurrentHealth = player.MaxHealth;
         player.gameObject.transform.position = player.InitPosition;
         PlayerCanShoot(true);
+        Debug.LogWarning("SetPlayerValues()");
     }
 
     public List<Scene> GetActiveScenes()
