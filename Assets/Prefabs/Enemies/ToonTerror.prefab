@@ -295,6 +295,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -1198329168520814948, guid: e316622faaffe5e4981fc561a97c46a0, type: 3}
+      propertyPath: m_RenderingLayerMask
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: e316622faaffe5e4981fc561a97c46a0, type: 3}
       propertyPath: m_Name
       value: ToonTerror Mesh

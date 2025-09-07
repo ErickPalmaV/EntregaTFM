@@ -354,6 +354,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pie-namite Mesh
       objectReference: {fileID: 0}
+    - target: {fileID: 3727956284482021115, guid: 7f9d6239fbbc38147bb957150bba69a9, type: 3}
+      propertyPath: m_RenderingLayerMask
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

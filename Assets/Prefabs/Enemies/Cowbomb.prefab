@@ -362,6 +362,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cowbomb Mesh
       objectReference: {fileID: 0}
+    - target: {fileID: 5152449335684588089, guid: d9f59e831da3cf849b28c787698bf83f, type: 3}
+      propertyPath: m_RenderingLayerMask
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
