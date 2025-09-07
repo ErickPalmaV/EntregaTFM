@@ -55,6 +55,7 @@ namespace _scripts.Weapons
             {
                 Instantiate(soExplosiveData.explosionFXPrefab, new Vector3(transform.position.x, 1, transform.position.z), this.transform.rotation);
             }
+            SoundManager.Instance.PlayExplosionSound();
             Collider[] colliders = Physics.OverlapSphere(transform.position, soExplosiveData.explosionRadius);
             foreach (Collider nearby in colliders)
             {

@@ -43,6 +43,7 @@ namespace _scripts.Weapons
         void OnCollisionEnter(Collision other)
         {
             //Debug.Log(other.gameObject.name);
+            SoundManager.Instance.PlayBulletImpactSound();
             IDamageable damageable = other.gameObject.GetComponent<IDamageable>();
             if (damageable != null)
             {

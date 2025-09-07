@@ -116,6 +116,7 @@ public class SO_GameManager : ScriptableObject
             case TypeItem.Collectable:
                 PlayerCanShoot(false);
                 ShowMessage(item.NameItem, item.DescriptionItem, item.SpriteItem);
+                SoundManager.Instance.PlayCollectSound();
                 break;
             case TypeItem.Health:
                 player.TakeHeal(item.ValueItem);
