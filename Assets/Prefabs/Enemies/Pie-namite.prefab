@@ -209,7 +209,7 @@ Rigidbody:
   m_UseGravity: 1
   m_IsKinematic: 0
   m_Interpolate: 0
-  m_Constraints: 0
+  m_Constraints: 80
   m_CollisionDetection: 0
 --- !u!195 &7097931078336329915
 NavMeshAgent:
@@ -434,7 +434,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 7f9d6239fbbc38147bb957150bba69a9, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 0.000000664033
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7f9d6239fbbc38147bb957150bba69a9, type: 3}
       propertyPath: m_LocalPosition.y
@@ -450,15 +450,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7f9d6239fbbc38147bb957150bba69a9, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7f9d6239fbbc38147bb957150bba69a9, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7f9d6239fbbc38147bb957150bba69a9, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: 0.00000046193594
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7f9d6239fbbc38147bb957150bba69a9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -503,7 +503,7 @@ Animator:
   m_GameObject: {fileID: 5136394220867997673}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 54973c0fe5ca6014f90222109eb155d5, type: 2}
+  m_Controller: {fileID: 9100000, guid: 7ab43be37bfc87b4bb8cc8ea0ec3d248, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
