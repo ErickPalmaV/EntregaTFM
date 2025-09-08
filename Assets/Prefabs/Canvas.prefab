@@ -14206,7 +14206,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Misc
+  m_text: Collectables
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: f18b674c907e8614f9b3c4e696bc09a2, type: 2}
   m_sharedMaterial: {fileID: 5718780816009055444, guid: f18b674c907e8614f9b3c4e696bc09a2, type: 2}
@@ -19096,7 +19096,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2104119310326219891
 RectTransform:
   m_ObjectHideFlags: 0
@@ -21580,8 +21580,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 298.33243, y: -25.19155}
-  m_SizeDelta: {x: 119.33297, y: 50.3831}
+  m_AnchoredPosition: {x: 268.49918, y: -25.19155}
+  m_SizeDelta: {x: 178.99945, y: 50.3831}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3697666709977086899
 CanvasRenderer:
@@ -26879,7 +26879,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 517528358479179841}
   m_Direction: 2
   m_Value: 1
-  m_Size: 0.10105759
+  m_Size: 0.10105761
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -28115,6 +28115,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2c19ea296a821054c9ef3070fa1ec183, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  uiItems: []
+  gameManager: {fileID: 0}
 --- !u!222 &6767115982208968246
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -35029,8 +35031,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 59.666485, y: -25.19155}
-  m_SizeDelta: {x: 119.33297, y: 50.3831}
+  m_AnchoredPosition: {x: 89.499725, y: -25.19155}
+  m_SizeDelta: {x: 178.99945, y: 50.3831}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6489090112775785524
 CanvasRenderer:
@@ -36864,6 +36866,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 7282437630869323402}
     m_Modifications:
     - target: {fileID: 249701207732621215, guid: c8d90bc7ea80c834da3818933b72a236, type: 3}
+      propertyPath: itemData
+      value: 
+      objectReference: {fileID: 11400000, guid: 49d654b16b5f5cc49b3f60535ea6429b, type: 2}
+    - target: {fileID: 249701207732621215, guid: c8d90bc7ea80c834da3818933b72a236, type: 3}
       propertyPath: weaponData
       value: 
       objectReference: {fileID: 11400000, guid: 2cfa6399286a45b4e938f43e9bd92789, type: 2}
@@ -37935,6 +37941,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 7282437630869323402}
     m_Modifications:
     - target: {fileID: 249701207732621215, guid: c8d90bc7ea80c834da3818933b72a236, type: 3}
+      propertyPath: itemData
+      value: 
+      objectReference: {fileID: 11400000, guid: d8b3122459501d2418e5607def147b09, type: 2}
+    - target: {fileID: 249701207732621215, guid: c8d90bc7ea80c834da3818933b72a236, type: 3}
       propertyPath: weaponData
       value: 
       objectReference: {fileID: 11400000, guid: b1cfd3b4e7d9ee04eb7b06f14457c773, type: 2}
@@ -38903,6 +38913,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 7282437630869323402}
     m_Modifications:
     - target: {fileID: 249701207732621215, guid: c8d90bc7ea80c834da3818933b72a236, type: 3}
+      propertyPath: itemData
+      value: 
+      objectReference: {fileID: 11400000, guid: 2febb13e621fd9c499cee2a0f01a9659, type: 2}
+    - target: {fileID: 249701207732621215, guid: c8d90bc7ea80c834da3818933b72a236, type: 3}
       propertyPath: weaponData
       value: 
       objectReference: {fileID: 11400000, guid: 9ee261324f4f39f468f743c56303dee7, type: 2}
@@ -39335,6 +39349,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7282437630869323402}
     m_Modifications:
+    - target: {fileID: 249701207732621215, guid: c8d90bc7ea80c834da3818933b72a236, type: 3}
+      propertyPath: itemData
+      value: 
+      objectReference: {fileID: 11400000, guid: e3fa3e63949a9a44c9a4a7af01dc753e, type: 2}
     - target: {fileID: 249701207732621215, guid: c8d90bc7ea80c834da3818933b72a236, type: 3}
       propertyPath: weaponData
       value: 

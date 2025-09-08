@@ -412,10 +412,8 @@ namespace _scripts.UI
                     Debug.LogWarning("scenes: " + scenes[i].name);
                     if (!scenes[i].name.Equals(uiNameScene))
                     {
-                        Debug.LogWarning("scenesToUnload: " + scenes[i].name);
                         AsyncOperation operation = SceneManager.UnloadSceneAsync(scenes[i]);
                         yield return new WaitUntil(() => operation.isDone);
-                        Debug.LogWarning("scenesToUnloaded: " + scenes[i].name);
                         //Resources.UnloadUnusedAssets();
                     }
 
@@ -424,7 +422,6 @@ namespace _scripts.UI
                 //Load Scenes
                 for (int i = 0; i < gameManager.scenesToLoad.Length; i++)
                 {
-                    Debug.LogWarning("gameManager.scenesToLoad[i]: " + gameManager.scenesToLoad[i]);
                     if (!(gameManager.scenesToLoad[i].Equals("UI") || scenes.Find(x => x.name.Equals("UI")) == null))
                     {
                         AsyncOperation operation = SceneManager.LoadSceneAsync(gameManager.scenesToLoad[i], LoadSceneMode.Additive);
@@ -470,10 +467,8 @@ namespace _scripts.UI
                     Debug.LogWarning("scenes: " + scenes[i].name);
                     if (!scenes[i].name.Equals("Main"))
                     {
-                        Debug.LogWarning("scenesToUnload: " + scenes[i].name);
                         AsyncOperation operation = SceneManager.UnloadSceneAsync(scenes[i]);
                         yield return new WaitUntil(() => operation.isDone);
-                        Debug.LogWarning("scenesToUnloaded: " + scenes[i].name);
                         Resources.UnloadUnusedAssets();
                     }
 
@@ -483,8 +478,6 @@ namespace _scripts.UI
                 //Load Scenes
                 for (int i = 0; i < gameManager.scenesToLoad.Length; i++)
                 {
-                    Debug.LogWarning("gameManager.scenesToLoad[i]: " + gameManager.scenesToLoad[i]);
-
                         AsyncOperation operation = SceneManager.LoadSceneAsync(gameManager.scenesToLoad[i], LoadSceneMode.Additive);
                         yield return new WaitUntil(() => operation.isDone);
 
