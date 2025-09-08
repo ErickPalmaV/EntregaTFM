@@ -847,10 +847,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 861726867871049658, guid: d4f16252aad65bf44957c6ad5e72e2d4, type: 3}
-      propertyPath: characterRotationTransform
-      value: 
-      objectReference: {fileID: 592655544}
     - target: {fileID: 5558761630561373813, guid: d4f16252aad65bf44957c6ad5e72e2d4, type: 3}
       propertyPath: m_Name
       value: Player
