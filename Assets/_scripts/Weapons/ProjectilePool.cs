@@ -9,8 +9,9 @@ namespace _scripts.Weapons
         [SerializeField] private int initialsize = 20;
         [SerializeField] private ProjectileData[] projectiles;
         private Dictionary<ProjectileData, Queue<Projectile>> _poolDictionary;
-        void Start()
+        void Awake()
         {
+            
             _poolDictionary = new Dictionary<ProjectileData, Queue<Projectile>>();
             
             foreach ( ProjectileData projectile in projectiles)
@@ -23,6 +24,7 @@ namespace _scripts.Weapons
                 }
                 _poolDictionary.Add(projectile, projectileQueue);
             }
+            Debug.Log("ProjectilePool");
         }
         
         public Projectile GetProjectile(ProjectileData data , string tagOwner)
