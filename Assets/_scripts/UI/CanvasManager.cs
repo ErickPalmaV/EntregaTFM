@@ -362,8 +362,6 @@ namespace _scripts.UI
 
         public void ShowScreenByName(string name)
         {
-            Debug.LogWarning("screens: " + screens.Count);
-            Debug.LogWarning("screensname: " + name);
             GameObject screen = screens.Find(x => x.gameObject.name.Contains(name));
             screen.SetActive(!screen.activeSelf);
             for (int i = 0; i < screens.Count; i++)
@@ -403,27 +401,30 @@ namespace _scripts.UI
                 isOnlyUI = false;
             }
 
-            if (!isOnlyUI)
-            {
-                PauseGame(false);
-                gameManager.SetPlayerValues();
-                yield return new WaitForSecondsRealtime(0.25f);
-                gameManager.SetPlayerValues();
-                ShowScreenByName("SaveLoadScreen");
-                ResetAllValues();
-                Debug.Log("Game ReStarted!");
-            }
-            else
+            if (isOnlyUI)
             {
 
+                //gameManager.ClearAllGameObjects();
+                //Unload Scenes
 
+                for (int i = 0; i < scenes.Count; i++)
+                {
+                    Debug.LogWarning("scenes: " + scenes[i].name);
+                    if (!scenes[i].name.Equals(uiNameScene))
+                    {
+                        Debug.LogWarning("scenesToUnload: " + scenes[i].name);
+                        AsyncOperation operation = SceneManager.UnloadSceneAsync(scenes[i]);
+                        yield return new WaitUntil(() => operation.isDone);
+                        Debug.LogWarning("scenesToUnloaded: " + scenes[i].name);
+                        //Resources.UnloadUnusedAssets();
+                    }
 
-                gameManager.ClearAllGameObjects();
-                //LoadScenes indicated in SO GameManager "scenesToLoad"
-                ShowScreenByName("LoadingScreen");
+                }
 
+                //Load Scenes
                 for (int i = 0; i < gameManager.scenesToLoad.Length; i++)
                 {
+                    Debug.LogWarning("gameManager.scenesToLoad[i]: " + gameManager.scenesToLoad[i]);
                     if (!(gameManager.scenesToLoad[i].Equals("UI") || scenes.Find(x => x.name.Equals("UI")) == null))
                     {
                         AsyncOperation operation = SceneManager.LoadSceneAsync(gameManager.scenesToLoad[i], LoadSceneMode.Additive);
@@ -433,11 +434,14 @@ namespace _scripts.UI
                 }
 
                 
+                //LoadScenes indicated in SO GameManager "scenesToLoad"
+                ShowScreenByName("LoadingScreen");
+
                 PauseGame(false);
                 gameManager.SetPlayerValues();
                 yield return new WaitForSecondsRealtime(waitingTimeLoad);
                 ShowScreenByName("LoadingScreen");
-                gameManager.SetPlayerValues();
+                //gameManager.SetPlayerValues();
                 ResetAllValues();
                 Debug.Log("Game Started!");
 
@@ -451,11 +455,76 @@ namespace _scripts.UI
                         {
                             yield return null;
                         }
+                        //Resources.UnloadUnusedAssets();
                     }
                 }
 
             }
+            else
+            {
+
+                //Unload Scenes
+
+                for (int i = 0; i < scenes.Count; i++)
+                {
+                    Debug.LogWarning("scenes: " + scenes[i].name);
+                    if (!scenes[i].name.Equals("Main"))
+                    {
+                        Debug.LogWarning("scenesToUnload: " + scenes[i].name);
+                        AsyncOperation operation = SceneManager.UnloadSceneAsync(scenes[i]);
+                        yield return new WaitUntil(() => operation.isDone);
+                        Debug.LogWarning("scenesToUnloaded: " + scenes[i].name);
+                        Resources.UnloadUnusedAssets();
+                    }
+
+                }
+
+                //gameManager.ClearAllGameObjects();
+                //Load Scenes
+                for (int i = 0; i < gameManager.scenesToLoad.Length; i++)
+                {
+                    Debug.LogWarning("gameManager.scenesToLoad[i]: " + gameManager.scenesToLoad[i]);
+
+                        AsyncOperation operation = SceneManager.LoadSceneAsync(gameManager.scenesToLoad[i], LoadSceneMode.Additive);
+                        yield return new WaitUntil(() => operation.isDone);
+
+                }
+
+                
+                //LoadScenes indicated in SO GameManager "scenesToLoad"
+                ShowScreenByName("LoadingScreen");
+
+                PauseGame(false);
+                gameManager.SetPlayerValues();
+                yield return new WaitForSecondsRealtime(waitingTimeLoad);
+                ShowScreenByName("LoadingScreen");
+                //gameManager.SetPlayerValues();
+                ResetAllValues();
+                Debug.Log("Game Started!");
+
+                scenes = gameManager.GetActiveScenes();
+
+                //Unload Main2
+                for (int i = 0; i < scenes.Count; i++)
+                {
+                    if (scenes[i].name.Equals("Main"))
+                    {
+                        AsyncOperation op = SceneManager.UnloadSceneAsync(scenes[i]);
+                        while (!op.isDone)
+                        {
+                            yield return null;
+                        }
+                        //Resources.UnloadUnusedAssets();
+                    }
+                }
+
+            }
+
+
+
         }
+        
+        
 
         public void QuitGame()
         {
@@ -534,13 +603,17 @@ namespace _scripts.UI
             inputManager.OnShowUI -= ShowUI;
             inputManager.OnShowInventory -= ShowInventory;
             inputManager.OnCancel -= HideMessage;
+
             gameManager.OnPlayerHit -= PlayerHit;
             gameManager.OnShootWeapon -= ShootWeapon;
             gameManager.OnCoinCollected -= CoinCollected;
             gameManager.OnShowMessage -= ShowMessage;
+            gameManager.OnPlayerDead -= PlayerDead;
             gameManager.OnShowFeedback -= ShowFeedback;
             gameManager.OnPauseGame -= PauseGame;
             gameManager.OnChangeWeapon -= ChangeWeapon;
+            gameManager.OnShootWeaponSecondary -= ShootWeaponSecondary;
+            gameManager.OnChangeWeaponSecondary -= ChangeSecondaryWeapon;
             gameManager.OnSetSecondaryWeapons -= SetSecondaryWeapons;
             gameManager.OnDash -= PlayerDash;
             gameManager.OnContinue -= ContinueDialogue;
