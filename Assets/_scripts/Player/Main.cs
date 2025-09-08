@@ -79,6 +79,8 @@ namespace _scripts.Player
         public float DashCooldownTimer { get => _dashCooldownTimer; set => _dashCooldownTimer = value; }
         public bool CanShoot { get => canShoot; set => canShoot = value; }
         public Weapon Weapon { get => weapon; set => weapon = value; }
+        public WeaponManager WeaponManager { get => weaponManager; set => weaponManager = value; }
+        public ExplosiveManager ExplosiveManager { get => explosiveManager; set => explosiveManager = value; }
 
         private void Awake()
         {

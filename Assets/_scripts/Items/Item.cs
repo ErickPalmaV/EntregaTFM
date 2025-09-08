@@ -62,9 +62,6 @@ public class Item : MonoBehaviour, IPickable
     {
         if(other.TryGetComponent(out Main player) && !hasPicked)
         {
-            Debug.Log("collectable triggered");
-            Debug.Log(other.gameObject.GetInstanceID());
-            Debug.Log(other.gameObject.GetInstanceID());
             if (CanPick())
             {
                 Pick();

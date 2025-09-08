@@ -2,6 +2,7 @@
 using _scripts.Player;
 using _scritps.Systems;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 
 namespace _scripts.Systems
@@ -26,6 +27,7 @@ namespace _scripts.Systems
             SystemMediator.OnDeviceChanged += Devicechange;
         }
 
+
         private void Devicechange(Device device)
         {
             _device = device;
@@ -42,7 +44,7 @@ namespace _scripts.Systems
             if (_device == Device.KeyboardAndMouse)
             {
                 Plane groundPlane = new Plane(Vector3.up, SystemMediator.BodyTransform.position);
-                Ray cameraRay = _mainCamera.ScreenPointToRay(_objetiveDirection);
+                Ray cameraRay = Camera.main.ScreenPointToRay(_objetiveDirection);
                 if (groundPlane.Raycast(cameraRay, out float rayDistance))
                 {
                     Vector3 worldPoint = cameraRay.GetPoint(rayDistance);
@@ -62,5 +64,12 @@ namespace _scripts.Systems
                 SystemMediator.CurrentLookDirection = directionToLook.normalized;
             }
         }
+
+        private void OnDisable()
+        {
+            SystemMediator.OnRotate -= Rotate;
+            SystemMediator.OnDeviceChanged -= Devicechange;
+        }
+
     }
 }

@@ -1,4 +1,5 @@
 using _scripts.Weapons;
+using NUnit.Framework.Interfaces;
 using TMPro;
 using TMPro.EditorUtilities;
 using UnityEngine;
@@ -14,14 +15,18 @@ namespace _scripts.UI
         private Image itemImg;
         [SerializeField]
         private TMP_Text itemQty;
+        //[SerializeField]
+        //private WeaponData weaponData;
         [SerializeField]
-        private WeaponData weaponData;
+        private SO_Item itemData;
+
         private UIItemPanel itemPanel;
 
         public UIItemPanel ItemPanel { get => itemPanel; set => itemPanel = value; }
         public Image ItemImg { get => itemImg; set => itemImg = value; }
-        public WeaponData WeaponData { get => weaponData; set => weaponData = value; }
+        //public WeaponData WeaponData { get => weaponData; set => weaponData = value; }
         public TMP_Text ItemQty { get => itemQty; set => itemQty = value; }
+        public SO_Item ItemData { get => itemData; set => itemData = value; }
 
         private void Start()
         {
@@ -31,23 +36,68 @@ namespace _scripts.UI
 
         private void OnInit()
         {
-            itemName.text = weaponData.weaponName;
-            itemImg.sprite = weaponData.weaponIcon;
-            itemQty.text = "x" + Random.Range(1, 20).ToString();
+            switch (itemData.TypeItem)
+            {
+                case TypeItem.Weapon:
+                    itemName.text = itemData.PrefabItem.GetComponent<Weapon>().WeaponData.weaponName;
+                    itemImg.sprite = itemData.PrefabItem.GetComponent<Weapon>().WeaponData.weaponIcon;
+                    itemQty.text = "x" + Random.Range(1, 20).ToString();
+                    break;
+
+                case TypeItem.Explosive:
+                    itemName.text = itemData.PrefabItem.GetComponent<Explosive>().SoExplosiveData.explosiveName;
+                    itemImg.sprite = itemData.PrefabItem.GetComponent<Explosive>().SoExplosiveData.explosiveIcon;
+                    itemQty.text = "x" + Random.Range(1, 20).ToString();
+                    break;
+
+                case TypeItem.Collectable:
+                    itemName.text = itemData.NameItem;
+                    itemImg.sprite = itemData.SpriteItem;
+                    itemQty.text = "";
+                    break;
+            }
+
+
+
         }
         public void OnClick()
         {
-            itemPanel.ItemName.text = weaponData.weaponName.ToString();
-            itemPanel.ItemDescription.text = weaponData.weaponDescription.ToString();
-            itemPanel.ItemImg.sprite = weaponData.weaponIcon;
-
-            for (int i = 0; i < weaponData.GetType().GetProperties().Length; i++)
+            switch (itemData.TypeItem)
             {
-                if (i < itemPanel.ItemParameters.Length)
-                {
-                    itemPanel.ItemParameters[i].FeatureName.text = weaponData.GetType().GetProperties()[i].Name.ToString();
-                    itemPanel.ItemParameters[i].FeatureDesc.text = weaponData.GetType().GetProperties()[i].GetValue(weaponData, null).ToString();
-                }
+                case TypeItem.Weapon:
+
+                    itemPanel.ItemName.text = itemData.PrefabItem.GetComponent<Weapon>().WeaponData.weaponName.ToString();
+                    itemPanel.ItemDescription.text = itemData.PrefabItem.GetComponent<Weapon>().WeaponData.weaponDescription.ToString();
+                    itemPanel.ItemImg.sprite = itemData.PrefabItem.GetComponent<Weapon>().WeaponData.weaponIcon;
+
+                    for (int i = 0; i < itemData.PrefabItem.GetComponent<Weapon>().WeaponData.GetType().GetProperties().Length; i++)
+                    {
+                        if (i < itemPanel.ItemParameters.Length)
+                        {
+                            itemPanel.ItemParameters[i].FeatureName.text = itemData.PrefabItem.GetComponent<Weapon>().WeaponData.GetType().GetProperties()[i].Name.ToString();
+                            itemPanel.ItemParameters[i].FeatureDesc.text = itemData.PrefabItem.GetComponent<Weapon>().WeaponData.GetType().GetProperties()[i].GetValue(itemData.PrefabItem.GetComponent<Weapon>().WeaponData, null).ToString();
+                        }
+                    }
+                    break;
+
+                case TypeItem.Collectable:
+
+                    itemPanel.ItemName.text = itemData.NameItem;
+                    itemPanel.ItemDescription.text = itemData.DescriptionItem;
+                    itemPanel.ItemImg.sprite = itemData.SpriteItem;
+                    /*
+                    for (int i = 0; i < itemData.PrefabItem.GetComponent<Weapon>().WeaponData.GetType().GetProperties().Length; i++)
+                    {
+                        if (i < itemPanel.ItemParameters.Length)
+                        {
+                            itemPanel.ItemParameters[i].FeatureName.text = itemData.PrefabItem.GetComponent<Weapon>().WeaponData.GetType().GetProperties()[i].Name.ToString();
+                            itemPanel.ItemParameters[i].FeatureDesc.text = itemData.PrefabItem.GetComponent<Weapon>().WeaponData.GetType().GetProperties()[i].GetValue(itemData.PrefabItem.GetComponent<Weapon>().WeaponData, null).ToString();
+                        }
+                    }
+                    */
+                    break;
+
+
             }
         }
     }
