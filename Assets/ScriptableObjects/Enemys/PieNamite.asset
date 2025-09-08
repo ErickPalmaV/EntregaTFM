@@ -28,4 +28,5 @@ MonoBehaviour:
   radioDrop: 1.5
   dropItems:
   - {fileID: 7240301331422633498, guid: b7ce374d7a61f4040a84f353a509895a, type: 3}
+  dropChance: 0.2
   gameManager: {fileID: 11400000, guid: 31cf4871a3e707e46b1635468b4b4d30, type: 2}

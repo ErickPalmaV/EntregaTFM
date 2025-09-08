@@ -270,7 +270,7 @@ GameObject:
   - component: {fileID: 33478490028028978}
   - component: {fileID: 23305499423621534}
   - component: {fileID: 64870654230503430}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: SM_Wep_Rifle_Assault_03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
