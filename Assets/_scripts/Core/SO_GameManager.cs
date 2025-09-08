@@ -46,7 +46,7 @@ public class SO_GameManager : ScriptableObject
         if (player != null)
         {
             SetSecondaryWeapons(player.GetComponent<ExplosiveManager>().SerializedExplosivesData);
-
+            /*
             if (arg0.name.Equals("Tutorial"))
             {
                 SetPlayerValues();
@@ -58,6 +58,7 @@ public class SO_GameManager : ScriptableObject
                 player.GetComponent<WeaponManager>().SetInitWeapon();
                 PlayerCanShoot(true);
             }
+            */
         }
 
     }
@@ -118,20 +119,22 @@ public class SO_GameManager : ScriptableObject
         {
             case TypeItem.Collectable:
                 PlayerCanShoot(false);
-                Debug.Log("Show collectable");
                 ShowMessage(item.NameItem, item.DescriptionItem, item.SpriteItem);
                 SoundManager.Instance.PlayCollectSound();
                 break;
             case TypeItem.Health:
                 player.TakeHeal(item.ValueItem);
+                SoundManager.Instance.PlayCollectSound();
                 break;
             case TypeItem.Explosive:
                 ExplosiveManager explosiveManager = player.GetComponent<ExplosiveManager>();
                 explosiveManager.AddExplosive(item.PrefabItem);
                 SetSecondaryWeapons(explosiveManager.SerializedExplosivesData);
+                SoundManager.Instance.PlayPickUpWeaponExplosive();
                 break;
             case TypeItem.Weapon:
                 player.SetWeapon(item.PrefabItem);
+                SoundManager.Instance.PlayPickUpWeaponExplosive();
                 break;
         }
     }

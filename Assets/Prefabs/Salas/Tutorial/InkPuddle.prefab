@@ -154,7 +154,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7ade154c86e59f14da04710915dddcc0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  damage: 50
+  damage: 20
 --- !u!65 &5442976812777362862
 BoxCollider:
   m_ObjectHideFlags: 0

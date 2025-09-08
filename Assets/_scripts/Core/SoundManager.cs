@@ -23,6 +23,7 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private AudioClip dashSound;
     [SerializeField] private AudioClip collectSound;
     [SerializeField] private AudioClip explosionSound;
+    [SerializeField] private AudioClip messageSound, magicSound, pressButton, coinSound, healSound, pickUpWeaponExplosive;
     [SerializeField] private AudioClip[] stepsSounds;
     [SerializeField] private AudioClip[] revolverShotSounds;
     [SerializeField] private AudioClip[] rifleShotSounds;
@@ -88,12 +89,21 @@ public class SoundManager : MonoBehaviour
     public void PlayCollectSound() => PlaySFX(collectSound);
     public void PlayExplosionSound() => PlaySFX(explosionSound);
 
+    public void PlayShowMessage() => PlaySFX(messageSound);
+    public void PlayShowNPC() => PlaySFX(magicSound);
+    public void PlayPressButton() => PlaySFX(pressButton);
+    public void PlayCoinSound() => PlaySFX(coinSound);
+    public void PlayHeal() => PlaySFX(healSound);
+    public void PlayPickUpWeaponExplosive() => PlaySFX(pickUpWeaponExplosive);
+
+
     // Método para reproducir sonidos aleatorios de un array
     public void PlayStepsSound() => PlayRandomSFX(stepsSounds);
     public void PlayRevolverShotSound() => PlayRandomSFX(revolverShotSounds);
     public void PlayRifleShotSound() => PlayRandomSFX(rifleShotSounds);
     public void PlayBulletImpactSound() => PlayRandomSFX(bulletImpactSounds);
     public void PlayHitSound() => PlayRandomSFX(hitSounds);
+    
 
     // Método base para reproducir un AudioClip
     private void PlaySFX(AudioClip clip)

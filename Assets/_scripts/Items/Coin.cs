@@ -14,6 +14,7 @@ public class Coin : Item
     {
         base.Pick();
         gameManager.CoinCollected();
+        SoundManager.Instance.PlayCoinSound();
     }
 
 

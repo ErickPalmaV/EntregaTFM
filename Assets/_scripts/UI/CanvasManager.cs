@@ -69,8 +69,7 @@ namespace _scripts.UI
 
         //For testing
         private int weaponIndex = 0;
-        [SerializeField]
-        private int bulletsSecondaryC = 3;
+        private int bulletsSecondaryC = 0;
         private bool showMessage = false;
         [SerializeField]
         private float waitingTimeLoad = 3f;
@@ -129,7 +128,8 @@ namespace _scripts.UI
         private void PlayerDead()
         {
             ShowScreenByName("GameOver");
-            SceneManager.UnloadSceneAsync(1, UnloadSceneOptions.UnloadAllEmbeddedSceneObjects);
+            //SceneManager.UnloadSceneAsync(1, UnloadSceneOptions.UnloadAllEmbeddedSceneObjects);
+            PauseGame(true);
             ResetAllValues();
         }
 
@@ -251,25 +251,7 @@ namespace _scripts.UI
 
         private void ShootWeaponSecondary(int explosives)
         {
-
-            bulletsSecondaryC = -explosives;
-            turretSecondaryWeapons[currentTurretSWeapon].SetActive(false);
-            /*
-            if (currentTurretSWeapon == turretSecondaryWeapons.Count - 1)
-            {
-                for (int i = 0; i < turretSecondaryWeapons.Count; i++)
-                {
-                    turretSecondaryWeapons[i].SetActive(true);
-                    currentTurretSWeapon = -1;
-                }
-
-            }
-            */
-            currentTurretSWeapon++;
-
-            //SetSecondaryWeapons(explosives);
-
-
+            turretSecondaryWeapons[explosives].SetActive(false);
         }
 
         private void UpgradeWeapon(int bullets)
@@ -301,6 +283,7 @@ namespace _scripts.UI
                 showMessage = !showMessage;
                 animHud.SetBool("Message", showMessage);
                 PauseGame();
+                SoundManager.Instance.PlayShowMessage();
             //}
         }
 
@@ -352,6 +335,7 @@ namespace _scripts.UI
                 ShowScreenByName("Inventory");
                 PauseGame();
             }
+            SoundManager.Instance.PlayShowMessage();
         }
 
 

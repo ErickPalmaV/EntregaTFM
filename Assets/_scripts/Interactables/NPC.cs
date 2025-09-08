@@ -64,6 +64,7 @@ namespace _scripts.Interactables
             //Set animation & VFX
             Debug.LogWarning("I'm NPC, Im showing");
             particleVfx.Play();
+            SoundManager.Instance.PlayShowNPC();
         }
 
         private void ShowNextPhrase()
