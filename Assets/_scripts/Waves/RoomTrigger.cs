@@ -18,7 +18,7 @@ public class RoomTrigger : MonoBehaviour
 
         WaveManager waveManager = GetComponent<WaveManager>();
 
-        StartCoroutine(CerrarPuertasConDelay(0.5f));
+        StartCoroutine(CerrarPuertasConDelay(0.2f));
 
         foreach (var luz in luces)
         {
