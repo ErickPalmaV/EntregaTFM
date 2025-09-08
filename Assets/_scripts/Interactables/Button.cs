@@ -24,6 +24,7 @@ namespace _scripts.Interactables
             {
                 Press();
                 isPressed = true;
+                SoundManager.Instance.PlayPressButton();
             }
         }
 

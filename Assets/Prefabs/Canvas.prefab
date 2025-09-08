@@ -1829,8 +1829,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.000015258789, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -1, y: -1.5}
+  m_SizeDelta: {x: -8, y: -3.000015}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6774895186323638907
 CanvasRenderer:
@@ -1862,15 +1862,10 @@ MonoBehaviour:
       m_Calls: []
   m_text: Lorem Ipsum is simply dummy text of the printing and typesetting industry.
     Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
-    when an unknown printer took a galley of type and scrambled it to make a type
-    specimen book. It has survived not only five centuries, but also the leap into
-    electronic typesetting, remaining essentially unchanged. It was popularised in
-    the 1960s with the release of Letraset sheets containing Lorem Ipsum passages,
-    and more recently with desktop publishing software like Aldus PageMaker including
-    versions of Lorem Ipsum.
+    when an unknown printer
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: f18b674c907e8614f9b3c4e696bc09a2, type: 2}
-  m_sharedMaterial: {fileID: 5718780816009055444, guid: f18b674c907e8614f9b3c4e696bc09a2, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7c8e806426c01dd4d850fcabb6d7fa4f, type: 2}
+  m_sharedMaterial: {fileID: 5751789941485659509, guid: 7c8e806426c01dd4d850fcabb6d7fa4f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1904,9 +1899,9 @@ MonoBehaviour:
   m_HorizontalAlignment: 8
   m_VerticalAlignment: 256
   m_textAlignment: 65535
-  m_characterSpacing: 0
-  m_wordSpacing: 0
-  m_lineSpacing: 0
+  m_characterSpacing: 1.37
+  m_wordSpacing: 6.66
+  m_lineSpacing: 14
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
@@ -15430,8 +15425,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: f18b674c907e8614f9b3c4e696bc09a2, type: 2}
-  m_sharedMaterial: {fileID: 5718780816009055444, guid: f18b674c907e8614f9b3c4e696bc09a2, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7c8e806426c01dd4d850fcabb6d7fa4f, type: 2}
+  m_sharedMaterial: {fileID: 5751789941485659509, guid: 7c8e806426c01dd4d850fcabb6d7fa4f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -20370,7 +20365,6 @@ MonoBehaviour:
   FeedbackPrefab: {fileID: 2336637555840173389, guid: b0a708579f95f4b42bdd8b66f78a4c8e, type: 3}
   inputManager: {fileID: 11400000, guid: 8a1c50d4de29759439f584cd4c19d1f8, type: 2}
   gameManager: {fileID: 11400000, guid: 31cf4871a3e707e46b1635468b4b4d30, type: 2}
-  bulletsSecondaryC: 3
   waitingTimeLoad: 0
   uiNameScene: UI
 --- !u!223 &646223199419655425
