@@ -25,6 +25,7 @@ namespace Enemy
         public bool differentItems = false;
         public float radioDrop = 1.5f;
         public GameObject[] dropItems;
+        public float dropChance = 0.15f;
         [Header("GameManager")]
         public SO_GameManager gameManager;
     }

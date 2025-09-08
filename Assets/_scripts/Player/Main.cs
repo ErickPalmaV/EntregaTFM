@@ -21,6 +21,7 @@ namespace _scripts.Player
         [SerializeField] LayerMask whatIsTarget, whatIsInteractable;
         [SerializeField] Transform interactionPoint;
         [SerializeField] AnimatorController animatorController;
+        Vector2 _direction;
         
 
         private WeaponManager weaponManager;
@@ -99,6 +100,7 @@ namespace _scripts.Player
             inputManager.OnThrowExplosive += ThrowExplosive;
             inputManager.OnSwitchExplosive += SwitchExplosive;
             inputManager.OnInteract += Interact;
+            _direction = Vector2.zero;
         }
 
         private void Interact()
@@ -200,6 +202,11 @@ namespace _scripts.Player
             gameManager.PlayerHealed(heal, transform);
         }
 
+        private void LateUpdate()
+        {
+            animatorController.Movement(_direction);
+        }
+
         private void DeviceChange(Device device)
         {
             OnDeviceChanged?.Invoke(device);
@@ -225,10 +232,9 @@ namespace _scripts.Player
         }
 
         private void Move(Vector2 direction)
-        {
+        {    _direction = direction;
             var movement = new Vector3(direction.x, 0, direction.y);
             OnMove?.Invoke(movement);
-            animatorController.Movement(direction);
         }
 
         private void HandleDash()
