@@ -19862,6 +19862,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 73472463}
     m_Modifications:
+    - target: {fileID: 8954725521130662, guid: 4720b75b66116e44b995fa379c5cfafd, type: 3}
+      propertyPath: isUnlimit
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8954725521130662, guid: 4720b75b66116e44b995fa379c5cfafd, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5269211277175417013, guid: 4720b75b66116e44b995fa379c5cfafd, type: 3}
       propertyPath: m_Name
       value: BasicExplosive (1)
