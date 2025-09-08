@@ -13,7 +13,6 @@ public class Collectable : Item
         Debug.Log("collectable picked");
         base.Pick();
         gameManager.CollectableCollected(item);
-
     }
 
 }

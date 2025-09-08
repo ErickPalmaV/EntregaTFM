@@ -1411,20 +1411,8 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 4063358405549639, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: -5.999995
-      objectReference: {fileID: 0}
-    - target: {fileID: 4063358405549639, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 150
-      objectReference: {fileID: 0}
-    - target: {fileID: 4063358405549639, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4063358405549639, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: 449.4713
       objectReference: {fileID: 0}
     - target: {fileID: 72822401781548310, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchorMax.y
@@ -1524,15 +1512,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 490479229393275925, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_Size
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 490479229393275925, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_Value
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 490479229393275925, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_Direction
-      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 517528358479179841, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchorMax.x
@@ -1592,14 +1576,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 767025210350144885, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 894126723497958888, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 894126723497958888, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_AnchoredPosition.x
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 988188515074206761, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
@@ -1989,61 +1965,6 @@ PrefabInstance:
     - target: {fileID: 2518329645386147546, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -14.240499
-      objectReference: {fileID: 0}
-    - target: {fileID: 2558878262887303977, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_fontSize
-      value: 9
-      objectReference: {fileID: 0}
-    - target: {fileID: 2558878262887303977, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_fontAsset
-      value: 
-      objectReference: {fileID: 11400000, guid: 96060f059b65ba948b809d70823d72a9, type: 2}
-    - target: {fileID: 2558878262887303977, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_fontSizeBase
-      value: 9
-      objectReference: {fileID: 0}
-    - target: {fileID: 2558878262887303977, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_sharedMaterial
-      value: 
-      objectReference: {fileID: 2558252882632256850, guid: 96060f059b65ba948b809d70823d72a9, type: 2}
-    - target: {fileID: 2558878262887303977, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_enableAutoSizing
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2558878262887303977, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_hasFontAssetChanged
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2589376435268432238, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_text
-      value: Lorem Ipsum is simply dummy text of the printing and typesetting industry.
-        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
-        when an unknown printer took a galley of type and scrambled it to make a
-        type specimen book.
-      objectReference: {fileID: 0}
-    - target: {fileID: 2589376435268432238, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_fontSize
-      value: 8
-      objectReference: {fileID: 0}
-    - target: {fileID: 2589376435268432238, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_fontAsset
-      value: 
-      objectReference: {fileID: 11400000, guid: 96060f059b65ba948b809d70823d72a9, type: 2}
-    - target: {fileID: 2589376435268432238, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_fontSizeBase
-      value: 8
-      objectReference: {fileID: 0}
-    - target: {fileID: 2589376435268432238, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_sharedMaterial
-      value: 
-      objectReference: {fileID: 2558252882632256850, guid: 96060f059b65ba948b809d70823d72a9, type: 2}
-    - target: {fileID: 2589376435268432238, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_enableAutoSizing
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2589376435268432238, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_hasFontAssetChanged
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2866698693694017936, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchorMax.y
@@ -2613,10 +2534,6 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 5259311628083545147, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_VerticalScrollbarSpacing
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 5316431057046186921, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -2732,30 +2649,6 @@ PrefabInstance:
     - target: {fileID: 5747576952036341627, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5945490709476985782, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_AnchorMax.x
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 5945490709476985782, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_AnchorMin.x
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 5945490709476985782, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 260
-      objectReference: {fileID: 0}
-    - target: {fileID: 5945490709476985782, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 50
-      objectReference: {fileID: 0}
-    - target: {fileID: 5945490709476985782, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 140
-      objectReference: {fileID: 0}
-    - target: {fileID: 5945490709476985782, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: 18
       objectReference: {fileID: 0}
     - target: {fileID: 6240977810322791743, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchorMax.y

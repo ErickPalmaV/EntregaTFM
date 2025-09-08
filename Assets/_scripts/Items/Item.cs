@@ -15,6 +15,9 @@ public class Item : MonoBehaviour, IPickable
     private float speedRotation;
     private bool hasPicked=false;
 
+    [SerializeField]
+    protected bool isUnlimit;
+
     private void Start()
     {
         OnInit();
@@ -47,7 +50,11 @@ public class Item : MonoBehaviour, IPickable
 
     public virtual void Pick()
     {
-        Destroy(gameObject);
+        if (!isUnlimit)
+        {
+            Destroy(gameObject);
+            hasPicked = true;
+        }
     }
 
 
@@ -61,7 +68,6 @@ public class Item : MonoBehaviour, IPickable
             if (CanPick())
             {
                 Pick();
-                hasPicked = true;
             }
         }
     }
