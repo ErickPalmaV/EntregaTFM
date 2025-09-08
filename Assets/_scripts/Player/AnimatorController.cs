@@ -41,8 +41,6 @@ public class AnimatorController : MonoBehaviour
         {
             relativeDirection.Normalize();
         }
-        Debug.Log(relativeDirection);
-        // Envía los componentes X y Z del vector transformado al animator
         animator.SetFloat("X", relativeDirection.x);
         animator.SetFloat("Z", relativeDirection.z);
     }
