@@ -67,9 +67,6 @@ namespace _scripts.UI
         private SO_GameManager gameManager;
         private bool isPaused = false, isShowingUI = false, isInventory = false;
 
-        //For testing
-        private int weaponIndex = 0;
-        private int bulletsSecondaryC = 0;
         private bool showMessage = false;
         [SerializeField]
         private float waitingTimeLoad = 3f;
@@ -304,11 +301,14 @@ namespace _scripts.UI
 
         private void HideMessage()
         {
-            StopAllCoroutines();
-            messageText.text = "";
-            showMessage = false;
-            animHud.SetBool("Message", showMessage);
-            PauseGame(false);
+            if (showMessage)
+            {
+                StopAllCoroutines();
+                messageText.text = "";
+                showMessage = false;
+                animHud.SetBool("Message", showMessage);
+                PauseGame(false);
+            }
         }
 
         private void CoinCollected(int coins)
@@ -336,6 +336,7 @@ namespace _scripts.UI
                 PauseGame();
             }
             SoundManager.Instance.PlayShowMessage();
+            gameManager.InventorySystem.OnInit();
         }
 
 
@@ -567,7 +568,6 @@ namespace _scripts.UI
             //Update all necessary fields
             health.value = 1;
             CoinCollected(0);
-            bulletsSecondaryC = 0;
             gameManager.ResetGame();
             isShowingUI = false;
             isInventory = false;

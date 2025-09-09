@@ -27,10 +27,11 @@ namespace _scripts.UI
         //public WeaponData WeaponData { get => weaponData; set => weaponData = value; }
         public TMP_Text ItemQty { get => itemQty; set => itemQty = value; }
         public SO_Item ItemData { get => itemData; set => itemData = value; }
+        public TMP_Text ItemName { get => itemName; set => itemName = value; }
 
-        private void Start()
+        private void OnEnable()
         {
-            itemPanel = FindFirstObjectByType<UIItemPanel>();
+            itemPanel = FindFirstObjectByType<UIItemPanel>(FindObjectsInactive.Include);
             OnInit();
         }
 
@@ -62,6 +63,9 @@ namespace _scripts.UI
         }
         public void OnClick()
         {
+            SoundManager.Instance.PlayClickUI();
+            itemPanel.gameObject.SetActive(true);
+            itemPanel.ClearItemPanel();
             switch (itemData.TypeItem)
             {
                 case TypeItem.Weapon:

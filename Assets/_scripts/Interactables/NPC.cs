@@ -69,25 +69,29 @@ namespace _scripts.Interactables
 
         private void ShowNextPhrase()
         {
-            if (_dialogueSystem.CurrentIndex != -1)
+            if (isInteracting)
             {
-                _dialogueSystem.CurrentPhrase = "";
-                _dialogueSystem.NextPhrase();
-                Sprite imgToShow = _img;
-                if (_dialogueSystem.CurrentSprite != null)
+
+                if (_dialogueSystem.CurrentIndex != -1)
                 {
-                    imgToShow = _dialogueSystem.CurrentSprite;
+                    _dialogueSystem.CurrentPhrase = "";
+                    _dialogueSystem.NextPhrase();
+                    Sprite imgToShow = _img;
+                    if (_dialogueSystem.CurrentSprite != null)
+                    {
+                        imgToShow = _dialogueSystem.CurrentSprite;
+                    }
+                    _animator.SetTrigger(_dialogueSystem.CurrentAnimTrigger);
+                    _gameManager.ContinueDialogue(_dialogueSystem.CurrentPhrase, imgToShow);
                 }
-                _animator.SetTrigger(_dialogueSystem.CurrentAnimTrigger);
-                _gameManager.ContinueDialogue(_dialogueSystem.CurrentPhrase, imgToShow);
-            }
-            else
-            {
-                if (!_dialogueSystem.CurrentPhrase.Equals(" "))
+                else
                 {
-                    _dialogueSystem.CurrentPhrase = " ";
-                    _gameManager.ShowMessage(npcName, _dialogueSystem.CurrentPhrase, _img);
-                    IsInteracting=false;
+                    if (!_dialogueSystem.CurrentPhrase.Equals(" "))
+                    {
+                        _dialogueSystem.CurrentPhrase = " ";
+                        _gameManager.ShowMessage(npcName, _dialogueSystem.CurrentPhrase, _img);
+                        IsInteracting = false;
+                    }
                 }
             }
         }
