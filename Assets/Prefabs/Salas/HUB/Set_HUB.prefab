@@ -433,7 +433,7 @@ GameObject:
   - component: {fileID: 3612411219529160941}
   - component: {fileID: 953121481472184490}
   - component: {fileID: 4470494556363339905}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Este (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -668,7 +668,7 @@ GameObject:
   - component: {fileID: 1217933338503575495}
   - component: {fileID: 7895122623997850517}
   - component: {fileID: 7130409187432213686}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Sur
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -884,7 +884,7 @@ GameObject:
   - component: {fileID: 4221644072427556674}
   - component: {fileID: 6027167718759996117}
   - component: {fileID: 6245871362779318497}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Oeste
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1165,7 +1165,7 @@ GameObject:
   - component: {fileID: 1399842555422708740}
   - component: {fileID: 587132303995482842}
   - component: {fileID: 4986072364329597171}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Norte
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1273,7 +1273,7 @@ GameObject:
   - component: {fileID: 9215070294166348067}
   - component: {fileID: 139417444323944695}
   - component: {fileID: 2841303763708573775}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Oeste (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1678,7 +1678,7 @@ GameObject:
   - component: {fileID: 86279411551841312}
   - component: {fileID: 8207179774200321828}
   - component: {fileID: 9036977636333544422}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Norte 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1786,7 +1786,7 @@ GameObject:
   - component: {fileID: 6864261209884407182}
   - component: {fileID: 7054721562509690048}
   - component: {fileID: 8876543186196595025}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Sur 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3274,7 +3274,7 @@ GameObject:
   - component: {fileID: 2004621722081054647}
   - component: {fileID: 3486669032930200338}
   - component: {fileID: 3506800055255078983}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Este
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3711,6 +3711,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (47)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -3990,6 +3994,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Env_Mine_Entrance_01 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1492215441866212, guid: 16b5d3c8611efd5408272a85acbafeb4, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4314867075259330, guid: 16b5d3c8611efd5408272a85acbafeb4, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.7802716
@@ -4122,6 +4130,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (60)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -4465,6 +4477,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Env_RockTall_03 (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 1251544261993126, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4596161786195798, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -4542,6 +4558,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (82)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -4840,6 +4860,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Mexican_Wall_Small_End_01 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1894864153504200, guid: aae16948e1c1de4479cbd14c826ea072, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4750397634677368, guid: aae16948e1c1de4479cbd14c826ea072, type: 3}
       propertyPath: m_LocalPosition.x
       value: 26.094252
@@ -4931,6 +4955,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (83)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -5118,6 +5146,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (69)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -5522,6 +5554,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Env_RockFlat_04 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1595332554064462, guid: 8afcdba2550a55b48b618b8c64e07210, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4943042569567786, guid: 8afcdba2550a55b48b618b8c64e07210, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -5599,6 +5635,10 @@ PrefabInstance:
     - target: {fileID: 1251544261993126, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
       propertyPath: m_Name
       value: SM_Env_RockTall_03 (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1251544261993126, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4596161786195798, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
       propertyPath: m_LocalScale.x
@@ -5878,9 +5918,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8773012602754100493}
     m_Modifications:
+    - target: {fileID: 1088496964184922, guid: 8a1bfb157c0dac2448ad4eff5a0a477d, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 1531268941389096, guid: 8a1bfb157c0dac2448ad4eff5a0a477d, type: 3}
       propertyPath: m_Name
       value: SM_Bld_Mexican_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1531268941389096, guid: 8a1bfb157c0dac2448ad4eff5a0a477d, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845603054081422, guid: 8a1bfb157c0dac2448ad4eff5a0a477d, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4280333188349304, guid: 8a1bfb157c0dac2448ad4eff5a0a477d, type: 3}
       propertyPath: m_LocalScale.x
@@ -5900,7 +5952,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4280333188349304, guid: 8a1bfb157c0dac2448ad4eff5a0a477d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.0000009536743
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4280333188349304, guid: 8a1bfb157c0dac2448ad4eff5a0a477d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6116,6 +6168,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Env_RockTall_03 (10)
       objectReference: {fileID: 0}
+    - target: {fileID: 1251544261993126, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4596161786195798, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -6320,6 +6376,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Light_Portable_01 (12)
       objectReference: {fileID: 0}
+    - target: {fileID: 1072707556556728, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1113491316714104, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1850129892943746, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalPosition.x
       value: 21.679735
@@ -6363,6 +6431,10 @@ PrefabInstance:
     - target: {fileID: 3690405280600145312, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_Intensity
       value: 300
+      objectReference: {fileID: 0}
+    - target: {fileID: 4599467235144522918, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6579,6 +6651,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Table_02 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 150282, guid: 969dc32b0f0a972489db5b2f70683f31, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 475788, guid: 969dc32b0f0a972489db5b2f70683f31, type: 3}
       propertyPath: m_LocalPosition.x
       value: 14.067995
@@ -6669,6 +6745,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (49)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -6966,6 +7046,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (63)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -7985,6 +8069,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Mexican_Wall_Small_01 (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 1471983474474116, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4421048203861974, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.925883
@@ -8290,6 +8378,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Table_02
       objectReference: {fileID: 0}
+    - target: {fileID: 150282, guid: 969dc32b0f0a972489db5b2f70683f31, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 475788, guid: 969dc32b0f0a972489db5b2f70683f31, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5.886539
@@ -8566,9 +8658,45 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8773012602754100493}
     m_Modifications:
+    - target: {fileID: 1120276632060444, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1142759987400892, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1154660934499212, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1219483230861248, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1310141398385512, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1346615660609570, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1680617240972874, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 1927590253300094, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
       propertyPath: m_Name
       value: SM_Veh_Wagon_Travel_01 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1927590253300094, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1984749245141004, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4853660730334052, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
       propertyPath: m_LocalScale.x
@@ -8588,7 +8716,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4853660730334052, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.012797952
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4853660730334052, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
       propertyPath: m_LocalPosition.z
@@ -8882,6 +9010,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (76)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -8989,6 +9121,10 @@ PrefabInstance:
     - target: {fileID: 1595332554064462, guid: 8afcdba2550a55b48b618b8c64e07210, type: 3}
       propertyPath: m_Name
       value: SM_Env_RockFlat_04
+      objectReference: {fileID: 0}
+    - target: {fileID: 1595332554064462, guid: 8afcdba2550a55b48b618b8c64e07210, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4943042569567786, guid: 8afcdba2550a55b48b618b8c64e07210, type: 3}
       propertyPath: m_LocalScale.x
@@ -9581,6 +9717,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Env_RockFlat_04 (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 1595332554064462, guid: 8afcdba2550a55b48b618b8c64e07210, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4943042569567786, guid: 8afcdba2550a55b48b618b8c64e07210, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -9784,6 +9924,10 @@ PrefabInstance:
     - target: {fileID: 1204674709695228, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Barrel_Dirt_01 (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1204674709695228, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4394863713709996, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
       propertyPath: m_LocalPosition.x
@@ -10143,6 +10287,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (87)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -10518,6 +10666,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (65)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -11066,6 +11218,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (72)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -11736,6 +11892,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Env_RockTall_03 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 1251544261993126, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4596161786195798, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -11876,6 +12036,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (88)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -12048,6 +12212,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (85)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -12152,9 +12320,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8773012602754100493}
     m_Modifications:
+    - target: {fileID: 267744572035966685, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 7674177513075724482, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
       propertyPath: m_Name
       value: Microfono (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674177513075724482, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674670266046561092, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 7677044273358649456, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
       propertyPath: m_LocalPosition.x
@@ -12217,6 +12397,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (92)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -12325,6 +12509,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (44)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -13247,6 +13435,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Cabinets_01 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 1736476243138412, guid: e7eddc7c4244886459a16ab1a8925581, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4871606065655434, guid: e7eddc7c4244886459a16ab1a8925581, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -13685,6 +13877,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (94)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -14166,9 +14362,45 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8773012602754100493}
     m_Modifications:
+    - target: {fileID: 1120276632060444, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1142759987400892, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1154660934499212, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1219483230861248, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1310141398385512, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1346615660609570, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1680617240972874, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 1927590253300094, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
       propertyPath: m_Name
       value: SM_Veh_Wagon_Travel_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1927590253300094, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1984749245141004, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4853660730334052, guid: de0057775676e7f4996fe8517bbfc73a, type: 3}
       propertyPath: m_LocalScale.x
@@ -14715,6 +14947,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (51)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -15073,6 +15309,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (64)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -15450,6 +15690,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Fountain_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1247525296566816, guid: e90695fafed21d0478fc36d426a1fb88, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1374275044812742, guid: e90695fafed21d0478fc36d426a1fb88, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4778277371184844, guid: e90695fafed21d0478fc36d426a1fb88, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.5
@@ -15468,7 +15716,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4778277371184844, guid: e90695fafed21d0478fc36d426a1fb88, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.0000009534415
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4778277371184844, guid: e90695fafed21d0478fc36d426a1fb88, type: 3}
       propertyPath: m_LocalPosition.z
@@ -15558,6 +15806,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Wagon_Destroyed_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1431216352171606, guid: 0dabedfe925eeea45b0201fe7018d696, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4088418874411808, guid: 0dabedfe925eeea45b0201fe7018d696, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.7
@@ -15576,7 +15828,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4088418874411808, guid: 0dabedfe925eeea45b0201fe7018d696, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.08489895
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4088418874411808, guid: 0dabedfe925eeea45b0201fe7018d696, type: 3}
       propertyPath: m_LocalPosition.z
@@ -16103,6 +16355,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Barrel_Dirt_01 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 1204674709695228, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4394863713709996, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
       propertyPath: m_LocalPosition.x
       value: -17.229517
@@ -16194,6 +16450,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (78)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -16382,6 +16642,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Barrel_Dirt_01 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 1204674709695228, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4394863713709996, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
       propertyPath: m_LocalPosition.x
       value: -11.098777
@@ -16536,6 +16800,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (95)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -16786,6 +17054,10 @@ PrefabInstance:
     - target: {fileID: 1471983474474116, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
       propertyPath: m_Name
       value: SM_Bld_Mexican_Wall_Small_01 (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1471983474474116, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4421048203861974, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -17277,6 +17549,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (74)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -17527,13 +17803,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Campfire_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1008667369134030, guid: ac728ce9ca76cf84bb4f051bad08e5b0, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4512918157368508, guid: ac728ce9ca76cf84bb4f051bad08e5b0, type: 3}
       propertyPath: m_LocalPosition.x
       value: -17.615677
       objectReference: {fileID: 0}
     - target: {fileID: 4512918157368508, guid: ac728ce9ca76cf84bb4f051bad08e5b0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.19559316
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4512918157368508, guid: ac728ce9ca76cf84bb4f051bad08e5b0, type: 3}
       propertyPath: m_LocalPosition.z
@@ -18259,6 +18539,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Light_Portable_01 (13)
       objectReference: {fileID: 0}
+    - target: {fileID: 1072707556556728, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1113491316714104, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1850129892943746, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalPosition.x
       value: 22.880209
@@ -18302,6 +18594,10 @@ PrefabInstance:
     - target: {fileID: 3690405280600145312, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_Intensity
       value: 300
+      objectReference: {fileID: 0}
+    - target: {fileID: 4599467235144522918, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -18660,6 +18956,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Mexican_Wall_Small_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1471983474474116, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4421048203861974, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.9258833
@@ -18984,6 +19284,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (70)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -19091,6 +19395,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (91)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -20153,6 +20461,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Mexican_Wall_Small_01 (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 1471983474474116, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4421048203861974, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.925883
@@ -20478,6 +20790,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Cabinets_01 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1736476243138412, guid: e7eddc7c4244886459a16ab1a8925581, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4871606065655434, guid: e7eddc7c4244886459a16ab1a8925581, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -20664,6 +20980,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (42)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -20898,6 +21218,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (86)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -21413,6 +21737,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (99)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -21661,6 +21989,10 @@ PrefabInstance:
     - target: {fileID: 1595332554064462, guid: 8afcdba2550a55b48b618b8c64e07210, type: 3}
       propertyPath: m_Name
       value: SM_Env_RockFlat_04 (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1595332554064462, guid: 8afcdba2550a55b48b618b8c64e07210, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4943042569567786, guid: 8afcdba2550a55b48b618b8c64e07210, type: 3}
       propertyPath: m_LocalScale.x
@@ -22461,6 +22793,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Table_02 (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 150282, guid: 969dc32b0f0a972489db5b2f70683f31, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 475788, guid: 969dc32b0f0a972489db5b2f70683f31, type: 3}
       propertyPath: m_LocalPosition.x
       value: 12.267998
@@ -22672,9 +23008,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8773012602754100493}
     m_Modifications:
+    - target: {fileID: 267744572035966685, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 7674177513075724482, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
       propertyPath: m_Name
       value: Microfono (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674177513075724482, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674670266046561092, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 7677044273358649456, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
       propertyPath: m_LocalPosition.x
@@ -22737,6 +23085,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (90)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -23237,13 +23589,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_CampBed_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1077217845249952, guid: 34a762ecbf962654fb2a6491776457d3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4337965061589786, guid: 34a762ecbf962654fb2a6491776457d3, type: 3}
       propertyPath: m_LocalPosition.x
       value: 34.460213
       objectReference: {fileID: 0}
     - target: {fileID: 4337965061589786, guid: 34a762ecbf962654fb2a6491776457d3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.000000038146972
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4337965061589786, guid: 34a762ecbf962654fb2a6491776457d3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -24232,6 +24588,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Mexican_Wall_Small_End_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1894864153504200, guid: aae16948e1c1de4479cbd14c826ea072, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4750397634677368, guid: aae16948e1c1de4479cbd14c826ea072, type: 3}
       propertyPath: m_LocalPosition.x
       value: 18.850002
@@ -24674,6 +25034,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Cabinets_01 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 1736476243138412, guid: e7eddc7c4244886459a16ab1a8925581, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4871606065655434, guid: e7eddc7c4244886459a16ab1a8925581, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -25095,13 +25459,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Table_02_Broken
       objectReference: {fileID: 0}
+    - target: {fileID: 180336, guid: 72e60cad89e18744cb3bd01d78d14559, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 406188, guid: 72e60cad89e18744cb3bd01d78d14559, type: 3}
       propertyPath: m_LocalPosition.x
       value: 32.264847
       objectReference: {fileID: 0}
     - target: {fileID: 406188, guid: 72e60cad89e18744cb3bd01d78d14559, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.00000047683716
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 406188, guid: 72e60cad89e18744cb3bd01d78d14559, type: 3}
       propertyPath: m_LocalPosition.z
@@ -25542,6 +25910,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Env_Quarry_Rocks_03 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1965608877685188, guid: d0f65556d16ed2e4fafdfce78427df2c, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4746739382547376, guid: d0f65556d16ed2e4fafdfce78427df2c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.243438
@@ -25832,9 +26204,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8773012602754100493}
     m_Modifications:
+    - target: {fileID: 1056872631848402, guid: b04408cce5f94234d920b87a9bfa438a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1058627633348812, guid: b04408cce5f94234d920b87a9bfa438a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1295704592232886, guid: b04408cce5f94234d920b87a9bfa438a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 1458032087371844, guid: b04408cce5f94234d920b87a9bfa438a, type: 3}
       propertyPath: m_Name
       value: SM_Bld_Barn_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1458032087371844, guid: b04408cce5f94234d920b87a9bfa438a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1772075827281016, guid: b04408cce5f94234d920b87a9bfa438a, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4970816731204970, guid: b04408cce5f94234d920b87a9bfa438a, type: 3}
       propertyPath: m_LocalScale.x
@@ -26527,6 +26919,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Table_02 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 150282, guid: 969dc32b0f0a972489db5b2f70683f31, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 475788, guid: 969dc32b0f0a972489db5b2f70683f31, type: 3}
       propertyPath: m_LocalPosition.x
       value: 14.067998
@@ -26818,6 +27214,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Env_Quarry_Rocks_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1295446054154484, guid: 3593f0efca98f5e428576349914b62fb, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4003015370269132, guid: 3593f0efca98f5e428576349914b62fb, type: 3}
       propertyPath: m_LocalPosition.x
       value: 33.44061
@@ -26880,6 +27280,10 @@ PrefabInstance:
     - target: {fileID: 1564341398154904, guid: 38ae44bf488483743bd531d15508d69f, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Alcohol_Barrel_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1564341398154904, guid: 38ae44bf488483743bd531d15508d69f, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4354291263924456, guid: 38ae44bf488483743bd531d15508d69f, type: 3}
       propertyPath: m_LocalPosition.x
@@ -27679,6 +28083,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Mexican_Wall_Small_02 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 1061905137603084, guid: 0ebb33a8f45457841b175e3e2b155981, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4708404527340102, guid: 0ebb33a8f45457841b175e3e2b155981, type: 3}
       propertyPath: m_LocalScale.x
       value: 3.757897
@@ -27945,6 +28353,10 @@ PrefabInstance:
     - target: {fileID: 1251544261993126, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
       propertyPath: m_Name
       value: SM_Env_RockTall_03 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1251544261993126, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4596161786195798, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
       propertyPath: m_LocalScale.x
@@ -28245,6 +28657,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Teepee_01 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1918041091517086, guid: d0cec343765de0445ace37eb2a2f5ed3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4661768149451870, guid: d0cec343765de0445ace37eb2a2f5ed3, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.6
@@ -28263,7 +28679,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4661768149451870, guid: d0cec343765de0445ace37eb2a2f5ed3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.2887243
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4661768149451870, guid: d0cec343765de0445ace37eb2a2f5ed3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -28620,6 +29036,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (62)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -29201,6 +29621,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (53)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -29305,9 +29729,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8773012602754100493}
     m_Modifications:
+    - target: {fileID: 267744572035966685, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 7674177513075724482, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
       propertyPath: m_Name
       value: Microfono (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674177513075724482, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674670266046561092, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 7677044273358649456, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
       propertyPath: m_LocalPosition.x
@@ -29816,6 +30252,10 @@ PrefabInstance:
     - target: {fileID: 1471983474474116, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
       propertyPath: m_Name
       value: SM_Bld_Mexican_Wall_Small_01 (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1471983474474116, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4421048203861974, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -30326,6 +30766,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (43)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -30560,6 +31004,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Light_Portable_01 (15)
       objectReference: {fileID: 0}
+    - target: {fileID: 1072707556556728, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1113491316714104, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1850129892943746, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalPosition.x
       value: 16.335464
@@ -30603,6 +31059,10 @@ PrefabInstance:
     - target: {fileID: 3690405280600145312, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_Intensity
       value: 300
+      objectReference: {fileID: 0}
+    - target: {fileID: 4599467235144522918, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -30717,6 +31177,10 @@ PrefabInstance:
     - target: {fileID: 1974190181668560, guid: b5ac376bfda70684db43cca2770a849f, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Crate_02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1974190181668560, guid: b5ac376bfda70684db43cca2770a849f, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4841536201273672, guid: b5ac376bfda70684db43cca2770a849f, type: 3}
       propertyPath: m_LocalScale.x
@@ -30865,6 +31329,14 @@ PrefabInstance:
     - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
       propertyPath: m_Name
       value: Camara (11)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7943872976547775982, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -31613,6 +32085,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (45)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -31862,6 +32338,10 @@ PrefabInstance:
     - target: {fileID: 1492215441866212, guid: 16b5d3c8611efd5408272a85acbafeb4, type: 3}
       propertyPath: m_Name
       value: SM_Env_Mine_Entrance_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1492215441866212, guid: 16b5d3c8611efd5408272a85acbafeb4, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4314867075259330, guid: 16b5d3c8611efd5408272a85acbafeb4, type: 3}
       propertyPath: m_LocalScale.x
@@ -32308,6 +32788,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (98)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -32479,6 +32963,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_ChestFur_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1416347441102730, guid: 6f0408178912a0344a910b08867409be, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4983117332176912, guid: 6f0408178912a0344a910b08867409be, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.9999998
@@ -32587,6 +33075,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Cabinets_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1736476243138412, guid: e7eddc7c4244886459a16ab1a8925581, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4871606065655434, guid: e7eddc7c4244886459a16ab1a8925581, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -32694,6 +33186,10 @@ PrefabInstance:
     - target: {fileID: 1251544261993126, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
       propertyPath: m_Name
       value: SM_Env_RockTall_03 (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1251544261993126, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4596161786195798, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
       propertyPath: m_LocalScale.x
@@ -33041,6 +33537,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Env_RockFlat_04 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 1595332554064462, guid: 8afcdba2550a55b48b618b8c64e07210, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4943042569567786, guid: 8afcdba2550a55b48b618b8c64e07210, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -33227,6 +33727,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Env_RockTall_03
       objectReference: {fileID: 0}
+    - target: {fileID: 1251544261993126, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4596161786195798, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -33305,6 +33809,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Light_Portable_01 (11)
       objectReference: {fileID: 0}
+    - target: {fileID: 1072707556556728, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1113491316714104, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1850129892943746, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalPosition.x
       value: 22.478355
@@ -33371,6 +33887,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (79)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -33605,6 +34125,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Mexican_Wall_Small_01 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 1471983474474116, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4421048203861974, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.9258833
@@ -33772,9 +34296,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8773012602754100493}
     m_Modifications:
+    - target: {fileID: 1292067036162764, guid: 887bb664b28fa5242b4e979efc033e0f, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 1889236881793214, guid: 887bb664b28fa5242b4e979efc033e0f, type: 3}
       propertyPath: m_Name
       value: SM_Bld_Outhouse_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1889236881793214, guid: 887bb664b28fa5242b4e979efc033e0f, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4171164463887338, guid: 887bb664b28fa5242b4e979efc033e0f, type: 3}
       propertyPath: m_LocalPosition.x
@@ -33944,9 +34476,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8773012602754100493}
     m_Modifications:
+    - target: {fileID: 267744572035966685, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 7674177513075724482, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
       propertyPath: m_Name
       value: Microfono (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674177513075724482, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674670266046561092, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 7677044273358649456, guid: 79e507af9b22de54aa020a6e5cc16986, type: 3}
       propertyPath: m_LocalPosition.x
@@ -34751,6 +35295,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Camara (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7943872976547775982, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -35228,6 +35780,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (48)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -36221,6 +36777,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (56)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -37599,13 +38159,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Table_02 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 150282, guid: 969dc32b0f0a972489db5b2f70683f31, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 475788, guid: 969dc32b0f0a972489db5b2f70683f31, type: 3}
       propertyPath: m_LocalPosition.x
       value: 12.167996
       objectReference: {fileID: 0}
     - target: {fileID: 475788, guid: 969dc32b0f0a972489db5b2f70683f31, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.4094928e-18
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 475788, guid: 969dc32b0f0a972489db5b2f70683f31, type: 3}
       propertyPath: m_LocalPosition.z
@@ -37877,6 +38441,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (46)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -38064,6 +38632,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Table_02 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 150282, guid: 969dc32b0f0a972489db5b2f70683f31, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 475788, guid: 969dc32b0f0a972489db5b2f70683f31, type: 3}
       propertyPath: m_LocalPosition.x
       value: 12.267995
@@ -38154,6 +38726,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (96)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -38325,13 +38901,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Table_01_Broken
       objectReference: {fileID: 0}
+    - target: {fileID: 118886, guid: 236f1e6af674e2347be231b3ad304302, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 416904, guid: 236f1e6af674e2347be231b3ad304302, type: 3}
       propertyPath: m_LocalPosition.x
       value: 18.399742
       objectReference: {fileID: 0}
     - target: {fileID: 416904, guid: 236f1e6af674e2347be231b3ad304302, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.00000047683716
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 416904, guid: 236f1e6af674e2347be231b3ad304302, type: 3}
       propertyPath: m_LocalPosition.z
@@ -38455,6 +39035,14 @@ PrefabInstance:
     - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
       propertyPath: m_Name
       value: Camara (12)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7943872976547775982, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -39497,6 +40085,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (55)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -39604,6 +40196,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (66)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -39820,6 +40416,10 @@ PrefabInstance:
     - target: {fileID: 1471983474474116, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
       propertyPath: m_Name
       value: SM_Bld_Mexican_Wall_Small_01 (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1471983474474116, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4421048203861974, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -40521,6 +41121,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Env_RockFlat_04 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 1595332554064462, guid: 8afcdba2550a55b48b618b8c64e07210, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4943042569567786, guid: 8afcdba2550a55b48b618b8c64e07210, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -40866,6 +41470,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Teepee_03
       objectReference: {fileID: 0}
+    - target: {fileID: 1114693883455028, guid: 58ef710fba0d56d4da66ad6f94fb05e9, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4011990871366986, guid: 58ef710fba0d56d4da66ad6f94fb05e9, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.6
@@ -40884,7 +41492,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4011990871366986, guid: 58ef710fba0d56d4da66ad6f94fb05e9, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.33653903
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4011990871366986, guid: 58ef710fba0d56d4da66ad6f94fb05e9, type: 3}
       propertyPath: m_LocalPosition.z
@@ -40974,6 +41582,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (97)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -41654,6 +42266,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Teepee_02 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1932430187875604, guid: 536c770d03987fb4bb552eab4239a68d, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4594936354162278, guid: 536c770d03987fb4bb552eab4239a68d, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.6
@@ -41672,7 +42288,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4594936354162278, guid: 536c770d03987fb4bb552eab4239a68d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.51473117
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4594936354162278, guid: 536c770d03987fb4bb552eab4239a68d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -41870,6 +42486,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (73)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -42387,6 +43007,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Mexican_Wall_Small_01 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 1471983474474116, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4421048203861974, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.9258833
@@ -42612,6 +43236,14 @@ PrefabInstance:
     - target: {fileID: 1124594942202460, guid: aa6e70ca438fc944aa4dcd01f0f9bc9b, type: 3}
       propertyPath: m_Name
       value: SM_Bld_Quarry_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1124594942202460, guid: aa6e70ca438fc944aa4dcd01f0f9bc9b, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1224901874461936, guid: aa6e70ca438fc944aa4dcd01f0f9bc9b, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4701181514426288, guid: aa6e70ca438fc944aa4dcd01f0f9bc9b, type: 3}
       propertyPath: m_LocalScale.x
@@ -43210,6 +43842,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (58)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -43599,6 +44235,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (54)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -43831,6 +44471,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (71)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -44190,13 +44834,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Barrel_Dirt_01 (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 1204674709695228, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4394863713709996, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
       propertyPath: m_LocalPosition.x
       value: 12.023772
       objectReference: {fileID: 0}
     - target: {fileID: 4394863713709996, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.6243577e-18
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4394863713709996, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
       propertyPath: m_LocalPosition.z
@@ -44345,6 +44993,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Mexican_Wall_Small_02 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1061905137603084, guid: 0ebb33a8f45457841b175e3e2b155981, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4708404527340102, guid: 0ebb33a8f45457841b175e3e2b155981, type: 3}
       propertyPath: m_LocalScale.x
       value: 6.0751
@@ -44440,6 +45092,10 @@ PrefabInstance:
     - target: {fileID: 1736476243138412, guid: e7eddc7c4244886459a16ab1a8925581, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Cabinets_01 (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1736476243138412, guid: e7eddc7c4244886459a16ab1a8925581, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4871606065655434, guid: e7eddc7c4244886459a16ab1a8925581, type: 3}
       propertyPath: m_LocalScale.x
@@ -44673,6 +45329,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (61)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -44781,6 +45441,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Teepee_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1918041091517086, guid: d0cec343765de0445ace37eb2a2f5ed3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4661768149451870, guid: d0cec343765de0445ace37eb2a2f5ed3, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.6
@@ -44799,7 +45463,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4661768149451870, guid: d0cec343765de0445ace37eb2a2f5ed3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.2887243
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4661768149451870, guid: d0cec343765de0445ace37eb2a2f5ed3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -44929,6 +45593,14 @@ PrefabInstance:
     - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
       propertyPath: m_Name
       value: Camara (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7943872976547775982, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -45258,6 +45930,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (81)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -45428,6 +46104,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (89)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -45804,6 +46484,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (68)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -46178,6 +46862,10 @@ PrefabInstance:
     - target: {fileID: 1204674709695228, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Barrel_Dirt_01 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1204674709695228, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4394863713709996, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
       propertyPath: m_LocalPosition.x
@@ -46755,6 +47443,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (52)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -47020,13 +47712,21 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Mexican_03
       objectReference: {fileID: 0}
+    - target: {fileID: 1415037889283762, guid: bbe6159c338a11240b8915f295518145, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1765562099015110, guid: bbe6159c338a11240b8915f295518145, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4702136854970676, guid: bbe6159c338a11240b8915f295518145, type: 3}
       propertyPath: m_LocalPosition.x
       value: 11.845402
       objectReference: {fileID: 0}
     - target: {fileID: 4702136854970676, guid: bbe6159c338a11240b8915f295518145, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.00000047683716
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4702136854970676, guid: bbe6159c338a11240b8915f295518145, type: 3}
       propertyPath: m_LocalPosition.z
@@ -47174,6 +47874,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Teepee_02
       objectReference: {fileID: 0}
+    - target: {fileID: 1932430187875604, guid: 536c770d03987fb4bb552eab4239a68d, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4594936354162278, guid: 536c770d03987fb4bb552eab4239a68d, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.6
@@ -47192,7 +47896,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4594936354162278, guid: 536c770d03987fb4bb552eab4239a68d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.51473117
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4594936354162278, guid: 536c770d03987fb4bb552eab4239a68d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -47471,6 +48175,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (80)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -47703,6 +48411,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (57)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -47810,6 +48522,10 @@ PrefabInstance:
     - target: {fileID: 1251544261993126, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
       propertyPath: m_Name
       value: SM_Env_RockTall_03 (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1251544261993126, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4596161786195798, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
       propertyPath: m_LocalScale.x
@@ -48197,9 +48913,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8773012602754100493}
     m_Modifications:
+    - target: {fileID: 1358878648417878, guid: 615ace7cebbf20c4c9cd1723c3f2323f, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646242963220420, guid: 615ace7cebbf20c4c9cd1723c3f2323f, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 1713154053863368, guid: 615ace7cebbf20c4c9cd1723c3f2323f, type: 3}
       propertyPath: m_Name
       value: SM_Bld_Mexican_04
+      objectReference: {fileID: 0}
+    - target: {fileID: 1713154053863368, guid: 615ace7cebbf20c4c9cd1723c3f2323f, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4948873691852918, guid: 615ace7cebbf20c4c9cd1723c3f2323f, type: 3}
       propertyPath: m_LocalPosition.x
@@ -48207,7 +48935,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4948873691852918, guid: 615ace7cebbf20c4c9cd1723c3f2323f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.0035375357
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4948873691852918, guid: 615ace7cebbf20c4c9cd1723c3f2323f, type: 3}
       propertyPath: m_LocalPosition.z
@@ -48660,6 +49388,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Mexican_Wall_Small_01 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1471983474474116, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4421048203861974, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.9258833
@@ -48751,6 +49483,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (67)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -48968,13 +49704,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Table_02_Broken (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 180336, guid: 72e60cad89e18744cb3bd01d78d14559, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 406188, guid: 72e60cad89e18744cb3bd01d78d14559, type: 3}
       propertyPath: m_LocalPosition.x
       value: 23.764847
       objectReference: {fileID: 0}
     - target: {fileID: 406188, guid: 72e60cad89e18744cb3bd01d78d14559, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.00000047683716
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 406188, guid: 72e60cad89e18744cb3bd01d78d14559, type: 3}
       propertyPath: m_LocalPosition.z
@@ -49571,9 +50311,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8773012602754100493}
     m_Modifications:
+    - target: {fileID: 1018425351386704, guid: ca3718bfb22cdc34293591be070eba6a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 1508678865706918, guid: ca3718bfb22cdc34293591be070eba6a, type: 3}
       propertyPath: m_Name
       value: SM_Bld_Cabin_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1508678865706918, guid: ca3718bfb22cdc34293591be070eba6a, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1576110327918184, guid: ca3718bfb22cdc34293591be070eba6a, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4312613360736162, guid: ca3718bfb22cdc34293591be070eba6a, type: 3}
       propertyPath: m_LocalScale.x
@@ -49593,7 +50345,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4312613360736162, guid: ca3718bfb22cdc34293591be070eba6a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.20297909
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4312613360736162, guid: ca3718bfb22cdc34293591be070eba6a, type: 3}
       propertyPath: m_LocalPosition.z
@@ -50119,6 +50871,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (84)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -50995,6 +51751,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Mexican_02
       objectReference: {fileID: 0}
+    - target: {fileID: 1000713359381856, guid: 67f56b63fca89044a977b545607521ae, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1811560803304516, guid: 67f56b63fca89044a977b545607521ae, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4295831511701726, guid: 67f56b63fca89044a977b545607521ae, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.65
@@ -51182,6 +51946,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (77)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -51352,6 +52120,10 @@ PrefabInstance:
     - target: {fileID: 1251544261993126, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
       propertyPath: m_Name
       value: SM_Env_RockTall_03 (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1251544261993126, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4596161786195798, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
       propertyPath: m_LocalScale.x
@@ -52346,6 +53118,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Crate_02 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 1974190181668560, guid: b5ac376bfda70684db43cca2770a849f, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4841536201273672, guid: b5ac376bfda70684db43cca2770a849f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3
@@ -52517,6 +53293,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Barrel_Dirt_01 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 1204674709695228, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4394863713709996, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
       propertyPath: m_LocalPosition.x
       value: -10.285603
@@ -52648,6 +53428,14 @@ PrefabInstance:
     - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
       propertyPath: m_Name
       value: Camara (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7943872976547775982, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -52805,6 +53593,10 @@ PrefabInstance:
     - target: {fileID: 1204674709695228, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Barrel_Dirt_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1204674709695228, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4394863713709996, guid: 0fcfcf0a9cb2e1149a0a38406da3c4ca, type: 3}
       propertyPath: m_LocalPosition.x
@@ -53182,6 +53974,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Env_RockTall_03 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 1251544261993126, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4596161786195798, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -53385,6 +54181,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Light_Portable_01 (14)
       objectReference: {fileID: 0}
+    - target: {fileID: 1072707556556728, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1113491316714104, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1850129892943746, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalPosition.x
       value: 21.019743
@@ -53428,6 +54236,10 @@ PrefabInstance:
     - target: {fileID: 3690405280600145312, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_Intensity
       value: 300
+      objectReference: {fileID: 0}
+    - target: {fileID: 4599467235144522918, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -53622,13 +54434,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_MedicalCabinet
       objectReference: {fileID: 0}
+    - target: {fileID: 126174, guid: 0ccffb322bb906f4784a97c6bbce4ed6, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 486910, guid: 0ccffb322bb906f4784a97c6bbce4ed6, type: 3}
       propertyPath: m_LocalPosition.x
       value: 22.321587
       objectReference: {fileID: 0}
     - target: {fileID: 486910, guid: 0ccffb322bb906f4784a97c6bbce4ed6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.019057155
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 486910, guid: 0ccffb322bb906f4784a97c6bbce4ed6, type: 3}
       propertyPath: m_LocalPosition.z
@@ -54169,6 +54985,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Env_RockTall_03 (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 1251544261993126, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4596161786195798, guid: 9feab419dc1ebe8439a3e79a63c9b46e, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -54325,6 +55145,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (75)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -55030,6 +55854,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (59)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -55201,6 +56029,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Mexican_Wall_Small_01 (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 1471983474474116, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4421048203861974, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.925883
@@ -55292,6 +56124,10 @@ PrefabInstance:
     - target: {fileID: 1965608877685188, guid: d0f65556d16ed2e4fafdfce78427df2c, type: 3}
       propertyPath: m_Name
       value: SM_Env_Quarry_Rocks_03
+      objectReference: {fileID: 0}
+    - target: {fileID: 1965608877685188, guid: d0f65556d16ed2e4fafdfce78427df2c, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4746739382547376, guid: d0f65556d16ed2e4fafdfce78427df2c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -55417,6 +56253,10 @@ PrefabInstance:
     - target: {fileID: 1471983474474116, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
       propertyPath: m_Name
       value: SM_Bld_Mexican_Wall_Small_01 (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1471983474474116, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4421048203861974, guid: cbd6aafd391154743b48c7900e0c00d1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -55714,6 +56554,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (93)
       objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -55821,6 +56665,10 @@ PrefabInstance:
     - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_Name
       value: SM_Prop_PikeFence_02 (50)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1948341714258348, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4482467997988608, guid: e4aa27bfbe6b74f4f84d5727b7c212e5, type: 3}
       propertyPath: m_LocalScale.x

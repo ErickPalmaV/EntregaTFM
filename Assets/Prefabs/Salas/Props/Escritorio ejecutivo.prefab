@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1591441660864521131}
   - component: {fileID: 4975322289766358516}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Escritorio ejecutivo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -67,6 +67,10 @@ PrefabInstance:
     - target: {fileID: 154268, guid: a536ddba2dcc68840bb670f36ae0ebca, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Computer_On
+      objectReference: {fileID: 0}
+    - target: {fileID: 154268, guid: a536ddba2dcc68840bb670f36ae0ebca, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 422890, guid: a536ddba2dcc68840bb670f36ae0ebca, type: 3}
       propertyPath: m_LocalScale.x
@@ -147,6 +151,10 @@ PrefabInstance:
       value: SM_Prop_Office_Desk_01
       objectReference: {fileID: 0}
     - target: {fileID: 1188041562686974, guid: 2412a868f93b96940ae42177a0ffba1b, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1188041562686974, guid: 2412a868f93b96940ae42177a0ffba1b, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
@@ -212,6 +220,10 @@ PrefabInstance:
     - target: {fileID: 169840, guid: 8230aaf0327571f4d99d88ca30206866, type: 3}
       propertyPath: m_Name
       value: AI_Prop_ComputerChair
+      objectReference: {fileID: 0}
+    - target: {fileID: 169840, guid: 8230aaf0327571f4d99d88ca30206866, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 488642, guid: 8230aaf0327571f4d99d88ca30206866, type: 3}
       propertyPath: m_LocalScale.x

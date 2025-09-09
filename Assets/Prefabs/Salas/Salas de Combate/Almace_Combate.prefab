@@ -590,7 +590,7 @@ GameObject:
   - component: {fileID: 7306968378478431114}
   - component: {fileID: 1338681799801198822}
   - component: {fileID: 4708536829685805750}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Norte
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -909,7 +909,7 @@ GameObject:
   - component: {fileID: 2650854505289896310}
   - component: {fileID: 4161396812614332370}
   - component: {fileID: 585539844369164017}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Norte 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1126,7 +1126,7 @@ GameObject:
   - component: {fileID: 6689946310183230985}
   - component: {fileID: 2097143652695266330}
   - component: {fileID: 1898275655475813042}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Oeste
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1329,7 +1329,7 @@ GameObject:
   - component: {fileID: 5325626925233853619}
   - component: {fileID: 6007372567423616643}
   - component: {fileID: 17795599220412920}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Sur
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1437,7 +1437,7 @@ GameObject:
   - component: {fileID: 528470623119324420}
   - component: {fileID: 607338668817726266}
   - component: {fileID: 489269479658444727}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Sur 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1716,7 +1716,7 @@ GameObject:
   - component: {fileID: 2801619537272945861}
   - component: {fileID: 469190524112031058}
   - component: {fileID: 1527054652495016682}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Este
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1917,6 +1917,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Computer_Broken (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 108866, guid: e69162078b082af498ba338fdcc18c91, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 471428, guid: e69162078b082af498ba338fdcc18c91, type: 3}
       propertyPath: m_LocalPosition.x
       value: 23.352865
@@ -2008,6 +2012,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Computer_Broken
       objectReference: {fileID: 0}
+    - target: {fileID: 108866, guid: e69162078b082af498ba338fdcc18c91, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 471428, guid: e69162078b082af498ba338fdcc18c91, type: 3}
       propertyPath: m_LocalPosition.x
       value: 24.296505
@@ -2098,6 +2106,10 @@ PrefabInstance:
     - target: {fileID: 125296, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Lockers_01 (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 125296, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 467972, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2314,6 +2326,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Generator
       objectReference: {fileID: 0}
+    - target: {fileID: 153104, guid: 1f0d6dd4d6ad78b439bb2dad26c4dc58, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 467496, guid: 1f0d6dd4d6ad78b439bb2dad26c4dc58, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.5
@@ -2487,6 +2503,10 @@ PrefabInstance:
     - target: {fileID: 188858, guid: 5393105ee0d07124094557d8facfaab1, type: 3}
       propertyPath: m_Name
       value: AI_Prop_MedicalShelf
+      objectReference: {fileID: 0}
+    - target: {fileID: 188858, guid: 5393105ee0d07124094557d8facfaab1, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 454530, guid: 5393105ee0d07124094557d8facfaab1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2821,6 +2841,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: (Prb)Drawer3
       objectReference: {fileID: 0}
+    - target: {fileID: 1742581057013184266, guid: 1eba6e825e1b0ba4db1d042de5c08e44, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 2272151398471565066, guid: 1eba6e825e1b0ba4db1d042de5c08e44, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 2587788877972723197, guid: 1eba6e825e1b0ba4db1d042de5c08e44, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153386509797571704, guid: 1eba6e825e1b0ba4db1d042de5c08e44, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 9046540306492621707, guid: 1eba6e825e1b0ba4db1d042de5c08e44, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 8824340773998446767, guid: 1eba6e825e1b0ba4db1d042de5c08e44, type: 3}
     - {fileID: 3048612952064085996, guid: 1eba6e825e1b0ba4db1d042de5c08e44, type: 3}
@@ -2952,6 +2992,10 @@ PrefabInstance:
     - target: {fileID: 125296, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Lockers_01 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 125296, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 467972, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3105,6 +3149,10 @@ PrefabInstance:
     - target: {fileID: 132364, guid: 399451ee804e4c64099faad12ed17a46, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Table_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 132364, guid: 399451ee804e4c64099faad12ed17a46, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 445666, guid: 399451ee804e4c64099faad12ed17a46, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3603,6 +3651,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Shelf_01_Broken (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 167496, guid: 7f3c72228e2c2144cb7b2ed194075721, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 410372, guid: 7f3c72228e2c2144cb7b2ed194075721, type: 3}
       propertyPath: m_LocalPosition.x
       value: 9.592987
@@ -3817,6 +3869,10 @@ PrefabInstance:
     - target: {fileID: 125296, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Lockers_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 125296, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 467972, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4087,6 +4143,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Couch_Damaged_01
       objectReference: {fileID: 0}
+    - target: {fileID: 175986, guid: 49df441e268d265429f567f363723b14, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 442904, guid: 49df441e268d265429f567f363723b14, type: 3}
       propertyPath: m_LocalPosition.x
       value: 23.520128
@@ -4347,6 +4407,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Shelf_01_Broken
       objectReference: {fileID: 0}
+    - target: {fileID: 167496, guid: 7f3c72228e2c2144cb7b2ed194075721, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 410372, guid: 7f3c72228e2c2144cb7b2ed194075721, type: 3}
       propertyPath: m_LocalPosition.x
       value: -9.247029
@@ -4437,6 +4501,10 @@ PrefabInstance:
     - target: {fileID: 180336, guid: 72e60cad89e18744cb3bd01d78d14559, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Table_02_Broken
+      objectReference: {fileID: 0}
+    - target: {fileID: 180336, guid: 72e60cad89e18744cb3bd01d78d14559, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 406188, guid: 72e60cad89e18744cb3bd01d78d14559, type: 3}
       propertyPath: m_LocalScale.x
@@ -4785,6 +4853,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Lockers_01 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 125296, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 467972, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
       propertyPath: m_LocalPosition.x
       value: 20.206377
@@ -4872,6 +4944,58 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 9085203836075693812}
     m_Modifications:
+    - target: {fileID: 625117612569097535, guid: c53fe300edecc524f9f511dc58792d47, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 846367778775850583, guid: c53fe300edecc524f9f511dc58792d47, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1932377723675629130, guid: c53fe300edecc524f9f511dc58792d47, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 2530256852437497000, guid: c53fe300edecc524f9f511dc58792d47, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 2650170859381649365, guid: c53fe300edecc524f9f511dc58792d47, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 3117377594509666229, guid: c53fe300edecc524f9f511dc58792d47, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 3216395252738839009, guid: c53fe300edecc524f9f511dc58792d47, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 4842614156314132601, guid: c53fe300edecc524f9f511dc58792d47, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 6353786222475691972, guid: c53fe300edecc524f9f511dc58792d47, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7189466096135401060, guid: c53fe300edecc524f9f511dc58792d47, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7387061654767023171, guid: c53fe300edecc524f9f511dc58792d47, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7642968340814525763, guid: c53fe300edecc524f9f511dc58792d47, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7955528075366674102, guid: c53fe300edecc524f9f511dc58792d47, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 8422759270287814297, guid: c53fe300edecc524f9f511dc58792d47, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.343577
@@ -4916,6 +5040,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: (Prb)BigDrawer
       objectReference: {fileID: 0}
+    - target: {fileID: 9198732267505218595, guid: c53fe300edecc524f9f511dc58792d47, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4937,6 +5065,10 @@ PrefabInstance:
     - target: {fileID: 107582, guid: ce9d8a0db4b2a4b40adb8c2f7def50ed, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Bin (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 107582, guid: ce9d8a0db4b2a4b40adb8c2f7def50ed, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 492400, guid: ce9d8a0db4b2a4b40adb8c2f7def50ed, type: 3}
       propertyPath: m_LocalScale.x
@@ -5376,6 +5508,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Table_01_Broken
       objectReference: {fileID: 0}
+    - target: {fileID: 118886, guid: 236f1e6af674e2347be231b3ad304302, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 416904, guid: 236f1e6af674e2347be231b3ad304302, type: 3}
       propertyPath: m_LocalPosition.x
       value: -23.356337
@@ -5466,6 +5602,10 @@ PrefabInstance:
     - target: {fileID: 180746, guid: 37fa2f913f396f54ab848647f03c6a61, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Makeshift_Bed_Bunk
+      objectReference: {fileID: 0}
+    - target: {fileID: 180746, guid: 37fa2f913f396f54ab848647f03c6a61, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 434824, guid: 37fa2f913f396f54ab848647f03c6a61, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5682,6 +5822,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Shelf_02
       objectReference: {fileID: 0}
+    - target: {fileID: 176844, guid: 7c1725d03e832954ca3901cb5c564ec3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 420892, guid: 7c1725d03e832954ca3901cb5c564ec3, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6.6963773
@@ -5772,6 +5916,10 @@ PrefabInstance:
     - target: {fileID: 127272, guid: f4e23b09ec124b14c8528bd22c908252, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Crate_02
+      objectReference: {fileID: 0}
+    - target: {fileID: 127272, guid: f4e23b09ec124b14c8528bd22c908252, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 441978, guid: f4e23b09ec124b14c8528bd22c908252, type: 3}
       propertyPath: m_LocalScale.x
@@ -6190,6 +6338,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_PoolTable_Damaged
       objectReference: {fileID: 0}
+    - target: {fileID: 101848, guid: e2e34b10560fc124b888ae268e92eb0e, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 415298, guid: e2e34b10560fc124b888ae268e92eb0e, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.5
@@ -6358,6 +6510,10 @@ PrefabInstance:
     - target: {fileID: 176844, guid: 7c1725d03e832954ca3901cb5c564ec3, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Shelf_02 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 176844, guid: 7c1725d03e832954ca3901cb5c564ec3, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 420892, guid: 7c1725d03e832954ca3901cb5c564ec3, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6719,6 +6875,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Shelf_Isle_01
       objectReference: {fileID: 0}
+    - target: {fileID: 161648, guid: 008d39dc1b4a7a342a0ee32d74ca4580, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 437720, guid: 008d39dc1b4a7a342a0ee32d74ca4580, type: 3}
       propertyPath: m_LocalPosition.x
       value: -6.3399715
@@ -6995,6 +7155,10 @@ PrefabInstance:
     - target: {fileID: 108866, guid: e69162078b082af498ba338fdcc18c91, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Computer_Broken (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 108866, guid: e69162078b082af498ba338fdcc18c91, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 471428, guid: e69162078b082af498ba338fdcc18c91, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7472,6 +7636,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_BookShelf_Large
       objectReference: {fileID: 0}
+    - target: {fileID: 105046, guid: 19024acd4b5db4248a118c099f8762d4, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 497790, guid: 19024acd4b5db4248a118c099f8762d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: 24.218674
@@ -7654,6 +7822,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 9085203836075693812}
     m_Modifications:
+    - target: {fileID: 1770371982547471859, guid: 900432286b70dd3448b0884c911e1f6d, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 3881695478753448996, guid: 900432286b70dd3448b0884c911e1f6d, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -7713,6 +7885,10 @@ PrefabInstance:
     - target: {fileID: 4509613768403488414, guid: 900432286b70dd3448b0884c911e1f6d, type: 3}
       propertyPath: m_Name
       value: (Prb)ConferenceTable
+      objectReference: {fileID: 0}
+    - target: {fileID: 4509613768403488414, guid: 900432286b70dd3448b0884c911e1f6d, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7797,6 +7973,10 @@ PrefabInstance:
     - target: {fileID: 125616, guid: 065fddb3f61bc5e46bd7a271a30df72d, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Cupboard_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 125616, guid: 065fddb3f61bc5e46bd7a271a30df72d, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 457226, guid: 065fddb3f61bc5e46bd7a271a30df72d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7922,6 +8102,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Shifting_Table_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1986943805273180, guid: 8ab5a02e22c07044fbc74031e43938ce, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4645192508460248, guid: 8ab5a02e22c07044fbc74031e43938ce, type: 3}
       propertyPath: m_LocalScale.x
       value: 3
@@ -8030,6 +8214,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_CarboardBox_01 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 190214, guid: 19750885284d69344a35d6aac8aa99d1, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 478962, guid: 19750885284d69344a35d6aac8aa99d1, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.5
@@ -8136,6 +8324,10 @@ PrefabInstance:
     - target: {fileID: 107582, guid: ce9d8a0db4b2a4b40adb8c2f7def50ed, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Bin
+      objectReference: {fileID: 0}
+    - target: {fileID: 107582, guid: ce9d8a0db4b2a4b40adb8c2f7def50ed, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 492400, guid: ce9d8a0db4b2a4b40adb8c2f7def50ed, type: 3}
       propertyPath: m_LocalScale.x
@@ -8492,6 +8684,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Cupboard_01 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 125616, guid: 065fddb3f61bc5e46bd7a271a30df72d, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 457226, guid: 065fddb3f61bc5e46bd7a271a30df72d, type: 3}
       propertyPath: m_LocalPosition.x
       value: -11.917237
@@ -8612,9 +8808,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 9085203836075693812}
     m_Modifications:
+    - target: {fileID: 4355470243685451542, guid: b235c805f008f6f4da469f7364846b10, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4869539996879210257, guid: b235c805f008f6f4da469f7364846b10, type: 3}
       propertyPath: m_Name
       value: (Prb)CoffeTable
+      objectReference: {fileID: 0}
+    - target: {fileID: 4869539996879210257, guid: b235c805f008f6f4da469f7364846b10, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 5251131741874855339, guid: b235c805f008f6f4da469f7364846b10, type: 3}
       propertyPath: m_LocalScale.x
@@ -8909,6 +9113,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Lockers_01 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 125296, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 467972, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
       propertyPath: m_LocalPosition.x
       value: -24.505
@@ -8999,6 +9207,10 @@ PrefabInstance:
     - target: {fileID: 108866, guid: e69162078b082af498ba338fdcc18c91, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Computer_Broken (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 108866, guid: e69162078b082af498ba338fdcc18c91, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 471428, guid: e69162078b082af498ba338fdcc18c91, type: 3}
       propertyPath: m_LocalPosition.x
