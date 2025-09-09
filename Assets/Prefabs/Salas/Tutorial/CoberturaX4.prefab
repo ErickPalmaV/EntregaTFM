@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3871015544288093317}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: CoberturaX4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -46,6 +46,14 @@ PrefabInstance:
     - target: {fileID: 5287990019029675382, guid: 175e1ec7d4b0abb4eb00049d8960732f, type: 3}
       propertyPath: m_Name
       value: Cobertura (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5287990019029675382, guid: 175e1ec7d4b0abb4eb00049d8960732f, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 5521304531483947064, guid: 175e1ec7d4b0abb4eb00049d8960732f, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 6106364311720394435, guid: 175e1ec7d4b0abb4eb00049d8960732f, type: 3}
       propertyPath: m_LocalPosition.x
@@ -109,6 +117,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cobertura (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 5287990019029675382, guid: 175e1ec7d4b0abb4eb00049d8960732f, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 5521304531483947064, guid: 175e1ec7d4b0abb4eb00049d8960732f, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 6106364311720394435, guid: 175e1ec7d4b0abb4eb00049d8960732f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 98.65
@@ -171,6 +187,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cobertura (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 5287990019029675382, guid: 175e1ec7d4b0abb4eb00049d8960732f, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 5521304531483947064, guid: 175e1ec7d4b0abb4eb00049d8960732f, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 6106364311720394435, guid: 175e1ec7d4b0abb4eb00049d8960732f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 98.65
@@ -232,6 +256,14 @@ PrefabInstance:
     - target: {fileID: 5287990019029675382, guid: 175e1ec7d4b0abb4eb00049d8960732f, type: 3}
       propertyPath: m_Name
       value: Cobertura
+      objectReference: {fileID: 0}
+    - target: {fileID: 5287990019029675382, guid: 175e1ec7d4b0abb4eb00049d8960732f, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 5521304531483947064, guid: 175e1ec7d4b0abb4eb00049d8960732f, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 6106364311720394435, guid: 175e1ec7d4b0abb4eb00049d8960732f, type: 3}
       propertyPath: m_LocalPosition.x
