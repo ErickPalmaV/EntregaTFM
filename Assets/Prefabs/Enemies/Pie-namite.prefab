@@ -273,8 +273,10 @@ MonoBehaviour:
   weapon: {fileID: 0}
   EnemyData: {fileID: 11400000, guid: 8e9b43c3945ccc541a1ceb7c8cd1febb, type: 2}
   animator: {fileID: 682457621586690494}
-  explosionRadius: 3
-  longJumpForce: 7
+  explosionRadius: 7
+  longJumpForce: 9
+  longJumpAngle: 0.5
+  explosionFX: {fileID: 2960750169179874929, guid: 02f2a9c2be4578242b8380bdf3772bad, type: 3}
 --- !u!1001 &4029519972978762529
 PrefabInstance:
   m_ObjectHideFlags: 0

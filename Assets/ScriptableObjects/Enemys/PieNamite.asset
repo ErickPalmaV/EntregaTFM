@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   maxHealth: 7
   movementSpeed: 5
-  stopDistance: 8
+  stopDistance: 9
   collisionDamage: 20
   obstacleMask:
     serializedVersion: 2

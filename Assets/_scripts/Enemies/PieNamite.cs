@@ -13,6 +13,12 @@ namespace Enemy
 
         [Header("Configurar estado: Salto Largo")]
         [SerializeField] private float longJumpForce;
+        
+        [Header("Configurar estado: Salto Angle")]
+        [SerializeField] private float longJumpAngle;
+
+        [Header("Configurar FX: Explosión")] 
+        [SerializeField] private GameObject explosionFX;
 
         // Maquina de estados
         public StateMachine<PieNamite> StateMachine { get; private set; }
@@ -24,6 +30,7 @@ namespace Enemy
         // Variables
         public float ExplosionRadius { get => explosionRadius; }
         public int ExplosionDamage { get => EnemyData.collisionDamage; }
+        public GameObject ExplosionFX { get => explosionFX; }
 
         protected override void Awake()
         {
@@ -93,7 +100,8 @@ namespace Enemy
             if (TryGetComponent<Rigidbody>(out var rb))
             {
                 rb.linearVelocity = Vector3.zero;
-                rb.AddForce((direction + Vector3.up) * longJumpForce, ForceMode.VelocityChange);
+                Vector3 jumpDir = direction + Vector3.up * longJumpAngle;
+                rb.AddForce((jumpDir.normalized) * longJumpForce, ForceMode.VelocityChange);
             }
         }
 
