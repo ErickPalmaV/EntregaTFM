@@ -23,7 +23,7 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private AudioClip dashSound;
     [SerializeField] private AudioClip collectSound;
     [SerializeField] private AudioClip explosionSound;
-    [SerializeField] private AudioClip messageSound, magicSound, pressButton, coinSound, healSound, pickUpWeaponExplosive;
+    [SerializeField] private AudioClip messageSound, magicSound, pressButton, coinSound, healSound, pickUpWeaponExplosive, clickUISound;
     [SerializeField] private AudioClip[] stepsSounds;
     [SerializeField] private AudioClip[] revolverShotSounds;
     [SerializeField] private AudioClip[] rifleShotSounds;
@@ -95,6 +95,7 @@ public class SoundManager : MonoBehaviour
     public void PlayCoinSound() => PlaySFX(coinSound);
     public void PlayHeal() => PlaySFX(healSound);
     public void PlayPickUpWeaponExplosive() => PlaySFX(pickUpWeaponExplosive);
+    public void PlayClickUI() => PlaySFX(clickUISound);
 
 
     // Método para reproducir sonidos aleatorios de un array

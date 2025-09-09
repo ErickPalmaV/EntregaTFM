@@ -1,4 +1,5 @@
 using _scripts.Player;
+using _scripts.UI;
 using _scripts.Weapons;
 using Enemy;
 using System;
@@ -15,9 +16,13 @@ public class SO_GameManager : ScriptableObject
     [NonSerialized]
     private int coinsCollected=0;
     public string [] scenesToLoad;
+    [SerializeField]
+    private InventorySystem inventorySystem;
+    
 
     public int CoinsCollected { get => coinsCollected; set => coinsCollected = value; }
     public string[] ScenesToLoad { get => scenesToLoad; set => scenesToLoad = value; }
+    public InventorySystem InventorySystem { get => inventorySystem; set => inventorySystem = value; }
 
     //Events
     public event Action<int, Transform> OnPlayerHit;
@@ -121,6 +126,7 @@ public class SO_GameManager : ScriptableObject
                 PlayerCanShoot(false);
                 ShowMessage(item.NameItem, item.DescriptionItem, item.SpriteItem);
                 SoundManager.Instance.PlayCollectSound();
+                inventorySystem.AddItem(item);
                 break;
             case TypeItem.Health:
                 player.TakeHeal(item.ValueItem);
@@ -135,6 +141,7 @@ public class SO_GameManager : ScriptableObject
             case TypeItem.Weapon:
                 player.SetWeapon(item.PrefabItem);
                 SoundManager.Instance.PlayPickUpWeaponExplosive();
+                inventorySystem.AddItem(item);
                 break;
         }
     }

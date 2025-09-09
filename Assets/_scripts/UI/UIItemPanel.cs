@@ -37,6 +37,19 @@ namespace _scripts.UI
 
         }
 
+        public void ClearItemPanel()
+        {
+            itemName.text = "";
+            itemImg.sprite = null;
+            itemDescription.text = "";
+
+            for (int i = 0; i < itemParameters.Length; i++)
+            {
+                itemParameters[i].FeatureName.text = "";
+                itemParameters[i].FeatureDesc.text = "";
+            }
+        }
+
     }
 }
 
