@@ -566,7 +566,7 @@ MonoBehaviour:
   collectSound: {fileID: 8300000, guid: 4daea48b2f6e85341a6f84e7e81e42c8, type: 3}
   explosionSound: {fileID: 8300000, guid: e0da646b05cbafc488293035cff97d80, type: 3}
   messageSound: {fileID: 8300000, guid: 2ed7f21ef86032c438d73da72c0f09f8, type: 3}
-  magicSound: {fileID: 8300000, guid: 0d3052a05cd7e7a4abe5d27b8d9c7f03, type: 3}
+  magicSound: {fileID: 8300000, guid: 0751a4c65c824c04db34301bd4daeba7, type: 3}
   pressButton: {fileID: 8300000, guid: c1e32eb31e3d2fc47b23b0cf06f84aa5, type: 3}
   coinSound: {fileID: 8300000, guid: 35b5a26c41a91b74594f1cbb8bb6df9a, type: 3}
   healSound: {fileID: 8300000, guid: c6d860fe86cd9d544bc275ecf1622407, type: 3}
@@ -1694,7 +1694,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4063358405549639, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 449.47125
+      value: 449.65445
       objectReference: {fileID: 0}
     - target: {fileID: 72822401781548310, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchorMax.y

@@ -301,6 +301,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Barricade_Sand_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1172479987788564, guid: c045d8e313a8e304f846177d95269414, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4833468818274898, guid: c045d8e313a8e304f846177d95269414, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.5

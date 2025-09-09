@@ -259,7 +259,7 @@ GameObject:
   - component: {fileID: 1558879671285957313}
   - component: {fileID: 1504292774643411730}
   - component: {fileID: 8173251769842296840}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Sur
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -640,7 +640,7 @@ GameObject:
   - component: {fileID: 6615726556979696314}
   - component: {fileID: 4610418374462659692}
   - component: {fileID: 499773786389069497}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Oeste
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -748,7 +748,7 @@ GameObject:
   - component: {fileID: 6665658702248119752}
   - component: {fileID: 5401451242003440704}
   - component: {fileID: 183478794927015593}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Este
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -965,7 +965,7 @@ GameObject:
   - component: {fileID: 7326889197186322514}
   - component: {fileID: 4573813889050214209}
   - component: {fileID: 3070222921221503227}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Norte 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1182,7 +1182,7 @@ GameObject:
   - component: {fileID: 531696995010965508}
   - component: {fileID: 1484262562852003107}
   - component: {fileID: 6658753485205781466}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Sur
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1290,7 +1290,7 @@ GameObject:
   - component: {fileID: 5277114739719194380}
   - component: {fileID: 171676882064462345}
   - component: {fileID: 6490765289467584589}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Norte
   m_TagString: Untagged
   m_Icon: {fileID: 0}

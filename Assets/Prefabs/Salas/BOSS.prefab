@@ -121,7 +121,7 @@ GameObject:
   - component: {fileID: 1217933338503575495}
   - component: {fileID: 7895122623997850517}
   - component: {fileID: 7130409187432213686}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Sur
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -229,7 +229,7 @@ GameObject:
   - component: {fileID: 4221644072427556674}
   - component: {fileID: 6027167718759996117}
   - component: {fileID: 6245871362779318497}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Oeste
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -446,7 +446,7 @@ GameObject:
   - component: {fileID: 1399842555422708740}
   - component: {fileID: 587132303995482842}
   - component: {fileID: 4986072364329597171}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Norte
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -662,7 +662,7 @@ GameObject:
   - component: {fileID: 5346122328681026882}
   - component: {fileID: 7847109827724682768}
   - component: {fileID: 4655655295664079751}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Fondo Escenario
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -770,7 +770,7 @@ GameObject:
   - component: {fileID: 6864261209884407182}
   - component: {fileID: 7054721562509690048}
   - component: {fileID: 8876543186196595025}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Sur 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1295,7 +1295,7 @@ GameObject:
   - component: {fileID: 2004621722081054647}
   - component: {fileID: 3486669032930200338}
   - component: {fileID: 3506800055255078983}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Pared Este
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1402,6 +1402,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (69)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -1833,6 +1837,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (28)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -2077,6 +2085,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_CarboardBox_01
       objectReference: {fileID: 0}
+    - target: {fileID: 190214, guid: 19750885284d69344a35d6aac8aa99d1, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 478962, guid: 19750885284d69344a35d6aac8aa99d1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.8906102
@@ -2240,6 +2252,14 @@ PrefabInstance:
     - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
       propertyPath: m_Name
       value: Camara (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7943872976547775982, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2699,6 +2719,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (66)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -2864,6 +2888,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -3075,6 +3103,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Camara (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7943872976547775982, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3096,6 +3132,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -3201,6 +3241,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Light_Portable_01 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 1072707556556728, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1113491316714104, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1850129892943746, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalPosition.x
       value: 9.158
@@ -3240,6 +3292,10 @@ PrefabInstance:
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4599467235144522918, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3308,6 +3364,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Camara (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7943872976547775982, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3329,6 +3393,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (20)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -3434,6 +3502,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (53)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -3538,6 +3610,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (21)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -3641,6 +3717,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (15)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -4198,6 +4278,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Couch_Damaged_01
       objectReference: {fileID: 0}
+    - target: {fileID: 175986, guid: 49df441e268d265429f567f363723b14, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 442904, guid: 49df441e268d265429f567f363723b14, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -4305,6 +4389,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (27)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -4409,6 +4497,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_BookShelf_Large
       objectReference: {fileID: 0}
+    - target: {fileID: 105046, guid: 19024acd4b5db4248a118c099f8762d4, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 497790, guid: 19024acd4b5db4248a118c099f8762d4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -23.961483
@@ -4500,6 +4592,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Lockers_01
       objectReference: {fileID: 0}
+    - target: {fileID: 125296, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 467972, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
       propertyPath: m_LocalPosition.x
       value: 19.53727
@@ -4590,6 +4686,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (44)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -4757,6 +4857,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (61)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -4860,6 +4964,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (24)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -5042,6 +5150,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -5415,6 +5527,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (40)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -5800,6 +5916,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (56)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -5904,6 +6024,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (16)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -6007,6 +6131,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (48)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -6330,6 +6458,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (57)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -6433,6 +6565,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (62)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -6802,6 +6938,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (39)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -7062,6 +7202,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (51)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -7227,6 +7371,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (12)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -7870,6 +8018,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Camara (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7943872976547775982, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7969,6 +8125,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (65)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -8073,6 +8233,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (71)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -8218,6 +8382,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Camara (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7943872976547775982, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8239,6 +8411,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (22)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -8343,6 +8519,10 @@ PrefabInstance:
     - target: {fileID: 125296, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Lockers_01 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 125296, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 467972, guid: 66489db18460ef146b88eea7d2743f1e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -8616,6 +8796,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (37)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -8719,6 +8903,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (33)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -9030,6 +9218,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (43)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -9133,6 +9325,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -9378,6 +9574,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (45)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -9481,6 +9681,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (52)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -9726,6 +9930,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Lockers_02 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 150082, guid: 6666ece640f7bac46ac9d6a15d0ae831, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 410136, guid: 6666ece640f7bac46ac9d6a15d0ae831, type: 3}
       propertyPath: m_LocalPosition.x
       value: 16.466164
@@ -9957,6 +10165,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -10122,6 +10334,10 @@ PrefabInstance:
     - target: {fileID: 1129599412911710, guid: 49565edfcce1e66479a3efcc2553545e, type: 3}
       propertyPath: m_Name
       value: SM_Prop_CardboardBox_Stack_02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1129599412911710, guid: 49565edfcce1e66479a3efcc2553545e, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4550112508632018, guid: 49565edfcce1e66479a3efcc2553545e, type: 3}
       propertyPath: m_LocalScale.x
@@ -10308,6 +10524,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -10631,6 +10851,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (49)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -10735,6 +10959,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (19)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -10838,6 +11066,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (34)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -11005,6 +11237,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -11108,6 +11344,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (67)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -11352,6 +11592,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (60)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -11741,6 +11985,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (58)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -11845,6 +12093,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Light_Portable_01 (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 1072707556556728, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1113491316714104, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1850129892943746, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalPosition.x
       value: -34.776184
@@ -11885,6 +12145,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
+    - target: {fileID: 4599467235144522918, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11906,6 +12170,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -12011,6 +12279,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (35)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -12115,6 +12387,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (31)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -12218,6 +12494,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (54)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -12478,6 +12758,10 @@ PrefabInstance:
     - target: {fileID: 190214, guid: 19750885284d69344a35d6aac8aa99d1, type: 3}
       propertyPath: m_Name
       value: AI_Prop_CarboardBox_01 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 190214, guid: 19750885284d69344a35d6aac8aa99d1, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 478962, guid: 19750885284d69344a35d6aac8aa99d1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -12743,6 +13027,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Lockers_02
       objectReference: {fileID: 0}
+    - target: {fileID: 150082, guid: 6666ece640f7bac46ac9d6a15d0ae831, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 410136, guid: 6666ece640f7bac46ac9d6a15d0ae831, type: 3}
       propertyPath: m_LocalPosition.x
       value: 22.608376
@@ -12833,6 +13121,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (23)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -13250,6 +13542,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_CardboardBox_Stack_02 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 1129599412911710, guid: 49565edfcce1e66479a3efcc2553545e, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4550112508632018, guid: 49565edfcce1e66479a3efcc2553545e, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.5
@@ -13576,6 +13872,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_CarboardBox_01 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 190214, guid: 19750885284d69344a35d6aac8aa99d1, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 478962, guid: 19750885284d69344a35d6aac8aa99d1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.59061
@@ -13637,6 +13937,10 @@ PrefabInstance:
     - target: {fileID: 125302, guid: f5150a28766f9964cad5ec5a4be8c06a, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Freezer
+      objectReference: {fileID: 0}
+    - target: {fileID: 125302, guid: f5150a28766f9964cad5ec5a4be8c06a, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 448752, guid: f5150a28766f9964cad5ec5a4be8c06a, type: 3}
       propertyPath: m_LocalPosition.x
@@ -14087,6 +14391,10 @@ PrefabInstance:
     - target: {fileID: 180336, guid: 72e60cad89e18744cb3bd01d78d14559, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Table_02_Broken
+      objectReference: {fileID: 0}
+    - target: {fileID: 180336, guid: 72e60cad89e18744cb3bd01d78d14559, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 406188, guid: 72e60cad89e18744cb3bd01d78d14559, type: 3}
       propertyPath: m_LocalPosition.x
@@ -14554,6 +14862,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_CarboardBox_01 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 190214, guid: 19750885284d69344a35d6aac8aa99d1, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 478962, guid: 19750885284d69344a35d6aac8aa99d1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.27
@@ -14615,6 +14927,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (64)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -14719,6 +15035,10 @@ PrefabInstance:
     - target: {fileID: 189646, guid: 52504faff829d8344aeec6b25aed49fd, type: 3}
       propertyPath: m_Name
       value: AI_Prop_BookShelf_Wide
+      objectReference: {fileID: 0}
+    - target: {fileID: 189646, guid: 52504faff829d8344aeec6b25aed49fd, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 432180, guid: 52504faff829d8344aeec6b25aed49fd, type: 3}
       propertyPath: m_LocalScale.x
@@ -15459,6 +15779,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Camara
       objectReference: {fileID: 0}
+    - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7943872976547775982, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15677,6 +16005,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Camara (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7943872976547775982, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15698,6 +16034,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -16255,6 +16595,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Light_Portable_01 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1072707556556728, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1113491316714104, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1850129892943746, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalPosition.x
       value: -6.418379
@@ -16294,6 +16646,10 @@ PrefabInstance:
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4599467235144522918, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -16345,6 +16701,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (41)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -16450,6 +16810,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Light_Portable_01 (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 1072707556556728, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1113491316714104, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1850129892943746, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalPosition.x
       value: -32.824463
@@ -16489,6 +16861,10 @@ PrefabInstance:
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4599467235144522918, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -16860,6 +17236,14 @@ PrefabInstance:
     - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
       propertyPath: m_Name
       value: Camara (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7943872976547775982, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -17603,6 +17987,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Light_Portable_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1072707556556728, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1113491316714104, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1850129892943746, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalPosition.x
       value: -8.997247
@@ -17642,6 +18038,10 @@ PrefabInstance:
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4599467235144522918, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -17810,6 +18210,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (14)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -17992,6 +18396,10 @@ PrefabInstance:
     - target: {fileID: 118886, guid: 236f1e6af674e2347be231b3ad304302, type: 3}
       propertyPath: m_Name
       value: AI_Prop_Table_01_Broken
+      objectReference: {fileID: 0}
+    - target: {fileID: 118886, guid: 236f1e6af674e2347be231b3ad304302, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 416904, guid: 236f1e6af674e2347be231b3ad304302, type: 3}
       propertyPath: m_LocalPosition.x
@@ -18228,6 +18636,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (26)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -18356,6 +18768,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.y
       value: 90
       objectReference: {fileID: 0}
+    - target: {fileID: 1645528516090194743, guid: 135f561a417209449aa3f0e15225613e, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 2792708387186124762, guid: 135f561a417209449aa3f0e15225613e, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -18415,6 +18831,10 @@ PrefabInstance:
     - target: {fileID: 3281542857924279648, guid: 135f561a417209449aa3f0e15225613e, type: 3}
       propertyPath: m_Name
       value: (Prb)WaterDispenser
+      objectReference: {fileID: 0}
+    - target: {fileID: 3281542857924279648, guid: 135f561a417209449aa3f0e15225613e, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -18515,6 +18935,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -18682,6 +19106,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (59)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -18785,6 +19213,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (63)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -18952,6 +19384,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (29)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -19118,6 +19554,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (18)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -19222,6 +19662,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Light_Portable_01 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 1072707556556728, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1113491316714104, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1850129892943746, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6.23
@@ -19261,6 +19713,10 @@ PrefabInstance:
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4599467235144522918, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -19609,6 +20065,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Guns_Cabinet_03
       objectReference: {fileID: 0}
+    - target: {fileID: 133994, guid: 26ce4f2456ec5a54b869bf2d6a348785, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 447598, guid: 26ce4f2456ec5a54b869bf2d6a348785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -9.520223
@@ -19777,6 +20237,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (50)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -19959,6 +20423,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -20344,6 +20812,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_CardboardBox_Open_01 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1460038853053636, guid: e53d5759bb2d11444a97c0beaf38e6b0, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4637774386674642, guid: e53d5759bb2d11444a97c0beaf38e6b0, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.5
@@ -20463,6 +20935,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Camara (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7943872976547775982, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -20484,6 +20964,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (47)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -20667,6 +21151,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (11)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -20770,6 +21258,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (30)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -20953,6 +21445,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Light_Portable_01 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 1072707556556728, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1113491316714104, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1850129892943746, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalPosition.x
       value: -33.983574
@@ -20992,6 +21496,10 @@ PrefabInstance:
     - target: {fileID: 4076868869643384, guid: 799067640f582a34691053ab47997777, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4599467235144522918, guid: 799067640f582a34691053ab47997777, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -21217,6 +21725,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_Bar_Shelf
       objectReference: {fileID: 0}
+    - target: {fileID: 194138, guid: 935d7f086ca803d4991e4a155db04d2f, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 420972, guid: 935d7f086ca803d4991e4a155db04d2f, type: 3}
       propertyPath: m_LocalScale.y
       value: 0.88770974
@@ -21282,6 +21794,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (68)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -21651,6 +22167,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (70)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -22005,6 +22525,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Camara (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 6947379624574506452, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7943872976547775982, guid: 8c06aa63e6c571842a746998d33c80a3, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -22026,6 +22554,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (25)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -22193,6 +22725,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_CardboardBox_Open_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1460038853053636, guid: e53d5759bb2d11444a97c0beaf38e6b0, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4637774386674642, guid: e53d5759bb2d11444a97c0beaf38e6b0, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.5
@@ -22271,6 +22807,10 @@ PrefabInstance:
     - target: {fileID: 1129599412911710, guid: 49565edfcce1e66479a3efcc2553545e, type: 3}
       propertyPath: m_Name
       value: SM_Prop_CardboardBox_Stack_02 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1129599412911710, guid: 49565edfcce1e66479a3efcc2553545e, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4550112508632018, guid: 49565edfcce1e66479a3efcc2553545e, type: 3}
       propertyPath: m_LocalScale.x
@@ -22458,6 +22998,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (17)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -22562,6 +23106,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (36)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -22665,6 +23213,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (38)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -22989,6 +23541,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (42)
       objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -23233,6 +23789,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (32)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -23555,6 +24115,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (13)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -23894,6 +24458,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AI_Prop_CarboardBox_01 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 190214, guid: 19750885284d69344a35d6aac8aa99d1, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 478962, guid: 19750885284d69344a35d6aac8aa99d1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.8200338
@@ -23955,6 +24523,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (46)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
@@ -24121,6 +24693,10 @@ PrefabInstance:
     - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Chair_01 (55)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505378108856602, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4747644636838010, guid: 85d7958f658981e49b5d74bbb73c6f07, type: 3}
       propertyPath: m_LocalScale.x
