@@ -63,9 +63,13 @@ public class SO_GameManager : ScriptableObject
         }
 
         //Set explosives
-        if (player != null)
+        if (player != null )
         {
-            SetSecondaryWeapons(player.GetComponent<ExplosiveManager>().Explosives.ToList());
+            ExplosiveManager explosiveManager = player.GetComponent<ExplosiveManager>();
+            if (explosiveManager != null && explosiveManager.Explosives != null)
+            {
+                SetSecondaryWeapons(player.GetComponent<ExplosiveManager>().Explosives.ToList());
+            }
 
             switch (arg0.name)
             {

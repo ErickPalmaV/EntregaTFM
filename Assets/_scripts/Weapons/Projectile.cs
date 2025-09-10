@@ -49,7 +49,7 @@ namespace _scripts.Weapons
             {
                 try
                 {
-                    if (!other.gameObject.CompareTag(tagOrigin))
+                    if (tagOrigin != null && !other.gameObject.CompareTag(tagOrigin))
                     {
                         damageable.TakeDamage(projectileData.damage);
                     }
