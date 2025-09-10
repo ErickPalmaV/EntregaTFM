@@ -221,7 +221,6 @@ GameObject:
   - component: {fileID: 330585547}
   - component: {fileID: 330585548}
   - component: {fileID: 330585549}
-  - component: {fileID: 330585550}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -401,103 +400,6 @@ MonoBehaviour:
   targetOffset: {x: 0, y: 0.3, z: 0}
   fadeAlpha: 0.3
   fadeSpeed: 8
---- !u!82 &330585550
-AudioSource:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 330585543}
-  m_Enabled: 1
-  serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: c429d9769fe75b044875f3a310aaec8e, type: 3}
-  m_Resource: {fileID: 8300000, guid: c429d9769fe75b044875f3a310aaec8e, type: 3}
-  m_PlayOnAwake: 1
-  m_Volume: 0.1
-  m_Pitch: 1
-  Loop: 1
-  Mute: 0
-  Spatialize: 0
-  SpatializePostEffects: 0
-  Priority: 128
-  DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
-  Pan2D: 0
-  rolloffMode: 0
-  BypassEffects: 0
-  BypassListenerEffects: 0
-  BypassReverbZones: 0
-  rolloffCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 1
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  panLevelCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  spreadCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  reverbZoneMixCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
 --- !u!114 &401953678 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3474059560219615161, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
@@ -561,10 +463,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   audioSourcePrefab: {fileID: 3282716988134646609, guid: d7889cad1ef43414694d97c040478c24, type: 3}
+  backGroundPrefab: {fileID: 3282716988134646609, guid: 0e82fb4d306beb94d8081ed37f00ff31, type: 3}
   poolSize: 10
   dashSound: {fileID: 8300000, guid: f3bcff171ce204b41952d2c1529389ac, type: 3}
   collectSound: {fileID: 8300000, guid: 4daea48b2f6e85341a6f84e7e81e42c8, type: 3}
   explosionSound: {fileID: 8300000, guid: e0da646b05cbafc488293035cff97d80, type: 3}
+  winSound: {fileID: 8300000, guid: ecdf22f5db91c2c4aafff50d4f7dd621, type: 3}
+  combatSong: {fileID: 8300000, guid: 51fe8ef8f8aa74b4eaa2da8d27d7b398, type: 3}
   messageSound: {fileID: 8300000, guid: 2ed7f21ef86032c438d73da72c0f09f8, type: 3}
   magicSound: {fileID: 8300000, guid: 0751a4c65c824c04db34301bd4daeba7, type: 3}
   pressButton: {fileID: 8300000, guid: c1e32eb31e3d2fc47b23b0cf06f84aa5, type: 3}
@@ -646,6 +551,17 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 685504ad91c74f24ca04e3fbc22237d6, type: 3}
   - {fileID: 8300000, guid: 7e2805042bea1c24f84e5b988332b183, type: 3}
   - {fileID: 8300000, guid: d9c3d8ba544a832409b1ecc7d6651764, type: 3}
+  backgrounSongs:
+  - {fileID: 8300000, guid: b9b26e6cac73a624683480a4db9b6672, type: 3}
+  - {fileID: 8300000, guid: 1b3c51ebf2d4eab4a8cf1f9f531c383e, type: 3}
+  - {fileID: 8300000, guid: 38083e7458f277c478691b4cde0ff2db, type: 3}
+  - {fileID: 8300000, guid: 18f788f6b56cf794c83d4bb654f448cd, type: 3}
+  - {fileID: 8300000, guid: b4ffd327d8b72a24ca08f938eb2d5744, type: 3}
+  - {fileID: 8300000, guid: db44a1c499e358943884adbdaf448ef3, type: 3}
+  - {fileID: 8300000, guid: ccedd81fe16a8414788fe396bf68943a, type: 3}
+  - {fileID: 8300000, guid: 78a0963d67950904aaa6d3c805f24fba, type: 3}
+  - {fileID: 8300000, guid: 2bf11b3b55124d145a021d8a03975858, type: 3}
+  - {fileID: 8300000, guid: 5d554ae83c363744a861a432ff840e43, type: 3}
 --- !u!4 &546516931
 Transform:
   m_ObjectHideFlags: 0
@@ -1566,7 +1482,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4063358405549639, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 449.4712
+      value: 449.47125
       objectReference: {fileID: 0}
     - target: {fileID: 72822401781548310, guid: d1f5f8f6a77198c4f95d34ef1e0cea6e, type: 3}
       propertyPath: m_AnchorMax.y
