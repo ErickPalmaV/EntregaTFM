@@ -1173,7 +1173,7 @@ GameObject:
   - component: {fileID: 3484361793723317071}
   - component: {fileID: 4824535188801587827}
   - component: {fileID: 3557164690752920407}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Puerta ESte
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1694,6 +1694,7 @@ MonoBehaviour:
   OnCombatFinished:
     m_PersistentCalls:
       m_Calls: []
+  combateActivo: 0
 --- !u!1 &3875802339713567203
 GameObject:
   m_ObjectHideFlags: 0
@@ -1987,7 +1988,7 @@ GameObject:
   - component: {fileID: 4424642092262733637}
   - component: {fileID: 6140162986836816228}
   - component: {fileID: 6588015768923989208}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Puerta Sur
   m_TagString: Untagged
   m_Icon: {fileID: 0}

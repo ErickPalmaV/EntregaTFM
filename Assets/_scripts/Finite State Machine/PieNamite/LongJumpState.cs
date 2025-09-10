@@ -6,7 +6,7 @@ namespace FSM_PieNamite
 {
     public class LongJumpState : State<PieNamite>
     {
-        private readonly float timeToAttack = 1.5f;
+        private readonly float timeToAttack = 1f;
         private float timer = 0f;
 
         public LongJumpState(PieNamite enemy, StateMachine<PieNamite> stateMachine) : base(enemy, stateMachine)

@@ -6,6 +6,7 @@ public class EnemyBomb : MonoBehaviour
     [SerializeField] private int damage;
     [SerializeField] private bool landMine;
     [SerializeField] private float lifeTime;
+    [SerializeField] private GameObject explotionVFX;
 
     private Rigidbody rb;
     float timer;
@@ -37,7 +38,7 @@ public class EnemyBomb : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Enemy"))
+        if (other.CompareTag("Enemy") || other.CompareTag("BossTrigger") || other.CompareTag("EnemyBomb"))
         {
             return;
         }
@@ -59,6 +60,8 @@ public class EnemyBomb : MonoBehaviour
 
     private void Explosion(Collider other)
     {
+        SoundManager.Instance.PlayExplosionSound();
+
         if (other.CompareTag("Player") && other.TryGetComponent<IDamageable>(out var damageable))
         {
             damageable.TakeDamage(damage);

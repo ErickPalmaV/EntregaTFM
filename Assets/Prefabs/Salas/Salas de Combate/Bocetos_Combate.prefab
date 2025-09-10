@@ -431,7 +431,7 @@ GameObject:
   - component: {fileID: 1392522587418871206}
   - component: {fileID: 5548399739117551103}
   - component: {fileID: 828181027296038141}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Puerta Sur
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -930,6 +930,7 @@ MonoBehaviour:
   OnCombatFinished:
     m_PersistentCalls:
       m_Calls: []
+  combateActivo: 0
 --- !u!1 &3817621346653384050
 GameObject:
   m_ObjectHideFlags: 0
@@ -2055,7 +2056,7 @@ GameObject:
   - component: {fileID: 5528262647845352100}
   - component: {fileID: 5002531537293719958}
   - component: {fileID: 3787069510454935360}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Puerta Norte
   m_TagString: Untagged
   m_Icon: {fileID: 0}

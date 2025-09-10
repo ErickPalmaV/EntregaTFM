@@ -19,15 +19,15 @@ namespace Enemy
         [SerializeField] private float explosionRadius;
 
         [Header("Configurar estado: Lanzar Bombas")]
-        [SerializeField] private Transform targetPositionToThrowBombs;
+        [SerializeField] private Vector3 targetPositionToThrowBombs;
         [SerializeField] private GameObject bombPrefab;
         [SerializeField] private float timeBetweenThrowBombs;
         [SerializeField] private float fastestSpeed;
         [SerializeField] private int bombsToThrow;
 
         [Header("Configurar estado: Lanzar Minas")]
+        [SerializeField] private Vector3 centerArea;
         [SerializeField] private GameObject minePrefab;
-        [SerializeField] private Transform centerArea;
         [SerializeField] private float longArea;
         [SerializeField] private float widthArea;
         [SerializeField] private int minesToThrow;
@@ -53,7 +53,7 @@ namespace Enemy
         public float RunAwaySpeed { get => runAwaySpeed; }
         public float ExplosionRadius { get => explosionRadius; }
         public int ExplosionDamage { get => EnemyData.collisionDamage; }
-        public Transform TargetPositionToThrowBombs { get => targetPositionToThrowBombs; }
+        public Vector3 TargetPositionToThrowBombs { get => targetPositionToThrowBombs; }
         public GameObject BombPrefab { get => bombPrefab; }
         public GameObject MinePrefab { get => minePrefab; }
         public int MinesToThrow { get => minesToThrow; }
@@ -187,9 +187,9 @@ namespace Enemy
             float offsetZ = Random.Range(-longArea / 2f, longArea / 2f);
 
             return new Vector3(
-                centerArea.position.x + offsetX,
-                centerArea.position.y,
-                centerArea.position.z + offsetZ
+                centerArea.x + offsetX,
+                centerArea.y,
+                centerArea.z + offsetZ
             );
         }
 

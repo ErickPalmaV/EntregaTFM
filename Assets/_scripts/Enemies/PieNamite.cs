@@ -17,7 +17,7 @@ namespace Enemy
         [Header("Configurar estado: Salto Angle")]
         [SerializeField] private float longJumpAngle;
 
-        [Header("Configurar FX: Explosión")] 
+        [Header("Configurar FX: Explosión")]
         [SerializeField] private GameObject explosionFX;
 
         // Maquina de estados
@@ -31,11 +31,13 @@ namespace Enemy
         public float ExplosionRadius { get => explosionRadius; }
         public int ExplosionDamage { get => EnemyData.collisionDamage; }
         public GameObject ExplosionFX { get => explosionFX; }
+        private Rigidbody rb;
 
         protected override void Awake()
         {
             base.Awake();
             navMeshAgent = GetComponent<NavMeshAgent>();
+            rb = GetComponent<Rigidbody>();
 
             StateMachine = new StateMachine<PieNamite>();
             ChaseState = new ChaseState(this, StateMachine);
@@ -97,8 +99,9 @@ namespace Enemy
             navMeshAgent.enabled = false;
             Vector3 direction = (player.transform.position - transform.position).normalized;
 
-            if (TryGetComponent<Rigidbody>(out var rb))
+            if (rb)
             {
+                rb.isKinematic = false;
                 rb.linearVelocity = Vector3.zero;
                 Vector3 jumpDir = direction + Vector3.up * longJumpAngle;
                 rb.AddForce((jumpDir.normalized) * longJumpForce, ForceMode.VelocityChange);

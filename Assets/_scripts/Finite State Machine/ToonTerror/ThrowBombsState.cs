@@ -19,7 +19,7 @@ namespace FSM_ToonTerror
         {
             enemy.EnableNavMeshAgent(true);
             enemy.SetNavMeshSpeed(enemy.GetFastestSpeed());
-            enemy.SetSetNavMeshDestination(enemy.TargetPositionToThrowBombs.position);
+            enemy.SetSetNavMeshDestination(enemy.TargetPositionToThrowBombs);
             enemy.ThrowBombsTimer = 0f;
             bombsThrown = 0;
             throwTimer = 0f;
@@ -77,11 +77,11 @@ namespace FSM_ToonTerror
             Vector3 targetPos = enemy.Player.position;
             targetPos.y -= 1f;
             Vector3 startPos = enemy.transform.position;
-            startPos.y += 1f;
+            startPos.y = 6f;
 
             Vector3 toTarget = targetPos - startPos;
             toTarget.y = 0f;
-            float distance = toTarget.magnitude;
+            float distance = toTarget.magnitude - 2.5f;
 
             float angleRad = launchAngle * Mathf.Deg2Rad;
             float gravity = Physics.gravity.y;

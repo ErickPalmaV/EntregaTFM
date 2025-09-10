@@ -554,7 +554,7 @@ GameObject:
   - component: {fileID: 7487511278166299850}
   - component: {fileID: 1847179218040901385}
   - component: {fileID: 7447188436412453192}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Puerta Sur
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -880,7 +880,7 @@ GameObject:
   - component: {fileID: 1323034153994258770}
   m_Layer: 0
   m_Name: BOSS
-  m_TagString: Untagged
+  m_TagString: BossTrigger
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1252,6 +1252,7 @@ MonoBehaviour:
   OnCombatFinished:
     m_PersistentCalls:
       m_Calls: []
+  combateActivo: 0
 --- !u!1 &6915374835652831262
 GameObject:
   m_ObjectHideFlags: 0

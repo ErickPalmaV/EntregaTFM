@@ -1,4 +1,5 @@
 using _scripts.Player;
+using _scripts.Systems;
 using UnityEngine;
 
 public class InkPuddle : MonoBehaviour
@@ -8,11 +9,9 @@ public class InkPuddle : MonoBehaviour
 
 	private void OnTriggerEnter(Collider other)
 	{
-		if(other.transform.root.TryGetComponent(out Main player))
+		if(other.CompareTag("Player") && other.TryGetComponent<IDamageable>(out var damageable))
 		{
-			if (player.DashCooldownTimer <= 0 || player.PlayerData.dashCooldown == player.DashCooldownTimer){
-				player.TakeDamage(damage);
-			}
+            damageable.TakeDamage(damage);
 		}
 	}
 }
