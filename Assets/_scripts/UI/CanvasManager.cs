@@ -137,8 +137,9 @@ namespace _scripts.UI
         {
             animHud = hud.GetComponent<Animator>();
 
-            if (SceneManager.GetActiveScene().buildIndex == 0 && SceneManager.GetActiveScene().name == uiNameScene)
-                ShowScreenByName("MainScreen");
+            //if (SceneManager.GetActiveScene().buildIndex == 0 && SceneManager.GetActiveScene().name == uiNameScene)
+            //if (SceneManager.GetActiveScene().name == uiNameScene)
+            //    ShowScreenByName("MainScreen");
         }
 
         //Functions to Events
@@ -338,6 +339,7 @@ namespace _scripts.UI
 
         public void ShowScreenByName(string name)
         {
+            Debug.LogWarning("ShowScreenByName: " + name);
             GameObject screen = screens.Find(x => x.gameObject.name.Contains(name));
             screen.SetActive(!screen.activeSelf);
             for (int i = 0; i < screens.Count; i++)
