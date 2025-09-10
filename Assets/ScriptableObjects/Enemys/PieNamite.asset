@@ -29,5 +29,6 @@ MonoBehaviour:
   dropItems:
   - {fileID: 7240301331422633498, guid: b7ce374d7a61f4040a84f353a509895a, type: 3}
   - {fileID: 5269211277175417013, guid: f448c18ecea23e6448f812de8202f831, type: 3}
+  - {fileID: 5269211277175417013, guid: 06adc8b4a7d8566409214b6e74915ee1, type: 3}
   dropChance: 0.5
   gameManager: {fileID: 11400000, guid: 31cf4871a3e707e46b1635468b4b4d30, type: 2}

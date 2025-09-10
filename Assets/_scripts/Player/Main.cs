@@ -6,6 +6,7 @@ using UnityEngine;
 using _scripts.Weapons;
 using NUnit.Framework;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine.Rendering;
 
 
@@ -123,7 +124,7 @@ namespace _scripts.Player
             if (canShoot)
             {
                 explosiveManager.CycleExplosives();
-                //gameManager.ChangeWeaponSecondary(explosiveManager.SerializedExplosivesData.GetComponent<Explosive>());
+                gameManager.SetSecondaryWeapons(explosiveManager.Explosives.ToList());
             }
         }
 
@@ -147,7 +148,7 @@ namespace _scripts.Player
                         explosiveScript.TagOrigin = gameObject.tag;
                         explosiveScript.Throw(worldPositionRaycast);
                         Debug.LogWarning("explosiveManager.SerializedExplosivesData.Count: " + explosiveManager.SerializedExplosivesData.Count);//
-                        gameManager.PlayerShootSecondary(explosiveManager.Explosives.Count);
+                        gameManager.SetSecondaryWeapons(explosiveManager.Explosives.ToList());
                         SoundManager.Instance.PlayThrow();
                     }
                 }
