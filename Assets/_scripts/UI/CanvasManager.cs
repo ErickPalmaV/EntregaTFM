@@ -141,15 +141,6 @@ namespace _scripts.UI
                 ShowScreenByName("MainScreen");
         }
 
-
-        private void Update()
-        {
-            if (Input.GetKeyDown(KeyCode.Z))
-            {
-                gameManager.SetPlayerValues();
-            }
-        }
-
         //Functions to Events
         private void PlayerHit(int value, Transform parent)
         {
@@ -370,9 +361,10 @@ namespace _scripts.UI
             StartCoroutine(StartGameEnu());
         }
 
-        private IEnumerator StartGameEnu()
+        public IEnumerator StartGameEnu()
         {
-
+            if (gameManager.player) gameManager.player.gameObject.SetActive(false);
+            gameManager.ClearAllGameObjects();
             List<Scene> scenes = gameManager.GetActiveScenes();
             Scene currentScene = SceneManager.GetActiveScene();
 
@@ -388,42 +380,32 @@ namespace _scripts.UI
 
             if (isOnlyUI)
             {
-
-                //gameManager.ClearAllGameObjects();
+                ShowScreenByName("LoadingScreen");
                 //Unload Scenes
-
                 for (int i = 0; i < scenes.Count; i++)
                 {
-                    Debug.LogWarning("scenes: " + scenes[i].name);
                     if (!scenes[i].name.Equals(uiNameScene))
                     {
                         AsyncOperation operation = SceneManager.UnloadSceneAsync(scenes[i]);
                         yield return new WaitUntil(() => operation.isDone);
-                        //Resources.UnloadUnusedAssets();
+                        Resources.UnloadUnusedAssets();
                     }
-
                 }
-
                 //Load Scenes
-                for (int i = 0; i < gameManager.scenesToLoad.Length; i++)
+                for (int i = 0; i < gameManager.scenesToLoad.Count; i++)
                 {
                     if (!(gameManager.scenesToLoad[i].Equals("UI") || scenes.Find(x => x.name.Equals("UI")) == null))
                     {
                         AsyncOperation operation = SceneManager.LoadSceneAsync(gameManager.scenesToLoad[i], LoadSceneMode.Additive);
                         yield return new WaitUntil(() => operation.isDone);
                     }
-
                 }
 
-                
                 //LoadScenes indicated in SO GameManager "scenesToLoad"
-                ShowScreenByName("LoadingScreen");
-
                 PauseGame(false);
                 gameManager.SetPlayerValues();
                 yield return new WaitForSecondsRealtime(waitingTimeLoad);
                 ShowScreenByName("LoadingScreen");
-                //gameManager.SetPlayerValues();
                 ResetAllValues();
                 Debug.Log("Game Started!");
 
@@ -437,46 +419,37 @@ namespace _scripts.UI
                         {
                             yield return null;
                         }
-                        //Resources.UnloadUnusedAssets();
+                        Resources.UnloadUnusedAssets();
                     }
                 }
-
             }
             else
             {
-
                 //Unload Scenes
-
+                ShowScreenByName("LoadingScreen");
                 for (int i = 0; i < scenes.Count; i++)
                 {
-                    Debug.LogWarning("scenes: " + scenes[i].name);
                     if (!scenes[i].name.Equals("Main"))
                     {
-                        AsyncOperation operation = SceneManager.UnloadSceneAsync(scenes[i]);
-                        yield return new WaitUntil(() => operation.isDone);
+                        AsyncOperation operationA = SceneManager.UnloadSceneAsync(scenes[i]);
+                        yield return new WaitUntil(() => operationA.isDone);
                         Resources.UnloadUnusedAssets();
                     }
 
                 }
-
-                //gameManager.ClearAllGameObjects();
+                gameManager.ClearAllGameObjects();
                 //Load Scenes
-                for (int i = 0; i < gameManager.scenesToLoad.Length; i++)
+                for (int i = 0; i < gameManager.scenesToLoad.Count; i++)
                 {
                         AsyncOperation operation = SceneManager.LoadSceneAsync(gameManager.scenesToLoad[i], LoadSceneMode.Additive);
                         yield return new WaitUntil(() => operation.isDone);
-
                 }
-
                 
                 //LoadScenes indicated in SO GameManager "scenesToLoad"
-                ShowScreenByName("LoadingScreen");
-
                 PauseGame(false);
                 gameManager.SetPlayerValues();
                 yield return new WaitForSecondsRealtime(waitingTimeLoad);
-                ShowScreenByName("LoadingScreen");
-                //gameManager.SetPlayerValues();
+                
                 ResetAllValues();
                 Debug.Log("Game Started!");
 
@@ -492,14 +465,12 @@ namespace _scripts.UI
                         {
                             yield return null;
                         }
-                        //Resources.UnloadUnusedAssets();
+                        Resources.UnloadUnusedAssets();
                     }
                 }
-
+                gameManager.ClearAllGameObjects();
+                ShowScreenByName("LoadingScreen");
             }
-
-
-
         }
         
         
@@ -561,6 +532,49 @@ namespace _scripts.UI
             {
                 ShowScreenByName("MainScreen");
             }
+        }
+
+        public void MainMenuButton()
+        {
+            StartCoroutine(MainMenuButtonEnu());
+        }
+
+        private IEnumerator MainMenuButtonEnu()
+        {
+            List<Scene> scenes = gameManager.GetActiveScenes();
+            //Unload Scenes
+            ShowScreenByName("LoadingScreen");
+            for (int i = 0; i < scenes.Count; i++)
+            {
+                if (!scenes[i].name.Equals("Main"))
+                {
+                    AsyncOperation operation = SceneManager.UnloadSceneAsync(scenes[i]);
+                    yield return new WaitUntil(() => operation.isDone);
+                    Resources.UnloadUnusedAssets();
+                }
+            }
+
+            //Load UI
+            AsyncOperation operation1 = SceneManager.LoadSceneAsync("UI", LoadSceneMode.Additive);
+            yield return new WaitUntil(() => operation1.isDone);
+            Debug.Log("UI Loaded!");
+
+            scenes = gameManager.GetActiveScenes();
+
+            //Unload Main2
+            for (int i = 0; i < scenes.Count; i++)
+            {
+                if (scenes[i].name.Equals("Main"))
+                {
+                    AsyncOperation op = SceneManager.UnloadSceneAsync(scenes[i]);
+                    while (!op.isDone)
+                    {
+                        yield return null;
+                    }
+                    Resources.UnloadUnusedAssets();
+                }
+            }
+            ShowScreenByName("LoadingScreen");
         }
 
         private void ResetAllValues()

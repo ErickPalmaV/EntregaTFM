@@ -3,8 +3,8 @@ using _scripts.UI;
 using _scripts.Weapons;
 using Enemy;
 using System;
+using System.Collections;
 using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -13,16 +13,23 @@ public class SO_GameManager : ScriptableObject
 {
     public Main player;
 
-    [NonSerialized]
+    [SerializeField]
     private int coinsCollected=0;
-    public string [] scenesToLoad;
+    public List<string> scenesToLoad;
     [SerializeField]
     private InventorySystem inventorySystem;
+
+    //Values to save provisionaly
+    [SerializeField]
+    private GameObject [] weapons;
+
+
     
 
     public int CoinsCollected { get => coinsCollected; set => coinsCollected = value; }
-    public string[] ScenesToLoad { get => scenesToLoad; set => scenesToLoad = value; }
+    public List<string> ScenesToLoad { get => scenesToLoad; set => scenesToLoad = value; }
     public InventorySystem InventorySystem { get => inventorySystem; set => inventorySystem = value; }
+    public GameObject[] Weapons { get => weapons; set => weapons = value; }
 
     //Events
     public event Action<int, Transform> OnPlayerHit;
@@ -47,25 +54,44 @@ public class SO_GameManager : ScriptableObject
 
     private void OnSceneLoaded(Scene arg0, LoadSceneMode arg1)
     {
+        Scene currentScene = SceneManager.GetActiveScene();
+
+        if (currentScene.name.Equals("UI"))
+        {
+            SetInitScenes();
+        }
+
         //Set explosives
         if (player != null)
         {
             SetSecondaryWeapons(player.GetComponent<ExplosiveManager>().SerializedExplosivesData);
-            /*
-            if (arg0.name.Equals("Tutorial"))
-            {
-                SetPlayerValues();
-                player.Weapon = null;
-                player.GetComponent<WeaponManager>().ClearAllWeapons();
-            }
-            else if (!arg0.name.Equals("Main"))
-            {
-                player.GetComponent<WeaponManager>().SetInitWeapon();
-                PlayerCanShoot(true);
-            }
-            */
-        }
 
+            switch (arg0.name)
+            {
+                case "Tutorial":
+                    coinsCollected = 0;
+                    SetPlayerValues();
+                    player.Weapon = null;
+                    player.GetComponent<WeaponManager>().ClearAllWeapons();
+                    break;
+                case "Nivel de Prueba":
+                    player.SetAllWeapons();
+                    coinsCollected--;
+                    CoinCollected();
+                    ClearAllGameObjects();
+                    break;
+            }
+
+        }
+    }
+
+    private void SetInitScenes()
+    {
+        scenesToLoad.Clear();
+        Dictionary<string, bool> scenes = new Dictionary<string, bool>();
+        scenes.Add("Main", true);
+        scenes.Add("Tutorial", true);
+        ModifyScenesToLoad(scenes);
     }
 
     public Transform GetPlayerPosition() {
@@ -169,7 +195,7 @@ public class SO_GameManager : ScriptableObject
 
     public void ResetGame()
     {
-        coinsCollected = 0;
+        //coinsCollected = 0;
         player.CurrentHealth = player.PlayerData.maxHealth;
     }
 
@@ -203,15 +229,42 @@ public class SO_GameManager : ScriptableObject
         return scenes;
     }
 
+    public void ModifyScenesToLoad(Dictionary<string, bool> actualScenes)
+    {
+        foreach(KeyValuePair<string,bool> scene in actualScenes)
+        {
+            if (scene.Value)
+            {
+                if (!scenesToLoad.Exists(x => x.Equals(scene.Key))) { 
+                    scenesToLoad.Add(scene.Key);
+                }
+            }
+            else
+            {
+                scenesToLoad.Remove(scene.Key);
+            }
+        }
+    }
+
+
+
     public void ClearAllGameObjects()
     {
+        //EnemyBase[] enemies = FindObjectsByType<EnemyBase>(FindObjectsInactive.Include,FindObjectsSortMode.None);
+        //Projectile[] p = FindObjectsByType<Projectile>(FindObjectsInactive.Include,FindObjectsSortMode.None);
         Cowbomb[] c = FindObjectsByType<Cowbomb>(FindObjectsInactive.Include,FindObjectsSortMode.None);
-        Projectile[] p = FindObjectsByType<Projectile>(FindObjectsInactive.Include,FindObjectsSortMode.None);
-        
-        foreach(Cowbomb cow in c)
+        PieNamite[] p = FindObjectsByType<PieNamite>(FindObjectsInactive.Include,FindObjectsSortMode.None);
+
+        foreach (Cowbomb cow in c)
         {
             Destroy(cow.gameObject);
         }
+
+        foreach (PieNamite pie in p)
+        {
+            Destroy(pie.gameObject);
+        }
+        Resources.UnloadUnusedAssets();
     }
 
     private void OnDisable()

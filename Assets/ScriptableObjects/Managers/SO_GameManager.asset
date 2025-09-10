@@ -13,6 +13,11 @@ MonoBehaviour:
   m_Name: SO_GameManager
   m_EditorClassIdentifier: 
   player: {fileID: 0}
+  coinsCollected: 0
   scenesToLoad:
   - Main
   - Tutorial
+  inventorySystem: {fileID: 0}
+  weapons:
+  - {fileID: 8332665189455465266, guid: 8db9b6763af4db34caf74dd39b7963f5, type: 3}
+  - {fileID: 1278041850711358408, guid: a73243bc37ed97442b5f093077bf7f03, type: 3}

@@ -42,13 +42,13 @@ namespace _scripts.UI
                 case TypeItem.Weapon:
                     itemName.text = itemData.PrefabItem.GetComponent<Weapon>().WeaponData.weaponName;
                     itemImg.sprite = itemData.PrefabItem.GetComponent<Weapon>().WeaponData.weaponIcon;
-                    itemQty.text = "x" + Random.Range(1, 20).ToString();
+                    itemQty.text = "";
                     break;
 
                 case TypeItem.Explosive:
                     itemName.text = itemData.PrefabItem.GetComponent<Explosive>().SoExplosiveData.explosiveName;
                     itemImg.sprite = itemData.PrefabItem.GetComponent<Explosive>().SoExplosiveData.explosiveIcon;
-                    itemQty.text = "x" + Random.Range(1, 20).ToString();
+                    itemQty.text = "";
                     break;
 
                 case TypeItem.Collectable:

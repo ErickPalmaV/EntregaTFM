@@ -24,7 +24,6 @@ namespace _scripts.Weapons
                 }
                 _poolDictionary.Add(projectile, projectileQueue);
             }
-            Debug.Log("ProjectilePool");
         }
         
         public Projectile GetProjectile(ProjectileData data , string tagOwner)
