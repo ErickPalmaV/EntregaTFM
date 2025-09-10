@@ -153,7 +153,7 @@ GameObject:
   - component: {fileID: 123087222841882990}
   - component: {fileID: 5912602245150720996}
   - component: {fileID: 4838275464639773349}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Puerta Este
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -776,7 +776,7 @@ GameObject:
   - component: {fileID: 1771017072616350765}
   - component: {fileID: 8878469892690590944}
   - component: {fileID: 4689276718574775831}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Puerta Oeste
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2795,6 +2795,7 @@ MonoBehaviour:
   OnCombatFinished:
     m_PersistentCalls:
       m_Calls: []
+  combateActivo: 0
 --- !u!1 &5362163452386458517
 GameObject:
   m_ObjectHideFlags: 0
@@ -2838,7 +2839,7 @@ GameObject:
   - component: {fileID: 7022427116842618007}
   - component: {fileID: 5855829801711260861}
   - component: {fileID: 1763156904567555953}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Puerta Norte
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3041,7 +3042,7 @@ GameObject:
   - component: {fileID: 2603386354958330506}
   - component: {fileID: 7104401551822379644}
   - component: {fileID: 4190071073804027141}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Puerta Sur
   m_TagString: Untagged
   m_Icon: {fileID: 0}

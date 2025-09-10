@@ -197,8 +197,11 @@ namespace _scripts.Player
         public void TakeDamage(int damage)
         {
             OnDamaged?.Invoke(damage);
-            gameManager.PlayerDamaged(damage, transform);
-            SoundManager.Instance.PlayHitSound();
+            if (!IsInvincible)
+            {
+                gameManager.PlayerDamaged(damage, transform);
+                SoundManager.Instance.PlayHitSound();
+            }
         }
 
         public void TakeHeal(int heal)

@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 37004f18e2ef49a5b0dbab16fd1023f2, type: 3}
   m_Name: ToonTerror
   m_EditorClassIdentifier: 
-  maxHealth: 100
-  movementSpeed: 5
+  maxHealth: 500
+  movementSpeed: 8
   stopDistance: 12
   collisionDamage: 20
   obstacleMask:

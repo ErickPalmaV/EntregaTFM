@@ -29,6 +29,7 @@ namespace FSM_PieNamite
         private void Explode()
         {
             Object.Instantiate(enemy.ExplosionFX, enemy.transform.position, Quaternion.identity);
+            SoundManager.Instance.PlayExplosionSound();
             Collider[] hitColliders = Physics.OverlapSphere(enemy.transform.position, enemy.ExplosionRadius);
             foreach (var hit in hitColliders)
             {
