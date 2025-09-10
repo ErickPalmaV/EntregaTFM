@@ -98,6 +98,7 @@ MonoBehaviour:
   damage: 10
   landMine: 0
   lifeTime: 20
+  explotionVFX: {fileID: 8367907410985086596, guid: 0b493b97a8e419d46903c1b023460740, type: 3}
 --- !u!1001 &8690669545901651163
 PrefabInstance:
   m_ObjectHideFlags: 0

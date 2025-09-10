@@ -24,7 +24,7 @@ namespace FSM_PieNamite
         {
             enemy.MoveToPlayer();
 
-            if (enemy.CanAttackPlayer() && enemy.HasLineOfSight())
+            if (enemy.CanAttackPlayer())
             {
                 stateMachine.ChangeState(enemy.LongJumpState);
             }

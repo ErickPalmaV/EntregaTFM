@@ -60,6 +60,10 @@ public class EnemyBomb : MonoBehaviour
 
     private void Explosion(Collider other)
     {
+        if (explotionVFX != null)
+        {
+            Instantiate(explotionVFX, new Vector3(transform.position.x, 1, transform.position.z), transform.rotation);
+        }
         SoundManager.Instance.PlayExplosionSound();
 
         if (other.CompareTag("Player") && other.TryGetComponent<IDamageable>(out var damageable))
