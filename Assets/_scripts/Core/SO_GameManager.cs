@@ -5,6 +5,7 @@ using Enemy;
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -62,9 +63,13 @@ public class SO_GameManager : ScriptableObject
         }
 
         //Set explosives
-        if (player != null)
+        if (player != null )
         {
-            SetSecondaryWeapons(player.GetComponent<ExplosiveManager>().SerializedExplosivesData);
+            ExplosiveManager explosiveManager = player.GetComponent<ExplosiveManager>();
+            if (explosiveManager != null && explosiveManager.Explosives != null)
+            {
+                SetSecondaryWeapons(player.GetComponent<ExplosiveManager>().Explosives.ToList());
+            }
 
             switch (arg0.name)
             {
@@ -133,7 +138,7 @@ public class SO_GameManager : ScriptableObject
         OnChangeWeaponSecondary?.Invoke(explosive);
     }
 
-    private void SetSecondaryWeapons(List<GameObject> explosives)
+    public void SetSecondaryWeapons(List<GameObject> explosives)
     {
         OnSetSecondaryWeapons?.Invoke(explosives);
     }
@@ -161,7 +166,7 @@ public class SO_GameManager : ScriptableObject
             case TypeItem.Explosive:
                 ExplosiveManager explosiveManager = player.GetComponent<ExplosiveManager>();
                 explosiveManager.AddExplosive(item.PrefabItem);
-                SetSecondaryWeapons(explosiveManager.SerializedExplosivesData);
+                SetSecondaryWeapons(explosiveManager.Explosives.ToList());
                 SoundManager.Instance.PlayPickUpWeaponExplosive();
                 break;
             case TypeItem.Weapon:
