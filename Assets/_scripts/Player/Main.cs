@@ -6,6 +6,7 @@ using UnityEngine;
 using _scripts.Weapons;
 using NUnit.Framework;
 using System.Collections.Generic;
+using UnityEngine.Rendering;
 
 
 namespace _scripts.Player
@@ -147,6 +148,7 @@ namespace _scripts.Player
                         explosiveScript.Throw(worldPositionRaycast);
                         Debug.LogWarning("explosiveManager.SerializedExplosivesData.Count: " + explosiveManager.SerializedExplosivesData.Count);//
                         gameManager.PlayerShootSecondary(explosiveManager.Explosives.Count);
+                        SoundManager.Instance.PlayThrow();
                     }
                 }
             }
@@ -266,6 +268,19 @@ namespace _scripts.Player
             return characterController;
         }
 
+
+        //Provisional -- Review this!!!
+        public void SetAllWeapons()
+        {
+            StartCoroutine(SetAllWeaponsEnu());
+        }
+        private IEnumerator SetAllWeaponsEnu()
+        {
+            yield return new WaitForSeconds(0.5f);
+            SetWeapon(gameManager.Weapons[0]);
+            yield return new WaitForSeconds(0.5f);
+            SetWeapon(gameManager.Weapons[1]);
+        }
 
         private void OnDrawGizmos()
         {

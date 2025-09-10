@@ -2719,6 +2719,7 @@ MonoBehaviour:
   OnCombatFinished:
     m_PersistentCalls:
       m_Calls: []
+  combateActivo: 0
 --- !u!114 &202140491
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3036,6 +3037,7 @@ MonoBehaviour:
   OnCombatFinished:
     m_PersistentCalls:
       m_Calls: []
+  combateActivo: 0
 --- !u!114 &215524418
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13448,6 +13450,7 @@ MonoBehaviour:
   OnCombatFinished:
     m_PersistentCalls:
       m_Calls: []
+  combateActivo: 0
 --- !u!114 &1032887027
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15661,6 +15664,7 @@ MonoBehaviour:
   OnCombatFinished:
     m_PersistentCalls:
       m_Calls: []
+  combateActivo: 0
 --- !u!114 &1193551371
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24633,6 +24637,7 @@ MonoBehaviour:
   OnCombatFinished:
     m_PersistentCalls:
       m_Calls: []
+  combateActivo: 0
 --- !u!114 &1899268859
 MonoBehaviour:
   m_ObjectHideFlags: 0

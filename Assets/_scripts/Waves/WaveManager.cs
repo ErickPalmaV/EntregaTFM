@@ -11,6 +11,7 @@ public class WaveManager : MonoBehaviour
     public UnityEngine.Events.UnityEvent OnCombatFinished;
 
     private int oleadaActual = 0;
+    [SerializeField]
     private bool combateActivo = false;
     private float tiempoMaximo = 120f;
     private float tiempoTranscurrido;
@@ -57,7 +58,7 @@ public class WaveManager : MonoBehaviour
 
         yield return new WaitForSeconds(1f);
 
-        while (GameObject.FindGameObjectsWithTag("Enemy").Length > 0)
+        while (GameObject.FindGameObjectsWithTag("Enemy").Length > 0)// && combateActivo)
         {
             yield return null;
             tiempoTranscurrido += Time.deltaTime;
@@ -82,9 +83,10 @@ public class WaveManager : MonoBehaviour
     {
         combateActivo = false;
         Debug.Log("Fin del combate en sala: " + gameObject.name);
-
+        SoundManager.Instance.PlayHeal();
         OnCombatFinished?.Invoke();
         // Espacio para futuro codigo de puertas o drops
     }
+
 
 }
