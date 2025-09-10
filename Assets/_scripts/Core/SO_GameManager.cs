@@ -78,6 +78,7 @@ public class SO_GameManager : ScriptableObject
                     SetPlayerValues();
                     player.Weapon = null;
                     player.GetComponent<WeaponManager>().ClearAllWeapons();
+                    
                     break;
                 case "Nivel de Prueba":
                     player.SetAllWeapons();
