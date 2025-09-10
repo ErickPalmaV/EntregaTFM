@@ -46,6 +46,9 @@ public class AnimatorController : MonoBehaviour
     }
     public void Dahs()
     {
-        animator.SetTrigger("Dash");
+        if (animator != null)
+        {
+            animator.SetTrigger("Dash");
+        }
     }
 }
